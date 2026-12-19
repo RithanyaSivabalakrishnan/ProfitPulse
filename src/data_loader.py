@@ -1,6 +1,6 @@
 """
 Module 1: Data Loader
-ProfitPlus — Superstore Sales Analytics Dashboard
+ProfitPulse — Superstore Sales Analytics Dashboard
 Actual dataset: SuperStoreOrders - SuperStoreOrders.csv (21 columns, snake_case headers)
 """
 

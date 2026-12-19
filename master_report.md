@@ -1,7 +1,7 @@
 # ProfitPulse — Pipeline Master Report
 
-**Generated:** 2026-12-19 19:16:17  
-**Total Runtime:** 11.9 seconds
+**Generated:** 2026-12-19 21:09:19  
+**Total Runtime:** 25.7 seconds
 
 ---
 
@@ -23,7 +23,7 @@
 |--------|-------|
 | AIC | 1116.14 |
 | BIC | 1125.06 |
-| Validation RMSE | $68,727.37 |
+| Validation RMSE | $68,727.38 |
 | RMSE % of mean | 13.9% |
 | Ljung-Box p-value | 0.983 |
 | White Noise Residuals | True |

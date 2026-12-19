@@ -1,6 +1,6 @@
 """
 Module 7 / Main Orchestrator: main.py
-ProfitPlus — Superstore Sales Analytics Dashboard
+ProfitPulse — Superstore Sales Analytics Dashboard
 
 Usage:
     python main.py --full        # Run full pipeline
@@ -50,7 +50,7 @@ def setup_logging() -> logging.Logger:
             logging.FileHandler(str(log_file), encoding="utf-8"),
         ],
     )
-    logger = logging.getLogger("ProfitPlus")
+    logger = logging.getLogger("ProfitPulse")
     logger.info(f"Logging to: {log_file}")
     return logger
 
@@ -153,7 +153,7 @@ def generate_master_report(results: dict, total_elapsed: float) -> str:
     """Generate master_report.md from collected pipeline results."""
     now = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
     lines = [
-        "# ProfitPlus — Pipeline Master Report",
+        "# ProfitPulse — Pipeline Master Report",
         f"\n**Generated:** {now}  ",
         f"**Total Runtime:** {total_elapsed:.1f} seconds\n",
         "---\n",
@@ -248,7 +248,7 @@ def generate_master_report(results: dict, total_elapsed: float) -> str:
         "| `output/pareto_waterfall.png` | Waterfall revenue chart |",
         "",
         "---",
-        "*ProfitPlus — Superstore Sales Analytics Dashboard*",
+        "*ProfitPulse — Superstore Sales Analytics Dashboard*",
     ]
 
     report = "\n".join(lines)
@@ -262,7 +262,7 @@ def generate_master_report(results: dict, total_elapsed: float) -> str:
 # ─────────────────────────────────────────────────────────────────────────────
 def parse_args():
     parser = argparse.ArgumentParser(
-        description="ProfitPlus — Superstore Sales Analytics Pipeline",
+        description="ProfitPulse — Superstore Sales Analytics Pipeline",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
@@ -290,7 +290,7 @@ def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     logger.info("╔" + "═" * 58 + "╗")
-    logger.info("║  ProfitPlus — Superstore Sales Analytics Dashboard      ║")
+    logger.info("║  ProfitPulse — Superstore Sales Analytics Dashboard      ║")
     logger.info("╚" + "═" * 58 + "╝")
 
     pipeline_start = time.time()

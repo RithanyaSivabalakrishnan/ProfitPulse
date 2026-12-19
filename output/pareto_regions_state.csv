@@ -1,830 +1,1127 @@
 region,state,country,Revenue,Profit,Orders,Customers,Revenue_Share_Pct,Profit_Margin_Pct
-West,California,United States,49124.0,8855.1753,262,227,3.83,18.03
-North,England,United Kingdom,41478.0,7352.685,170,154,3.24,17.73
-Central,Ile-de-France,France,31635.0,4603.7535,121,113,2.47,14.55
-East,New York,United States,29231.0,6501.598,138,131,2.28,22.24
-Oceania,New South Wales,Australia,26056.0,3361.965,97,93,2.03,12.9
-Central,North Rhine-Westphalia,Germany,23796.0,4044.0480000000002,83,76,1.86,16.99
-Central,Texas,United States,21871.0,-304.4909,142,129,1.71,-1.39
-Southeast Asia,National Capital,Philippines,18797.0,-1337.6055000000001,67,67,1.47,-7.12
-Oceania,Queensland,Australia,18524.0,1798.065,87,83,1.45,9.71
-Central,San Salvador,El Salvador,15610.0,3507.8128,74,72,1.22,22.47
-West,Washington,United States,15224.0,2563.1006,60,57,1.19,16.84
-Oceania,Victoria,Australia,14005.0,1481.061,55,52,1.09,10.58
-Central,Provence-Alpes-Côte d'Azur,France,13132.0,2093.0085,50,49,1.03,15.94
-East,Pennsylvania,United States,12771.0,-672.7275999999999,77,75,1.0,-5.27
-South,São Paulo,Brazil,12503.0,2292.20144,53,52,0.98,18.33
-Caribbean,Santo Domingo,Dominican Republic,11724.0,249.31304000000003,68,67,0.92,2.13
-Central,Guatemala,Guatemala,11601.0,2324.41732,48,43,0.91,20.04
-Southeast Asia,Bangkok,Thailand,10535.0,-634.032,37,37,0.82,-6.02
-North,Distrito Federal,Mexico,10151.0,1480.81088,58,55,0.79,14.59
-Southeast Asia,Jakarta,Indonesia,9963.0,-67.82039999999999,38,38,0.78,-0.68
-South,Florida,United States,9950.0,802.9112,51,51,0.78,8.07
-Central,Rhône-Alpes,France,9728.0,1417.1399999999999,37,33,0.76,14.57
-Central Asia,Uttar Pradesh,India,9435.0,1836.54,22,22,0.74,19.47
-North Asia,Guangdong,China,9427.0,1891.32,31,30,0.74,20.06
-Central,Managua,Nicaragua,9354.0,2032.91704,52,51,0.73,21.73
-East,Ohio,United States,9217.0,-23.025399999999983,55,52,0.72,-0.25
-Central,Illinois,United States,8914.0,-386.26320000000004,65,63,0.7,-4.33
-Oceania,Auckland,New Zealand,8648.0,-1545.636,32,32,0.68,-17.87
-Central,Michigan,United States,8323.0,2007.0523,24,23,0.65,24.11
-Central,Berlin,Germany,8122.0,1044.09,30,30,0.63,12.86
-Central,Francisco Morazán,Honduras,8119.0,-1603.98156,51,48,0.63,-19.76
-Africa,Al Qahirah,Egypt,7993.0,1546.35,36,34,0.62,19.35
-Oceania,Western Australia,Australia,7769.0,996.507,30,30,0.61,12.83
-South,North Carolina,United States,7685.0,772.0254,43,41,0.6,10.05
-Canada,Ontario,Canada,7239.0,1309.8,29,27,0.57,18.09
-Oceania,South Australia,Australia,7227.0,1216.362,19,19,0.56,16.83
-Central,Panama,Panama,7220.0,-1349.98592,46,45,0.56,-18.7
-Southeast Asia,Jawa Timur,Indonesia,6671.0,171.0615,21,21,0.52,2.56
-South,Madrid,Spain,6443.0,1271.355,24,23,0.5,19.73
-Southeast Asia,Jawa Barat,Indonesia,6409.0,-354.9897,38,37,0.5,-5.54
-EMEA,Baghdad,Iraq,6093.0,1464.15,20,19,0.48,24.03
-South,Lazio,Italy,5854.0,925.422,19,19,0.46,15.81
-EMEA,Ar Riyad,Saudi Arabia,5796.0,1136.43,19,19,0.45,19.61
-North,Jalisco,Mexico,5724.0,691.10056,30,29,0.45,12.07
-Africa,Kinshasa,Democratic Republic of the Congo,5720.0,1220.52,34,34,0.45,21.34
-Central,Aquitaine,France,5634.0,965.052,29,28,0.44,17.13
-South,Catalonia,Spain,5382.0,569.109,18,18,0.42,10.57
-South,Georgia,United States,5371.0,1399.6853,20,20,0.42,26.06
-Central Asia,Maharashtra,India,5259.0,823.65,28,27,0.41,15.66
-North Asia,Liaoning,China,5234.0,902.76,12,12,0.41,17.25
-North,Coahuila,Mexico,5205.0,194.75788,16,16,0.41,3.74
-Africa,Gauteng,South Africa,5066.0,1143.81,22,22,0.4,22.58
-South,Sicily,Italy,4835.0,501.57,14,14,0.38,10.37
-Central,Baden-Württemberg,Germany,4825.0,1098.642,20,19,0.38,22.77
-Central,Hamburg,Germany,4773.0,1099.599,14,14,0.37,23.04
-Central,Pays de la Loire,France,4731.0,1045.233,18,18,0.37,22.09
-Central,Bavaria,Germany,4727.0,819.981,26,26,0.37,17.35
-Central,Vienna,Austria,4721.0,1035.99,22,21,0.37,21.94
-Southeast Asia,Ho Chí Minh City,Vietnam,4719.0,589.8321,18,18,0.37,12.5
-Southeast Asia,Yangon,Myanmar (Burma),4334.0,169.9263,11,11,0.34,3.92
-Central,Cortés,Honduras,4248.0,-1080.04404,32,31,0.33,-25.42
-North Asia,Sichuan,China,4213.0,814.41,12,12,0.33,19.33
-South,Virginia,United States,4205.0,1346.0341,36,35,0.33,32.01
-North,México,Mexico,4198.0,768.8748800000001,22,22,0.33,18.32
-North,Chihuahua,Mexico,4197.0,696.04,17,17,0.33,16.58
-North,Yucatán,Mexico,4192.0,612.02424,11,11,0.33,14.6
-South,Buenos Aires,Argentina,4143.0,-583.73384,20,20,0.32,-14.09
-South,Apulia,Italy,4142.0,421.44,17,17,0.32,10.17
-Caribbean,Santiago de Cuba,Cuba,4039.0,761.7863199999999,17,17,0.32,18.86
-Central,Indiana,United States,3945.0,1197.3519,19,18,0.31,30.35
-North,Baja California,Mexico,3893.0,723.32024,16,16,0.3,18.58
-North Asia,Jiangsu,China,3867.0,714.45,18,18,0.3,18.48
-Central,Alsace,France,3858.0,538.554,13,13,0.3,13.96
-North,Sinaloa,Mexico,3833.0,541.148,17,17,0.3,14.12
-South,Lombardy,Italy,3654.0,533.184,17,17,0.29,14.59
-Southeast Asia,Sumatera Utara,Indonesia,3632.0,-52.42709999999999,14,13,0.28,-1.44
-East,Massachusetts,United States,3511.0,874.1884,14,14,0.27,24.9
-Oceania,Australian Capital Territory,Australia,3435.0,-183.822,20,19,0.27,-5.35
-North Asia,Heilongjiang,China,3410.0,818.31,14,14,0.27,24.0
-North,Guanajuato,Mexico,3319.0,586.632,17,17,0.26,17.67
-Central,Nord-Pas-de-Calais,France,3312.0,442.04699999999997,19,19,0.26,13.35
-Central Asia,Dhaka,Bangladesh,3312.0,802.65,12,12,0.26,24.23
-South,Andalusía,Spain,3308.0,669.258,12,12,0.26,20.23
-North,Nuevo León,Mexico,3300.0,384.472,10,10,0.26,11.65
-Central Asia,Delhi,India,3259.0,747.96,7,7,0.25,22.95
-North Asia,Shanghai,China,3244.0,813.18,11,11,0.25,25.07
-Africa,Dakar,Senegal,3239.0,621.21,12,12,0.25,19.18
-West,Arizona,United States,3163.0,380.3492,21,21,0.25,12.02
-Southeast Asia,Singapore,Singapore,3137.0,612.03,13,12,0.24,19.51
-North Asia,Henan,China,3132.0,954.27,8,8,0.24,30.47
-South,Bogota,Colombia,3119.0,697.04028,15,15,0.24,22.35
-South,Kentucky,United States,3106.0,819.5988,21,21,0.24,26.39
-Central,Lower Saxony,Germany,3098.0,87.24900000000002,15,16,0.24,2.82
-West,Colorado,United States,3045.0,224.6926,19,19,0.24,7.38
-North,Puebla,Mexico,3018.0,508.70704,15,15,0.24,16.86
-Central,Saxony,Germany,3007.0,-112.16399999999999,12,11,0.23,-3.73
-Africa,Rabat-Salé-Zemmour-Zaer,Morocco,3000.0,830.28,15,15,0.23,27.68
-Central,Bremen,Germany,2995.0,473.481,8,8,0.23,15.81
-Central,Picardy,France,2975.0,503.469,8,8,0.23,16.92
-North Asia,Zhejiang,China,2936.0,616.836,12,10,0.23,21.01
-East,Delaware,United States,2935.0,868.2091,12,12,0.23,29.58
-West,Oregon,United States,2842.0,-144.4793,14,14,0.22,-5.08
-EMEA,Istanbul,Turkey,2793.0,-2362.23,54,51,0.22,-84.58
-Central,Hesse,Germany,2762.0,529.218,13,13,0.22,19.16
-Africa,Grand Casablanca,Morocco,2753.0,669.87,14,14,0.21,24.33
-Central Asia,Karnataka,India,2708.0,637.4399999999999,16,16,0.21,23.54
-North Asia,Shandong,China,2696.0,510.12,15,15,0.21,18.92
-Caribbean,Santiago,Dominican Republic,2666.0,-84.17904,10,10,0.21,-3.16
-East,Maryland,United States,2635.0,630.9281,12,12,0.21,23.94
-South,Piedmont,Italy,2622.0,498.162,9,9,0.2,19.0
-Central,Brittany,France,2620.0,327.7905,12,12,0.2,12.51
-South,Paraíba,Brazil,2572.0,557.65552,4,4,0.2,21.68
-Africa,Al Iskandariyah,Egypt,2552.0,720.9,15,15,0.2,28.25
-North,Scotland,United Kingdom,2541.0,505.911,15,15,0.2,19.91
-Central,Rhineland-Palatinate,Germany,2537.0,736.407,8,8,0.2,29.03
-South,Santiago,Chile,2535.0,382.39956,11,11,0.2,15.08
-Central,Upper Normandy,France,2533.0,552.1215,9,9,0.2,21.8
-Central Asia,Punjab,Pakistan,2529.0,-416.71500000000003,20,19,0.2,-16.48
-Oceania,Wellington,New Zealand,2511.0,671.85,16,16,0.2,26.76
-Central Asia,Rajasthan,India,2503.0,495.99,13,13,0.2,19.82
-Central,Midi-Pyrénées,France,2469.0,253.43699999999998,11,11,0.19,10.26
-Oceania,Tasmania,Australia,2435.0,-46.107,15,15,0.19,-1.89
-Africa,Katanga,Democratic Republic of the Congo,2421.0,375.84000000000003,12,12,0.19,15.52
-South,Bahia,Brazil,2410.0,68.09811999999997,10,10,0.19,2.83
-South,Pernambuco,Brazil,2408.0,72.71108000000001,13,13,0.19,3.02
-Central,Wisconsin,United States,2394.0,634.9993000000001,13,13,0.19,26.52
-Oceania,Northern Territory,Australia,2386.0,461.898,7,7,0.19,19.36
-Caribbean,Pinar del Río,Cuba,2377.0,336.48816,9,9,0.19,14.16
-North Asia,Chongqing,China,2320.0,248.04,9,8,0.18,10.69
-South,Emilia-Romagna,Italy,2309.0,185.604,12,12,0.18,8.04
-North,Tamaulipas,Mexico,2297.0,473.708,13,13,0.18,20.62
-North,Querétaro,Mexico,2293.0,341.67552,7,6,0.18,14.9
-North,Veracruz,Mexico,2290.0,327.72,12,12,0.18,14.31
-North Asia,Anhui,China,2289.0,414.35999999999996,7,7,0.18,18.1
-EMEA,Tel Aviv,Israel,2287.0,448.65,7,7,0.18,19.62
-Central,Santa Ana,El Salvador,2277.0,467.5,8,8,0.18,20.53
-EMEA,L'viv,Ukraine,2275.0,464.85,6,6,0.18,20.43
-North,Stockholm,Sweden,2258.0,-841.86,18,18,0.18,-37.28
-Central Asia,Madhya Pradesh,India,2254.0,450.78,10,10,0.18,20.0
-Africa,Western Cape,South Africa,2241.0,463.08,12,12,0.17,20.66
-North Asia,Shanxi,China,2236.0,276.42,6,6,0.17,12.36
-Southeast Asia,Jawa Tengah,Indonesia,2229.0,-175.1694,14,14,0.17,-7.86
-Caribbean,Las Tunas,Cuba,2212.0,413.41967999999997,10,10,0.17,18.69
-Central,Lorraine,France,2188.0,400.22700000000003,11,11,0.17,18.29
-EMEA,Makkah,Saudi Arabia,2183.0,434.85,7,7,0.17,19.92
-Caribbean,Ouest,Haiti,2128.0,-445.512,8,8,0.17,-20.94
-EMEA,Razavi Khorasan,Iran,2104.0,611.79,15,15,0.16,29.08
-EMEA,Budapest,Hungary,2101.0,493.44,12,12,0.16,23.49
-Central Asia,Punjab,India,2082.0,344.49,7,7,0.16,16.55
-Africa,Greater Accra,Ghana,2075.0,427.74,8,8,0.16,20.61
-Central,Atlántida,Honduras,2061.0,-366.22284,11,11,0.16,-17.77
-North Asia,Hunan,China,2059.0,560.1,9,9,0.16,27.2
-South,Basque Country,Spain,2041.0,321.42,4,4,0.16,15.75
-Africa,Lagos,Nigeria,2021.0,-2808.2309999999998,46,44,0.16,-138.95
-Central Asia,Tamil Nadu,India,2019.0,518.73,12,12,0.16,25.69
-Africa,Luanda,Angola,2009.0,393.99,8,8,0.16,19.61
-North,Uusimaa,Finland,2000.0,353.25,4,4,0.16,17.66
-Central,Centre,France,1984.0,404.8665,7,7,0.15,20.41
-Central,Saxony-Anhalt,Germany,1963.0,280.986,5,5,0.15,14.31
-EMEA,Bashkortostan,Russia,1933.0,345.12,9,9,0.15,17.85
-EMEA,Jerusalem,Israel,1892.0,238.64999999999998,7,7,0.15,12.61
-South,Lima (city),Peru,1884.0,-491.028,11,11,0.15,-26.06
-North Asia,Seoul,South Korea,1884.0,-287.86199999999997,11,11,0.15,-15.28
-Africa,Eastern Cape,South Africa,1858.0,533.04,9,9,0.15,28.69
-South,O'Higgins,Chile,1855.0,315.12,4,4,0.14,16.99
-EMEA,Mures,Romania,1851.0,199.35,1,1,0.14,10.77
-Canada,Alberta,Canada,1820.0,366.51,7,7,0.14,20.14
-Caribbean,San Pedro de Macorís,Dominican Republic,1801.0,140.568,8,8,0.14,7.8
-Central,Chinandega,Nicaragua,1792.0,284.16008,9,9,0.14,15.86
-Southeast Asia,Phnom Penh,Cambodia,1790.0,285.24,4,4,0.14,15.94
-Central,Escuintla,Guatemala,1768.0,305.83112,7,7,0.14,17.3
-EMEA,Donetsk,Ukraine,1765.0,249.57,11,11,0.14,14.14
-South,Rio de Janeiro,Brazil,1743.0,-45.076,8,8,0.14,-2.59
-Central,Minnesota,United States,1721.0,534.4729,12,11,0.13,31.06
-Central,Languedoc-Roussillon,France,1703.0,486.393,11,11,0.13,28.56
-South,Castile and León,Spain,1691.0,225.282,9,9,0.13,13.32
-South,Tennessee,United States,1678.0,39.172599999999996,22,22,0.13,2.33
-North,Durango,Mexico,1659.0,152.22,6,6,0.13,9.18
-Africa,Dar Es Salaam,Tanzania,1645.0,434.01,11,11,0.13,26.38
-North,Sonora,Mexico,1612.0,219.63912,13,13,0.13,13.63
-South,Minas Gerais,Brazil,1607.0,236.89600000000002,12,12,0.13,14.74
-South,Rio Grande do Sul,Brazil,1596.0,317.58,10,10,0.12,19.9
-Southeast Asia,Sumatera Selatan,Indonesia,1593.0,207.54720000000003,5,5,0.12,13.03
-Africa,Kwazulu-natal,South Africa,1580.0,335.43,3,3,0.12,21.23
-East,New Jersey,United States,1574.0,424.54,11,11,0.12,26.97
-South,Atlántico,Colombia,1558.0,386.84000000000003,4,4,0.12,24.83
-Caribbean,Guantánamo,Cuba,1556.0,267.4,5,5,0.12,17.19
-South,Arkansas,United States,1554.0,595.6465,8,8,0.12,38.33
-South,Trentino-Alto Adige,Italy,1552.0,-49.709999999999994,3,3,0.12,-3.2
-South,Marche,Italy,1527.0,353.82,4,4,0.12,23.17
-North,Quintana Roo,Mexico,1526.0,201.052,7,7,0.12,13.18
-Central,Poitou-Charentes,France,1512.0,22.752000000000002,4,4,0.12,1.5
-South,Valenciana,Spain,1499.0,398.334,9,9,0.12,26.57
-EMEA,Vinnytsya,Ukraine,1498.0,380.07,3,3,0.12,25.37
-EMEA,Khuzestan,Iran,1492.0,325.8,8,8,0.12,21.84
-Southeast Asia,Yogyakarta,Indonesia,1490.0,-118.04490000000001,11,11,0.12,-7.92
-EMEA,Pomerania,Poland,1467.0,316.32,6,6,0.11,21.56
-South,Murcia,Spain,1462.0,330.144,8,8,0.11,22.58
-South,Tuscany,Italy,1458.0,343.788,8,8,0.11,23.58
-Central Asia,Gujarat,India,1457.0,220.83,9,9,0.11,15.16
-Central Asia,West Bengal,India,1455.0,344.78999999999996,8,8,0.11,23.7
-Central,Thuringia,Germany,1451.0,302.4,7,7,0.11,20.84
-Caribbean,Granma,Cuba,1406.0,97.64,5,5,0.11,6.94
-South,Veneto,Italy,1403.0,336.78000000000003,6,6,0.11,24.0
-North Asia,Tianjin,China,1400.0,363.42,7,7,0.11,25.96
-Africa,Analamanga,Madagascar,1395.0,403.59000000000003,5,5,0.11,28.93
-North Asia,Gansu,China,1384.0,257.616,5,5,0.11,18.61
-South,Campania,Italy,1366.0,138.15,13,13,0.11,10.11
-Southeast Asia,Kuala Lumpur,Malaysia,1356.0,258.12,5,5,0.11,19.04
-North Asia,Jilin,China,1346.0,291.03,8,8,0.11,21.62
-North Asia,Yunnan,China,1339.0,344.84999999999997,5,5,0.1,25.75
-EMEA,Masovia,Poland,1329.0,428.70000000000005,6,6,0.1,32.26
-EMEA,Sofiya-Grad,Bulgaria,1320.0,340.02,6,6,0.1,25.76
-EMEA,Al Madinah,Saudi Arabia,1304.0,172.8,7,7,0.1,13.25
-EMEA,Fars,Iran,1296.0,383.04,9,9,0.1,29.56
-Central,Oklahoma,United States,1283.0,279.6775,6,6,0.1,21.8
-EMEA,Sistan Va Baluchestan,Iran,1276.0,183.45,4,4,0.1,14.38
-South,Roraima,Brazil,1275.0,203.45736,2,2,0.1,15.96
-Central Asia,Bihar,India,1275.0,247.62,5,5,0.1,19.42
-Central Asia,Telangana,India,1269.0,271.83,5,5,0.1,21.42
-North Asia,Inner Mongolia,China,1267.0,167.76,3,3,0.1,13.24
-Central,North Holland,Netherlands,1254.0,-508.665,13,13,0.1,-40.56
-East,Connecticut,United States,1254.0,464.9946,13,13,0.1,37.08
-Central,Upper Austria,Austria,1244.0,271.74,5,5,0.1,21.84
-EMEA,Dnipropetrovs'k,Ukraine,1242.0,349.62,10,10,0.1,28.15
-North,Nayarit,Mexico,1231.0,132.14816000000002,5,5,0.1,10.74
-Central,Missouri,United States,1230.0,364.68240000000003,10,10,0.1,29.65
-Central,Limousin,France,1221.0,147.354,2,2,0.1,12.07
-North Asia,Fujian,China,1219.0,218.82,5,5,0.1,17.95
-EMEA,Hrodna,Belarus,1215.0,310.95,4,4,0.09,25.59
-South,Santa Fe,Argentina,1204.0,-405.812,6,6,0.09,-33.71
-South,Santa Catarina,Brazil,1197.0,-153.72,10,10,0.09,-12.84
-EMEA,Dagestan,Russia,1197.0,411.87,8,8,0.09,34.41
-North,Västra Götaland,Sweden,1186.0,-258.108,5,5,0.09,-21.76
-Canada,Saskatchewan,Canada,1179.0,254.97,2,2,0.09,21.63
-Southeast Asia,Perak,Malaysia,1147.0,270.33,3,3,0.09,23.57
-EMEA,Baki,Azerbaijan,1145.0,276.51,6,6,0.09,24.15
-Africa,Copperbelt,Zambia,1135.0,314.13,5,5,0.09,27.68
-Central,La Libertad,El Salvador,1126.0,243.06824,4,4,0.09,21.59
-North Asia,Hubei,China,1123.0,112.53,8,8,0.09,10.02
-EMEA,Al Basrah,Iraq,1112.0,357.84,8,8,0.09,32.18
-EMEA,Timis,Romania,1112.0,267.99,3,3,0.09,24.1
-EMEA,Iasi,Romania,1107.0,130.35,1,1,0.09,11.78
-South,Mato Grosso do Sul,Brazil,1101.0,180.55576,3,3,0.09,16.4
-EMEA,Haifa,Israel,1100.0,149.88,2,2,0.09,13.63
-North Asia,Tokyo,Japan,1098.0,163.95,4,4,0.09,14.93
-North,San Luis Potosí,Mexico,1095.0,222.748,7,7,0.09,20.34
-Central Asia,Central,Nepal,1091.0,281.13,3,3,0.09,25.77
-Caribbean,Guadeloupe,Guadeloupe,1088.0,358.42,2,2,0.08,32.94
-Southeast Asia,Th? Dô Hà N?i,Vietnam,1077.0,13.227000000000011,6,6,0.08,1.23
-EMEA,Qazvin,Iran,1066.0,94.32,3,3,0.08,8.85
-North,Tabasco,Mexico,1056.0,254.61200000000002,4,4,0.08,24.11
-Caribbean,Isla de la Juventud,Cuba,1051.0,232.28,5,5,0.08,22.1
-South,Mississippi,United States,1047.0,396.4376,3,3,0.08,37.86
-EMEA,Chelyabinsk,Russia,1040.0,153.51000000000002,3,3,0.08,14.76
-EMEA,Ninawa,Iraq,1040.0,281.04,7,7,0.08,27.02
-EMEA,Zanjan,Iran,1038.0,306.15,3,3,0.08,29.49
-South,Abruzzi,Italy,1038.0,197.01,4,4,0.08,18.98
-Southeast Asia,Calabarzon,Philippines,1035.0,-117.5625,5,5,0.08,-11.36
-Caribbean,Villa Clara,Cuba,1021.0,188.26080000000002,5,5,0.08,18.44
-East,Rhode Island,United States,1021.0,310.8447,6,6,0.08,30.45
-Central Asia,Chhattisgarh,India,1016.0,189.36,3,3,0.08,18.64
-North Asia,Shaanxi,China,1011.0,224.45999999999998,2,2,0.08,22.2
-West,New Mexico,United States,1003.0,298.9745,4,4,0.08,29.81
-EMEA,Federation of Bosnia and Herzegovina,Bosnia and Herzegovina,1000.0,198.39,4,4,0.08,19.84
-South,Galicia,Spain,996.0,223.86599999999999,5,5,0.08,22.48
-Southeast Asia,Nusa Tenggara Barat,Indonesia,976.0,17.685299999999987,2,2,0.08,1.81
-Central,León,Nicaragua,970.0,130.58,9,8,0.08,13.46
-Southeast Asia,Riau,Indonesia,966.0,-86.4819,6,6,0.08,-8.95
-Canada,Quebec,Canada,962.0,165.87,5,5,0.08,17.24
-EMEA,Tabuk,Saudi Arabia,958.0,155.55,2,2,0.07,16.24
-Oceania,Canterbury,New Zealand,957.0,159.06,5,5,0.07,16.62
-Caribbean,Cienfuegos,Cuba,956.0,156.08,4,4,0.07,16.33
-Southeast Asia,Sabah,Malaysia,953.0,206.19,3,3,0.07,21.64
-Central,Tyrol,Austria,952.0,65.31,2,2,0.07,6.86
-South,Bolívar,Colombia,944.0,168.61412,3,3,0.07,17.86
-South,Risaralda,Colombia,940.0,236.58,2,2,0.07,25.17
-Oceania,Bay of Plenty,New Zealand,938.0,268.5,7,7,0.07,28.62
-EMEA,Ash Sharqiyah,Saudi Arabia,937.0,177.51,1,1,0.07,18.94
-North Asia,Guangxi,China,930.0,174.48,3,3,0.07,18.76
-South,Distrito Capital,Venezuela,927.0,-149.60371999999998,4,4,0.07,-16.14
-Africa,Coast,Kenya,924.0,131.37,5,5,0.07,14.22
-EMEA,Sumy,Ukraine,922.0,147.12,1,1,0.07,15.96
-Caribbean,Ciego de Ávila,Cuba,919.0,145.38,4,4,0.07,15.82
-South,Ceará,Brazil,917.0,-150.88472,10,10,0.07,-16.45
-Caribbean,Holguín,Cuba,914.0,187.07999999999998,4,4,0.07,20.47
-Central,West Flanders,Belgium,910.0,178.68,2,2,0.07,19.64
-South,Mendoza,Argentina,909.0,-82.652,1,1,0.07,-9.09
-Africa,Nairobi,Kenya,908.0,176.60999999999999,7,7,0.07,19.45
-West,Utah,United States,904.0,164.8753,5,5,0.07,18.24
-EMEA,Beirut,Lebanon,891.0,225.83999999999997,2,2,0.07,25.35
-Southeast Asia,Central Luzon,Philippines,890.0,-50.982,2,2,0.07,-5.73
-EMEA,Yaroslavl',Russia,888.0,126.0,3,3,0.07,14.19
-EMEA,Ivanovo,Russia,883.0,23.34,3,3,0.07,2.64
-South,Sardinia,Italy,883.0,212.70600000000002,3,3,0.07,24.09
-North Asia,Osaka,Japan,880.0,177.78,5,5,0.07,20.2
-Caribbean,Camagüey,Cuba,878.0,218.4,7,7,0.07,24.87
-Caribbean,La Romana,Dominican Republic,878.0,66.16,6,6,0.07,7.54
-South,Guayas,Ecuador,873.0,177.48,2,2,0.07,20.33
-EMEA,Tehran,Iran,872.0,80.19,6,6,0.07,9.2
-Central,Schleswig-Holstein,Germany,872.0,209.904,5,5,0.07,24.07
-Central Asia,Haryana,India,870.0,236.22,5,5,0.07,27.15
-EMEA,Babil,Iraq,868.0,183.63,4,4,0.07,21.16
-EMEA,Astrakhan',Russia,857.0,186.06,3,3,0.07,21.71
-South,Chaco,Argentina,846.0,-65.5836,3,3,0.07,-7.75
-South,Córdoba,Argentina,835.0,-197.83599999999998,3,3,0.07,-23.69
-Canada,British Columbia,Canada,825.0,143.97,9,9,0.06,17.45
-North,South Denmark,Denmark,825.0,-155.199,2,2,0.06,-18.81
-Central,South Holland,Netherlands,823.0,-287.844,9,9,0.06,-34.97
-South,Balearic Islands,Spain,816.0,76.806,3,3,0.06,9.41
-South,Castile-La Mancha,Spain,812.0,175.65,5,5,0.06,21.63
-Africa,Al Bahr Al Ahmar,Egypt,812.0,152.43,3,3,0.06,18.77
-West,Idaho,United States,806.0,189.5042,3,3,0.06,23.51
-EMEA,Qashqadaryo,Uzbekistan,805.0,231.93,3,3,0.06,28.81
-Central,Huehuetenango,Guatemala,803.0,168.26,4,4,0.06,20.95
-South,Norte de Santander,Colombia,799.0,157.14000000000001,1,1,0.06,19.67
-North Asia,Hyogo,Japan,795.0,101.01,2,2,0.06,12.71
-Central Asia,Kabul,Afghanistan,790.0,152.46,4,4,0.06,19.3
-North,Michoacán,Mexico,790.0,146.048,10,10,0.06,18.49
-South,Amazonas,Brazil,789.0,159.92,3,3,0.06,20.27
-North Asia,Jiangxi,China,787.0,289.95,4,4,0.06,36.84
-EMEA,Amman,Jordan,786.0,238.35,4,4,0.06,30.32
-Central,Mecklenburg-Vorpommern,Germany,786.0,8.928000000000004,4,4,0.06,1.14
-Africa,North-West,South Africa,784.0,235.32,4,4,0.06,30.02
-Africa,Red Sea,Sudan,784.0,181.53,5,5,0.06,23.15
-South,Parana,Brazil,783.0,150.6504,8,8,0.06,19.24
-South,Goiás,Brazil,777.0,139.52,4,4,0.06,17.96
-South,Alagoas,Brazil,768.0,-295.604,8,8,0.06,-38.49
-Central,Iowa,United States,761.0,247.8648,4,4,0.06,32.57
-North,Oslo,Norway,759.0,96.47999999999999,4,4,0.06,12.71
-Africa,Lagunes,Cote d'Ivoire,758.0,243.03,7,7,0.06,32.06
-South,South Carolina,United States,754.0,163.15540000000001,5,5,0.06,21.64
-EMEA,Markazi,Iran,752.0,118.23,4,4,0.06,15.72
-Caribbean,Saint Michael,Barbados,750.0,217.29096,4,4,0.06,28.97
-Oceania,Northland,New Zealand,746.0,237.51,3,3,0.06,31.84
-EMEA,Luhans'k,Ukraine,741.0,166.95,4,4,0.06,22.53
-EMEA,Botosani,Romania,740.0,146.70000000000002,2,2,0.06,19.82
-Oceania,Waikato,New Zealand,737.0,148.68,1,1,0.06,20.17
-Central Asia,Sindh,Pakistan,733.0,-85.602,2,2,0.06,-11.68
-EMEA,Ankara,Turkey,727.0,-626.658,20,20,0.06,-86.2
-EMEA,Adana,Turkey,724.0,-515.358,9,8,0.06,-71.18
-Africa,Al Fayyum,Egypt,722.0,258.36,3,3,0.06,35.78
-Africa,Banaadir,Somalia,717.0,48.66,4,4,0.06,6.79
-Africa,Kasai-Oriental,Democratic Republic of the Congo,714.0,81.50999999999999,2,2,0.06,11.42
-Africa,Al Buhayrah,Egypt,711.0,83.61,2,2,0.06,11.76
-South,La Paz,Bolivia,710.0,133.8,3,3,0.06,18.85
-South,Maranhão,Brazil,703.0,3.9919999999999973,4,4,0.05,0.57
-Africa,Alger,Algeria,701.0,229.53,6,6,0.05,32.74
-Africa,Est,Cameroon,699.0,156.12,3,3,0.05,22.33
-South,Louisiana,United States,699.0,162.0618,4,4,0.05,23.18
-Southeast Asia,Khánh Hòa,Vietnam,691.0,29.289900000000003,2,2,0.05,4.24
-North Asia,Oita,Japan,690.0,41.25,2,2,0.05,5.98
-Central,Choluteca,Honduras,688.0,-153.05599999999998,4,4,0.05,-22.25
-Central,Lower Normandy,France,685.0,142.308,5,5,0.05,20.77
-Caribbean,Artemisa,Cuba,681.0,174.48,2,2,0.05,25.62
-EMEA,Kermanshah,Iran,675.0,79.71,2,2,0.05,11.81
-Africa,Cidade De Maputo,Mozambique,674.0,49.260000000000005,2,2,0.05,7.31
-North Asia,Kanagawa,Japan,674.0,192.69000000000003,2,2,0.05,28.59
-Africa,Oran,Algeria,672.0,218.4,4,4,0.05,32.5
-North,Morelos,Mexico,667.0,208.84,4,4,0.05,31.31
-Africa,Lusaka,Zambia,651.0,210.06,3,3,0.05,32.27
-Africa,Meknès-Tafilalet,Morocco,647.0,134.61,2,2,0.05,20.81
-EMEA,Izmir,Turkey,645.0,-480.024,12,12,0.05,-74.42
-EMEA,Valcea,Romania,644.0,125.04,1,1,0.05,19.42
-North Asia,Yamaguchi,Japan,643.0,2.58,2,2,0.05,0.4
-EMEA,Nitra,Slovakia,637.0,34.32,1,1,0.05,5.39
-Central,Franche-Comté,France,637.0,163.002,4,4,0.05,25.59
-EMEA,Grad Zagreb,Croatia,634.0,167.28,4,4,0.05,26.38
-Central,Auvergne,France,633.0,152.904,5,5,0.05,24.16
-Central Asia,Chittagong,Bangladesh,632.0,248.76,3,3,0.05,39.36
-EMEA,Qom,Iran,626.0,219.18,5,5,0.05,35.01
-Central,East Flanders,Belgium,625.0,161.25,5,5,0.05,25.8
-Africa,Adamaoua,Cameroon,624.0,52.8,3,3,0.05,8.46
-North Asia,Jeju,South Korea,622.0,-22.32,1,1,0.05,-3.59
-Central,North Brabant,Netherlands,621.0,-177.084,6,6,0.05,-28.52
-North Asia,Gyeonggi,South Korea,618.0,-45.108000000000004,3,3,0.05,-7.3
-Central Asia,Kerala,India,617.0,117.51,4,4,0.05,19.05
-East,Maine,United States,617.0,256.9266,1,1,0.05,41.64
-Africa,Banghazi,Libya,615.0,186.24,3,3,0.05,30.28
-Caribbean,Saint Catherine,Jamaica,614.0,195.12,3,3,0.05,31.78
-EMEA,Kordestan,Iran,609.0,210.84,4,4,0.05,34.62
-Central,Masaya,Nicaragua,607.0,58.74,2,2,0.05,9.68
-Africa,Tanger-Tétouan,Morocco,605.0,191.94,3,3,0.05,31.73
-South,Rio Grande do Norte,Brazil,600.0,-97.82048,2,2,0.05,-16.3
-South,Sergipe,Brazil,599.0,70.98,2,2,0.05,11.85
-Caribbean,Sancti Spíritus,Cuba,596.0,157.94,2,2,0.05,26.5
-Central,Estelí,Nicaragua,593.0,71.0,3,3,0.05,11.97
-EMEA,Kherson,Ukraine,591.0,163.14,2,2,0.05,27.6
-Africa,Diana,Madagascar,589.0,137.13,2,2,0.05,23.28
-South,Santander,Colombia,586.0,181.28,3,3,0.05,30.94
-EMEA,Stavropol',Russia,585.0,93.60000000000001,1,1,0.05,16.0
-Africa,Eastern,Sierra Leone,581.0,57.18000000000001,1,1,0.05,9.84
-South,Provincia de Buenos Aires,Argentina,574.0,-70.292,3,3,0.04,-12.25
-Southeast Asia,Bali,Indonesia,574.0,-36.0693,4,4,0.04,-6.28
-Caribbean,Duarte,Dominican Republic,571.0,29.5538,4,4,0.04,5.18
-EMEA,Ulaanbaatar,Mongolia,570.0,60.93,2,2,0.04,10.69
-Africa,Sidi Bel Abbes,Algeria,569.0,98.67,1,1,0.04,17.34
-Central,Chiriquí,Panama,567.0,-200.56,4,4,0.04,-35.37
-Central,Yoro,Honduras,566.0,-166.268,6,6,0.04,-29.38
-Central Asia,Jharkhand,India,566.0,172.26,4,4,0.04,30.43
-EMEA,Kharkiv,Ukraine,564.0,218.58,6,6,0.04,38.76
-North Asia,Ibaraki,Japan,563.0,-85.41000000000001,1,1,0.04,-15.17
-Central,Hainaut,Belgium,562.0,159.78,3,3,0.04,28.43
-Central Asia,F.C.T.,Pakistan,560.0,48.02100000000001,2,2,0.04,8.58
-North Asia,Gyeongsangnam,South Korea,560.0,92.625,2,2,0.04,16.54
-EMEA,Bacau,Romania,558.0,162.6,2,2,0.04,29.14
-Central,Nebraska,United States,557.0,202.7533,7,7,0.04,36.4
-Central,Matagalpa,Nicaragua,556.0,155.48000000000002,3,3,0.04,27.96
-Central,Brandenburg,Germany,551.0,91.422,3,3,0.04,16.59
-South,Ayacucho,Peru,550.0,-5.192,2,2,0.04,-0.94
-EMEA,Brasov,Romania,549.0,60.03,3,3,0.04,10.93
-EMEA,Mykolayiv,Ukraine,544.0,56.339999999999996,1,1,0.04,10.36
-EMEA,Silesia,Poland,543.0,88.11,4,4,0.04,16.23
-Central Asia,Andhra Pradesh,India,543.0,95.22000000000001,2,2,0.04,17.54
-Africa,Kigali,Rwanda,542.0,131.49,3,3,0.04,24.26
-North Asia,Beijing,China,540.0,134.57999999999998,3,3,0.04,24.92
-North Asia,Gunma,Japan,540.0,-12.93,1,1,0.04,-2.39
-South,Zulia,Venezuela,532.0,-30.523999999999997,4,4,0.04,-5.74
-EMEA,Chisinau,Moldova,532.0,112.38,4,4,0.04,21.12
-EMEA,Constanta,Romania,531.0,90.3,1,1,0.04,17.01
-South,Central,Paraguay,528.0,152.86,4,4,0.04,28.95
-North,Baja California Sur,Mexico,524.0,10.44,1,1,0.04,1.99
-South,Chuquisaca,Bolivia,519.0,129.82,1,1,0.04,25.01
-Africa,Centre,Cameroon,517.0,134.13,3,3,0.04,25.94
-North Asia,Guizhou,China,516.0,120.86999999999999,3,3,0.04,23.42
-Central Asia,Rajshahi,Bangladesh,514.0,98.64,2,2,0.04,19.19
-EMEA,Burgas,Bulgaria,512.0,92.04,1,1,0.04,17.98
-Southeast Asia,T?nh C?n Th?,Vietnam,511.0,29.635800000000003,1,1,0.04,5.8
-Central,Colón,Panama,509.0,-8.52,1,1,0.04,-1.67
-EMEA,Namangan,Uzbekistan,507.0,107.25,2,2,0.04,21.15
-North,Campeche,Mexico,505.0,19.36,5,5,0.04,3.83
-EMEA,Lubusz,Poland,503.0,184.38,1,1,0.04,36.66
-Central,Groningen,Netherlands,501.0,-139.035,4,4,0.04,-27.75
-Caribbean,San Fernando,Trinidad and Tobago,494.0,91.94,3,3,0.04,18.61
-EMEA,Dayr Az Zawr,Syria,493.0,66.36,1,1,0.04,13.46
-South,Pará,Brazil,493.0,136.72,3,3,0.04,27.73
-EMEA,Dhi Qar,Iraq,491.0,80.52,3,3,0.04,16.4
-Central Asia,Western,Sri Lanka,473.0,16.8,1,1,0.04,3.55
-Central,Styria,Austria,471.0,86.16,3,3,0.04,18.29
-Africa,Huambo,Angola,465.0,105.09,2,2,0.04,22.6
-EMEA,Hamadan,Iran,463.0,75.96000000000001,5,5,0.04,16.41
-Central Asia,Jammu and Kashmir,India,463.0,38.669999999999995,2,2,0.04,8.35
-East,New Hampshire,United States,462.0,176.0998,4,4,0.04,38.12
-Africa,Iringa,Tanzania,462.0,-46.332,1,1,0.04,-10.03
-EMEA,Hormozgan,Iran,454.0,129.32999999999998,2,2,0.04,28.49
-EMEA,Mersin,Turkey,452.0,-367.542,9,9,0.04,-81.31
-Central Asia,Hirat,Afghanistan,448.0,128.85,1,1,0.03,28.76
-EMEA,Bihor,Romania,448.0,113.22,2,2,0.03,25.27
-Central Asia,Nangarhar,Afghanistan,447.0,140.31,1,1,0.03,31.39
-North,Hordaland,Norway,445.0,76.95,2,2,0.03,17.29
-EMEA,Brest,Belarus,445.0,120.66,4,4,0.03,27.11
-Africa,Southern,Rwanda,441.0,97.59,2,2,0.03,22.13
-Oceania,Southland,New Zealand,441.0,127.32000000000001,2,2,0.03,28.87
-Africa,Constantine,Algeria,440.0,117.96000000000001,2,2,0.03,26.81
-Africa,Arusha,Tanzania,438.0,130.74,2,2,0.03,29.85
-Africa,Djelfa,Algeria,436.0,84.36,2,2,0.03,19.35
-Central Asia,Assam,India,432.0,108.81,2,2,0.03,25.19
-EMEA,Braila,Romania,428.0,156.12,2,2,0.03,36.48
-North,Dublin,Ireland,423.0,-186.39000000000001,6,6,0.03,-44.06
-Africa,Bamako,Mali,421.0,87.81,4,4,0.03,20.86
-Africa,Vallee Du Bandama,Cote d'Ivoire,415.0,107.76,1,1,0.03,25.97
-Africa,Boeny,Madagascar,414.0,66.24,1,1,0.03,16.0
-North Asia,Daegu,South Korea,414.0,-159.54000000000002,2,2,0.03,-38.54
-EMEA,Shkodër,Albania,412.0,87.50999999999999,1,1,0.03,21.24
-EMEA,Antalya,Turkey,411.0,-356.05199999999996,3,3,0.03,-86.63
-EMEA,Gilan,Iran,408.0,106.05,5,5,0.03,25.99
-EMEA,Esfahan,Iran,406.0,100.05,3,3,0.03,24.64
-EMEA,Yazd,Iran,401.0,101.22,3,3,0.03,25.24
-Africa,Mwanza,Tanzania,400.0,56.04600000000001,4,4,0.03,14.01
-Central,Liège,Belgium,398.0,59.64,1,1,0.03,14.98
-North,Chiapas,Mexico,393.0,61.955999999999996,5,5,0.03,15.76
-Central Asia,Khyber Pakhtunkhwa,Pakistan,393.0,94.02,1,1,0.03,23.92
-Central,Granada,Nicaragua,385.0,129.12,3,3,0.03,33.54
-EMEA,Chernihiv,Ukraine,384.0,116.82,3,3,0.03,30.42
-EMEA,Vienna,Austria,383.0,78.75,5,5,0.03,20.56
-Africa,Khartoum,Sudan,382.0,59.97,3,3,0.03,15.7
-Southeast Asia,Sarawak,Malaysia,378.0,98.19,2,2,0.03,25.98
-North Asia,Aichi,Japan,374.0,68.04,2,2,0.03,18.19
-EMEA,Kaliningrad,Russia,366.0,52.02,4,4,0.03,14.21
-EMEA,Lesser Poland,Poland,360.0,42.21,1,1,0.03,11.73
-EMEA,Mehedinti,Romania,360.0,21.6,1,1,0.03,6.0
-South,Mato Grosso,Brazil,357.0,57.14,1,1,0.03,16.01
-EMEA,Bishkek,Kyrgyzstan,354.0,96.81,4,4,0.03,27.35
-Central Asia,Khulna,Bangladesh,354.0,109.71,1,1,0.03,30.99
-Africa,Lacs,Cote d'Ivoire,352.0,121.32000000000001,1,1,0.03,34.47
-North Asia,Kagawa,Japan,343.0,152.80200000000002,1,1,0.03,44.55
-North Asia,Ulsan,South Korea,341.0,47.675999999999995,1,1,0.03,13.98
-South,Monagas,Venezuela,341.0,21.71712,2,2,0.03,6.37
-South,Porto,Portugal,339.0,-204.495,3,3,0.03,-60.32
-Central Asia,Odisha,India,339.0,101.04,2,2,0.03,29.81
-Oceania,Otago,New Zealand,337.0,-39.480000000000004,1,1,0.03,-11.72
-EMEA,Prague,Czech Republic,334.0,106.32000000000001,5,5,0.03,31.83
-Africa,Guelma,Algeria,331.0,10.530000000000001,1,1,0.03,3.18
-Central Asia,Uttarakhand,India,330.0,97.83,2,2,0.03,29.65
-Africa,Ashanti,Ghana,330.0,54.21,2,2,0.03,16.43
-South,Friuli-Venezia Giulia,Italy,324.0,45.75,2,2,0.03,14.12
-Southeast Asia,Trengganu,Malaysia,324.0,79.74000000000001,2,2,0.03,24.61
-South,Liguria,Italy,321.0,142.70999999999998,3,3,0.03,44.46
-Southeast Asia,Sumatera Barat,Indonesia,319.0,-132.795,4,4,0.02,-41.63
-Africa,Gezira,Sudan,317.0,76.86,3,3,0.02,24.25
-Africa,Kasai-Occidental,Democratic Republic of the Congo,316.0,47.64,3,3,0.02,15.08
-Africa,Maritime,Togo,312.0,73.28999999999999,4,4,0.02,23.49
-Africa,Bas-Congo,Democratic Republic of the Congo,311.0,61.17,2,2,0.02,19.67
-Africa,Ziguinchor,Senegal,309.0,27.72,1,1,0.02,8.97
-Central,Sonsonate,El Salvador,309.0,91.75999999999999,4,4,0.02,29.7
-South,Pichincha,Ecuador,307.0,28.78,2,2,0.02,9.37
-South,Lisboa,Portugal,304.0,-176.505,3,3,0.02,-58.06
-EMEA,Osh,Kyrgyzstan,302.0,99.03,1,1,0.02,32.79
-Africa,Niassa,Mozambique,301.0,54.510000000000005,1,1,0.02,18.11
-EMEA,Asir,Saudi Arabia,301.0,113.37,2,2,0.02,37.66
-Oceania,Marlborough,New Zealand,299.0,68.76,1,1,0.02,23.0
-South,Piauí,Brazil,298.0,17.93564,2,2,0.02,6.02
-South,Antioquia,Colombia,297.0,46.14,3,3,0.02,15.54
-South,Acre,Brazil,297.0,114.02,2,2,0.02,38.39
-South,Valle del Cauca,Colombia,292.0,66.7,2,2,0.02,22.84
-West,Nevada,United States,287.0,98.6599,6,6,0.02,34.38
-EMEA,Cherkasy,Ukraine,287.0,116.88000000000001,2,2,0.02,40.72
-EMEA,Ardabil,Iran,286.0,107.16,3,3,0.02,37.47
-Southeast Asia,Selangor,Malaysia,285.0,71.91,2,2,0.02,25.23
-North,Wales,United Kingdom,285.0,39.120000000000005,2,2,0.02,13.73
-North,Buskerud,Norway,284.0,125.16000000000001,2,2,0.02,44.07
-Central,Vaud,Switzerland,283.0,12.57,2,2,0.02,4.44
-Caribbean,La Vega,Dominican Republic,282.0,1.7719999999999976,2,2,0.02,0.63
-Africa,Kano,Nigeria,282.0,-359.997,4,4,0.02,-127.66
-EMEA,Gaziantep,Turkey,281.0,-255.102,3,3,0.02,-90.78
-Africa,Nyanza,Kenya,281.0,32.910000000000004,1,1,0.02,11.71
-South,Misiones,Argentina,278.0,-128.388,1,1,0.02,-46.18
-Caribbean,Mayabeque,Cuba,278.0,116.8,1,1,0.02,42.01
-Africa,Southern,Zambia,278.0,55.47,1,1,0.02,19.95
-Africa,Rivers,Nigeria,277.0,-389.808,5,5,0.02,-140.72
-South,Piura,Peru,276.0,-55.248,1,1,0.02,-20.02
-South,Corrientes,Argentina,276.0,-62.53,1,1,0.02,-22.66
-South,Santiago del Estero,Argentina,275.0,24.769999999999996,1,1,0.02,9.01
-North Asia,Hong Kong,Hong Kong,274.0,73.08,2,2,0.02,26.67
-Africa,Ruvuma,Tanzania,273.0,-12.204,1,1,0.02,-4.47
-Africa,Ash Sharqiyah,Egypt,273.0,68.76,1,1,0.02,25.19
-Southeast Asia,Sulawesi Utara,Indonesia,273.0,-97.81139999999999,1,1,0.02,-35.83
-EMEA,Greater Poland,Poland,271.0,69.24000000000001,2,2,0.02,25.55
-South,Santa Cruz,Bolivia,270.0,47.68,2,2,0.02,17.66
-North,Zacatecas,Mexico,269.0,-2.0119999999999996,1,1,0.02,-0.75
-Caribbean,Matanzas,Cuba,268.0,55.22,4,4,0.02,20.6
-South,Tolima,Colombia,266.0,46.040000000000006,3,3,0.02,17.31
-South,Federal District,Brazil,266.0,48.58,2,2,0.02,18.26
-Southeast Asia,Nakhon Ratchasima,Thailand,265.0,-79.953,2,2,0.02,-30.17
-Africa,Djibouti,Djibouti,264.0,65.61,2,2,0.02,24.85
-EMEA,Lodz,Poland,264.0,65.31,3,3,0.02,24.74
-Africa,Orientale,Democratic Republic of the Congo,262.0,77.67,2,2,0.02,29.65
-EMEA,Denizli,Turkey,261.0,-211.314,2,2,0.02,-80.96
-Africa,Marrakech-Tensift-El Haouz,Morocco,258.0,70.56,2,2,0.02,27.35
-Africa,Alibori,Benin,257.0,31.08,1,1,0.02,12.09
-Southeast Asia,Jambi,Indonesia,257.0,46.269,1,1,0.02,18.0
-EMEA,Galati,Romania,255.0,85.11,2,2,0.02,33.38
-EMEA,Arkhangel'sk,Russia,255.0,99.27000000000001,3,3,0.02,38.93
-EMEA,Vitsyebsk,Belarus,255.0,54.18,1,1,0.02,21.25
-Africa,Limpopo,South Africa,252.0,108.36,1,1,0.02,43.0
-EMEA,Bursa,Turkey,249.0,-166.278,4,4,0.02,-66.78
-South,Montevideo,Uruguay,248.0,52.52,5,5,0.02,21.18
-EMEA,Podgorica,Montenegro,246.0,93.48,1,1,0.02,38.0
-Africa,Niamey,Niger,245.0,49.47,3,3,0.02,20.19
-North,Cork,Ireland,244.0,-40.68,3,3,0.02,-16.67
-South,Alabama,United States,243.0,77.8354,5,5,0.02,32.03
-Southeast Asia,Negeri Sembilan,Malaysia,242.0,66.33,1,1,0.02,27.41
-Oceania,Hawke's Bay,New Zealand,242.0,108.42,2,2,0.02,44.8
-South,Magallanes y Antártica Chilena,Chile,239.0,86.08,1,1,0.02,36.02
-EMEA,Corum,Turkey,236.0,-191.52,2,2,0.02,-81.15
-Africa,Nord,Cameroon,236.0,36.27,4,4,0.02,15.37
-Central,Cuscatlán,El Salvador,235.0,54.84,3,3,0.02,23.34
-Africa,Free State,South Africa,235.0,89.4,1,1,0.02,38.04
-Africa,Zinder,Niger,232.0,71.76,1,1,0.02,30.93
-South,La Pampa,Argentina,230.0,-85.556,1,1,0.02,-37.2
-South,Anzoátegui,Venezuela,229.0,-42.379999999999995,1,1,0.02,-18.51
-EMEA,Kirovohrad,Ukraine,229.0,36.6,1,1,0.02,15.98
-Central,Champagne-Ardenne,France,228.0,-125.565,2,2,0.02,-55.07
-Africa,Kaduna,Nigeria,222.0,-307.71,5,5,0.02,-138.61
-Africa,Asyut,Egypt,222.0,62.7,1,1,0.02,28.24
-Africa,Taza-Al Hoceima-Taounate,Morocco,221.0,30.33,2,2,0.02,13.72
-Africa,Tunis,Tunisia,219.0,59.97,3,3,0.02,27.38
-Africa,Kayes,Mali,219.0,55.89,1,1,0.02,25.52
-Southeast Asia,Kalimantan Timur,Indonesia,219.0,-89.3343,3,3,0.02,-40.79
-EMEA,Varna,Bulgaria,218.0,32.879999999999995,3,3,0.02,15.08
-EMEA,Hunedoara,Romania,218.0,74.75999999999999,1,1,0.02,34.29
-Africa,Kigoma,Tanzania,218.0,25.53,2,2,0.02,11.71
-Central,Quezaltenango,Guatemala,214.0,51.660000000000004,3,3,0.02,24.14
-EMEA,Plovdiv,Bulgaria,214.0,85.22999999999999,2,2,0.02,39.83
-Central Asia,Chandigarh,India,212.0,83.97,1,1,0.02,39.61
-Africa,Kassala,Sudan,212.0,86.88,1,1,0.02,40.98
-North Asia,Busan,South Korea,211.0,-118.23,1,1,0.02,-56.03
-Central,Burgundy,France,211.0,34.704,2,2,0.02,16.45
-EMEA,Sibiu,Romania,210.0,53.64,1,1,0.02,25.54
-Africa,Equateur,Democratic Republic of the Congo,207.0,76.56,1,1,0.02,36.99
-Africa,Littoral,Cameroon,206.0,54.089999999999996,2,2,0.02,26.26
-Africa,Haute-Matsiatra,Madagascar,206.0,48.839999999999996,1,1,0.02,23.71
-Central,Chimaltenango,Guatemala,205.0,53.84,1,1,0.02,26.26
-EMEA,Tbilisi,Georgia,205.0,55.56,2,2,0.02,27.1
-East,Vermont,United States,205.0,67.6599,1,1,0.02,33.0
-Southeast Asia,Cordillera,Philippines,204.0,-79.7715,1,1,0.02,-39.1
-Africa,Oyo,Nigeria,203.0,-282.699,6,5,0.02,-139.26
-EMEA,Sivas,Turkey,201.0,-130.974,2,2,0.02,-65.16
-Africa,Gharb-Chrarda-Béni Hssen,Morocco,199.0,91.08,2,2,0.02,45.77
-Africa,Mbeya,Tanzania,198.0,31.44,2,2,0.02,15.88
-EMEA,Homyel',Belarus,198.0,52.41,4,4,0.02,26.47
-South,Valparaíso,Chile,197.0,48.66,2,2,0.02,24.7
-EMEA,Mazandaran,Iran,197.0,43.95,4,4,0.02,22.31
-Central,Overijssel,Netherlands,196.0,-155.77499999999998,4,4,0.02,-79.48
-North,Vest-Agder,Norway,195.0,62.28,1,1,0.02,31.94
-North,Skåne,Sweden,194.0,-27.225,1,1,0.02,-14.03
-Canada,Nova Scotia,Canada,193.0,23.16,1,1,0.02,12.0
-South,Bolivar,Venezuela,191.0,-23.38,1,1,0.01,-12.24
-Central,Zürich,Switzerland,190.0,19.95,1,1,0.01,10.5
-EMEA,Ad Dawhah,Qatar,188.0,89.10000000000001,1,1,0.01,47.39
-Africa,Mostaganem,Algeria,186.0,7.08,2,2,0.01,3.81
-EMEA,Rivne,Ukraine,186.0,82.17,1,1,0.01,44.18
-EMEA,Hims,Syria,185.0,-21.984,2,2,0.01,-11.88
-North Asia,Nagasaki,Japan,182.0,38.07,1,1,0.01,20.92
-EMEA,Karbala',Iraq,180.0,37.71,2,2,0.01,20.95
-EMEA,Moravian-Silesian,Czech Republic,180.0,37.8,1,1,0.01,21.0
-Central,Kansas,United States,176.0,53.0945,3,3,0.01,30.17
-South,Sucre,Venezuela,173.0,-58.612,1,1,0.01,-33.88
-Africa,Annaba,Algeria,173.0,21.39,1,1,0.01,12.36
-EMEA,Lublin,Poland,172.0,116.13000000000001,2,2,0.01,67.52
-South,Aragua,Venezuela,168.0,-44.268,2,2,0.01,-26.35
-Africa,Kankan,Guinea,167.0,28.02,1,1,0.01,16.78
-Africa,Bissau,Guinea-Bissau,167.0,38.43,2,2,0.01,23.01
-EMEA,Kerman,Iran,167.0,9.09,3,3,0.01,5.44
-South,Guárico,Venezuela,162.0,-25.9,2,2,0.01,-15.99
-Africa,Bandundu,Democratic Republic of the Congo,161.0,15.9,1,1,0.01,9.88
-South,Rondônia,Brazil,159.0,29.88,2,2,0.01,18.79
-Africa,Northern,Zambia,157.0,59.19,1,1,0.01,37.7
-North,Rogaland,Norway,156.0,25.08,2,2,0.01,16.08
-EMEA,Konya,Turkey,153.0,-120.732,3,3,0.01,-78.91
-Africa,Skikda,Algeria,153.0,70.08,1,1,0.01,45.8
-Africa,Rift Valley,Kenya,151.0,47.76,2,2,0.01,31.63
-Africa,Litoral,Equatorial Guinea,150.0,44.46,1,1,0.01,29.64
-North Asia,Hebei,China,148.0,19.47,2,2,0.01,13.16
-South,Melilla,Spain,145.0,32.46,1,1,0.01,22.39
-North Asia,Shizuoka,Japan,144.0,63.27,1,1,0.01,43.94
-Africa,Harare,Zimbabwe,143.0,-283.023,4,4,0.01,-197.92
-EMEA,Lorestan,Iran,143.0,51.6,1,1,0.01,36.08
-Southeast Asia,Western Visayas,Philippines,140.0,25.177500000000002,1,1,0.01,17.98
-Africa,Dire Dawa,Ethiopia,138.0,60.36,1,1,0.01,43.74
-South,Quindío,Colombia,138.0,51.04,1,1,0.01,36.99
-EMEA,Ljubljana,Slovenia,136.0,20.16,1,1,0.01,14.82
-Southeast Asia,Maluku,Indonesia,136.0,9.9801,1,1,0.01,7.34
-Africa,Zamfara,Nigeria,136.0,-191.028,1,1,0.01,-140.46
-South,Magdalena,Colombia,135.0,36.56,1,1,0.01,27.08
-EMEA,Gyor,Hungary,134.0,32.43,1,1,0.01,24.2
-Africa,Morogoro,Tanzania,130.0,20.13,1,1,0.01,15.48
-Central,Antwerp,Belgium,130.0,37.29,2,2,0.01,28.68
-Oceania,Manawatu-Wanganui,New Zealand,129.0,28.98,2,2,0.01,22.47
-EMEA,Qaraghandy,Kazakhstan,129.0,-137.487,3,3,0.01,-106.58
-EMEA,Ajman,United Arab Emirates,126.0,-175.626,3,3,0.01,-139.39
-Central,Saarland,Germany,125.0,-1.6920000000000006,1,1,0.01,-1.35
-Africa,Khomas,Namibia,124.0,13.56,2,2,0.01,10.94
-EMEA,Kayseri,Turkey,124.0,-88.01400000000001,3,3,0.01,-70.98
-EMEA,Almaty City,Kazakhstan,122.0,-161.805,3,3,0.01,-132.63
-North,Hovedstaden,Denmark,122.0,-96.063,3,2,0.01,-78.74
-Africa,Al Gharbiyah,Egypt,121.0,41.01,1,1,0.01,33.89
-Africa,Thies,Senegal,120.0,21.9,1,1,0.01,18.25
-Africa,Misratah,Libya,116.0,22.740000000000002,1,1,0.01,19.6
-EMEA,Sevastopol',Ukraine,116.0,30.06,1,1,0.01,25.91
-Africa,South Kivu,Democratic Republic of the Congo,114.0,4.65,1,1,0.01,4.08
-Africa,Diffa,Niger,113.0,26.76,1,1,0.01,23.68
-EMEA,Irkutsk,Russia,113.0,53.940000000000005,1,1,0.01,47.73
-Central Asia,Sylhet,Bangladesh,110.0,36.12,1,1,0.01,32.84
-Central,Limburg,Netherlands,110.0,-82.23,1,1,0.01,-74.75
-Africa,Sud-Ouest,Cameroon,110.0,5.49,1,1,0.01,4.99
-EMEA,Mardin,Turkey,110.0,-106.85399999999998,4,4,0.01,-97.14
-South,Asturias,Spain,109.0,28.944,1,1,0.01,26.55
-Central,Salzburg,Austria,107.0,8.58,1,1,0.01,8.02
-Africa,Shinyanga,Tanzania,107.0,27.81,1,1,0.01,25.99
-EMEA,Balti,Moldova,107.0,25.2,1,1,0.01,23.55
-Africa,Cross River,Nigeria,105.0,-122.928,3,3,0.01,-117.07
-Canada,Newfoundland,Canada,103.0,9.24,1,1,0.01,8.97
-EMEA,Arges,Romania,103.0,12.3,1,1,0.01,11.94
-EMEA,Salzburg,Austria,103.0,26.55,1,1,0.01,25.78
-Canada,Manitoba,Canada,102.0,16.98,2,2,0.01,16.65
-North,Finland Proper,Finland,100.0,16.02,1,1,0.01,16.02
-Central Asia,Baluchistan,Pakistan,100.0,-48.495000000000005,2,2,0.01,-48.5
-North Asia,Taipei City,Taiwan,99.0,24.360000000000003,2,2,0.01,24.61
-Africa,Northern,Ghana,99.0,15.69,2,2,0.01,15.85
-Africa,Souss-Massa-Draâ,Morocco,99.0,11.1,2,2,0.01,11.21
-Africa,Plateau,Nigeria,94.0,-110.982,3,3,0.01,-118.07
-EMEA,Arbil,Iraq,94.0,37.739999999999995,2,2,0.01,40.15
-Southeast Asia,Kalimantan Barat,Indonesia,92.0,-4.5993,2,2,0.01,-5.0
-North,Värmland,Sweden,92.0,-34.2,1,1,0.01,-37.17
-Africa,Al Minya,Egypt,92.0,20.91,3,3,0.01,22.73
-North,Guerrero,Mexico,91.0,-87.34400000000001,1,1,0.01,-95.98
-North,Uppsala,Sweden,91.0,-61.65,1,1,0.01,-67.75
-EMEA,Trabzon,Turkey,90.0,-53.184,2,2,0.01,-59.09
-Caribbean,San Cristóbal,Dominican Republic,90.0,0.42399999999999993,3,3,0.01,0.47
-EMEA,Eskisehir,Turkey,89.0,-57.678000000000004,3,3,0.01,-64.81
-Africa,Littoral,Benin,88.0,30.72,2,2,0.01,34.91
-Africa,Anambra,Nigeria,88.0,-118.554,2,2,0.01,-134.72
-Oceania,Taranaki,New Zealand,88.0,21.96,1,1,0.01,24.95
-Central,Corsica,France,88.0,15.84,1,1,0.01,18.0
-Africa,Cabo Delgado,Mozambique,88.0,7.32,1,1,0.01,8.32
-EMEA,Diyarbakir,Turkey,88.0,-69.03,2,2,0.01,-78.44
-EMEA,Ta'izz,Yemen,88.0,-161.26500000000001,2,2,0.01,-183.26
-South,Espírito Santo,Brazil,86.0,31.4,1,1,0.01,36.51
-South,Basilicata,Italy,86.0,-81.984,1,1,0.01,-95.33
-Africa,Edo,Nigeria,86.0,-106.938,3,3,0.01,-124.35
-Africa,Tlemcen,Algeria,84.0,14.1,1,1,0.01,16.79
-EMEA,Zhytomyr,Ukraine,83.0,36.09,1,1,0.01,43.48
-North Asia,Fukuoka,Japan,83.0,19.98,1,1,0.01,24.07
-Africa,Niger,Nigeria,83.0,-184.497,1,1,0.01,-222.29
-EMEA,Nevsehir,Turkey,82.0,-64.134,1,1,0.01,-78.21
-Central,Basel-Stadt,Switzerland,81.0,19.11,2,2,0.01,23.59
-North Asia,Xinjiang Uygur,China,79.0,9.45,1,1,0.01,11.96
-EMEA,Korçë,Albania,77.0,6.63,1,1,0.01,8.61
-South,Oruro,Bolivia,77.0,126.16,1,1,0.01,163.84
-Africa,Kwara,Nigeria,75.0,-96.345,2,2,0.01,-128.46
-EMEA,Kahramanmaras,Turkey,74.0,-47.592,2,2,0.01,-64.31
-EMEA,Vilnius,Lithuania,74.0,-99.876,2,2,0.01,-134.97
-Africa,Ouémé,Benin,74.0,6.66,2,2,0.01,9.0
-South,Cundinamarca,Colombia,73.0,27.46,1,1,0.01,37.62
-EMEA,Panevezys,Lithuania,73.0,-82.683,1,1,0.01,-113.26
-EMEA,Sirnak,Turkey,73.0,-34.506,1,1,0.01,-47.27
-Southeast Asia,Kiên Giang,Vietnam,72.0,-5.2839,1,1,0.01,-7.34
-Africa,Enugu,Nigeria,71.0,-134.784,3,3,0.01,-189.84
-EMEA,Podlaskie,Poland,68.0,10.2,1,1,0.01,15.0
-South,Arica y Parinacota,Chile,68.0,9.48,1,1,0.01,13.94
-South,Portuguesa,Venezuela,67.0,-33.408,1,1,0.01,-49.86
-Africa,Imo,Nigeria,66.0,-132.891,2,2,0.01,-201.35
-EMEA,Düzce,Turkey,66.0,-75.504,1,1,0.01,-114.4
-EMEA,Opole,Poland,62.0,9.93,2,2,0.0,16.02
-EMEA,Qostanay,Kazakhstan,62.0,-111.80100000000002,2,2,0.0,-180.32
-North Asia,Chiba,Japan,62.0,24.3,1,1,0.0,39.19
-North Asia,Aomori,Japan,59.0,11.07,1,1,0.0,18.76
-EMEA,Stara Zagora,Bulgaria,59.0,22.35,1,1,0.0,37.88
-Africa,Atakora,Benin,59.0,4.14,1,1,0.0,7.02
-EMEA,Pleven,Bulgaria,56.0,14.1,1,1,0.0,25.18
-EMEA,Maysan,Iraq,56.0,14.1,1,1,0.0,25.18
-South,Huila,Colombia,54.0,20.3,1,1,0.0,37.59
-Africa,Sud,Cameroon,53.0,24.33,1,1,0.0,45.91
-Africa,Plateaux,Togo,53.0,21.72,1,1,0.0,40.98
-Africa,Nord-Ouest,Cameroon,53.0,18.48,1,1,0.0,34.87
-Africa,Ondo,Nigeria,53.0,-54.828,3,3,0.0,-103.45
-Africa,Bujumbura-Mairie,Burundi,51.0,22.8,1,1,0.0,44.71
-EMEA,Almaty,Kazakhstan,50.0,-83.397,1,1,0.0,-166.79
-South,Miranda,Venezuela,50.0,1.672,1,1,0.0,3.34
-Africa,Grand Gedeh,Liberia,49.0,11.85,1,1,0.0,24.18
-Africa,Katsina,Nigeria,48.0,-63.876,2,2,0.0,-133.07
-Central,Gelderland,Netherlands,47.0,-21.45,1,1,0.0,-45.64
-South,Ceuta,Spain,46.0,0.0,1,1,0.0,0.0
-South,Catamarca,Argentina,46.0,-27.36,1,1,0.0,-59.48
-Africa,Bauchi,Nigeria,46.0,-82.128,1,1,0.0,-178.54
-South,San Juan,Argentina,45.0,0.744,1,1,0.0,1.65
-North Asia,Hainan,China,44.0,11.28,1,1,0.0,25.64
-EMEA,South Khorasan,Iran,44.0,14.46,1,1,0.0,32.86
-EMEA,Sanliurfa,Turkey,44.0,-41.873999999999995,2,2,0.0,-95.17
-Central,Utrecht,Netherlands,44.0,-27.03,3,3,0.0,-61.43
-EMEA,Usak,Turkey,43.0,-36.252,1,1,0.0,-84.31
-North Asia,Daejeon,South Korea,42.0,-31.95,1,1,0.0,-76.07
-Central,Friesland,Netherlands,42.0,-26.13,1,1,0.0,-62.21
-South,Salta,Argentina,42.0,-14.602,2,2,0.0,-34.77
-South,Puno,Peru,42.0,-10.132,1,1,0.0,-24.12
-EMEA,Bryansk,Russia,41.0,4.95,1,1,0.0,12.07
-South,Loreto,Peru,40.0,-9.744,1,1,0.0,-24.36
-Africa,Central,Ghana,40.0,10.44,1,1,0.0,26.1
-Africa,Bechar,Algeria,40.0,19.14,1,1,0.0,47.85
-Africa,Sokoto,Nigeria,38.0,-68.688,1,1,0.0,-180.76
-Caribbean,Peravia,Dominican Republic,37.0,-4.736,1,1,0.0,-12.8
-South,Manabi,Ecuador,36.0,8.2,1,1,0.0,22.78
-Africa,Gombe,Nigeria,35.0,-27.963,1,1,0.0,-79.89
-EMEA,Kabardino-Balkariya,Russia,35.0,3.12,1,1,0.0,8.91
-East,District of Columbia,United States,34.0,13.2288,1,1,0.0,38.91
-Africa,Abia,Nigeria,34.0,-58.269,2,2,0.0,-171.38
-EMEA,Igdir,Turkey,34.0,-29.37,1,1,0.0,-86.38
-EMEA,Zaporizhzhya,Ukraine,33.0,10.86,1,1,0.0,32.91
-EMEA,Plzen,Czech Republic,32.0,12.21,1,1,0.0,38.16
-Africa,Akwa Ibom,Nigeria,31.0,-22.74,1,1,0.0,-73.35
-Africa,Benguela,Angola,30.0,0.6,1,1,0.0,2.0
-EMEA,Malatya,Turkey,29.0,-24.648000000000003,1,1,0.0,-84.99
-North Asia,Ningxia,China,29.0,4.62,1,1,0.0,15.93
-Central,Limburg,Belgium,29.0,7.8,1,1,0.0,26.9
-Africa,Abuja Capital Territory,Nigeria,29.0,-55.632,1,1,0.0,-191.83
-Africa,Borno,Nigeria,28.0,-42.966,1,1,0.0,-153.45
-EMEA,Batman,Turkey,28.0,-28.188,2,2,0.0,-100.67
-Africa,Doukkala-Abda,Morocco,28.0,13.92,1,1,0.0,49.71
-EMEA,Salah Ad Din,Iraq,27.0,0.0,1,1,0.0,0.0
-EMEA,Poltava,Ukraine,27.0,9.03,1,1,0.0,33.44
-North Asia,Tottori,Japan,27.0,13.68,1,1,0.0,50.67
-EMEA,Voronezh,Russia,26.0,0.51,1,1,0.0,1.96
-Africa,Bulawayo,Zimbabwe,26.0,-51.443999999999996,2,2,0.0,-197.86
-Africa,Bejaia,Algeria,25.0,10.86,1,1,0.0,43.44
-EMEA,Hradec Kralove,Czech Republic,25.0,6.84,1,1,0.0,27.36
-South,Entre Ríos,Argentina,24.0,3.12,1,1,0.0,13.0
-South,Callao,Peru,24.0,-3.7039999999999997,1,1,0.0,-15.43
-Africa,Kampala,Uganda,23.0,-17.669999999999998,2,2,0.0,-76.83
-South,Ucayali,Peru,22.0,-6.72,1,1,0.0,-30.55
-South,Córdoba,Colombia,22.0,0.0,1,1,0.0,0.0
-EMEA,Belgorod,Russia,22.0,10.68,1,1,0.0,48.55
-Africa,Fès-Boulemane,Morocco,22.0,10.68,1,1,0.0,48.55
-EMEA,Erzurum,Turkey,21.0,-22.068,1,1,0.0,-105.09
-South,Táchira,Venezuela,20.0,0.984,1,1,0.0,4.92
-Africa,Adamawa,Nigeria,19.0,-21.125999999999998,1,1,0.0,-111.19
-South,Jujuy,Argentina,19.0,-8.352,1,1,0.0,-43.96
-EMEA,Manisa,Turkey,19.0,-12.252,1,1,0.0,-64.48
-Africa,Bani Suwayf,Egypt,19.0,4.2,1,1,0.0,22.11
-Africa,Woqooyi Galbeed,Somalia,19.0,9.42,1,1,0.0,49.58
-Africa,Jubbada Hoose,Somalia,18.0,6.48,1,1,0.0,36.0
-Africa,Delta,Nigeria,18.0,-35.505,2,2,0.0,-197.25
-EMEA,Pavlodar,Kazakhstan,18.0,-17.994,1,1,0.0,-99.97
-South,Coimbra,Portugal,17.0,-4.77,1,1,0.0,-28.06
-Africa,White Nile,Sudan,16.0,5.1,1,1,0.0,31.87
-Africa,Yobe,Nigeria,16.0,-21.984,1,1,0.0,-137.4
-EMEA,Balikesir,Turkey,14.0,-11.442,3,3,0.0,-81.73
-Southeast Asia,Kalimantan Selatan,Indonesia,14.0,-4.5039,1,1,0.0,-32.17
-EMEA,Canakkale,Turkey,14.0,-15.27,1,1,0.0,-109.07
-EMEA,Buzau,Romania,14.0,5.01,1,1,0.0,35.79
-EMEA,Kaunas,Lithuania,13.0,-19.08,1,1,0.0,-146.77
-EMEA,Ordu,Turkey,13.0,-6.012,1,1,0.0,-46.25
-Africa,Nouakchott,Mauritania,13.0,0.24,1,1,0.0,1.85
-EMEA,Kocaeli,Turkey,12.0,-9.876,1,1,0.0,-82.3
-EMEA,Vlorë,Albania,11.0,2.01,1,1,0.0,18.27
-South,Lara,Venezuela,11.0,-3.288,1,1,0.0,-29.89
-Africa,Benue,Nigeria,10.0,-18.03,1,1,0.0,-180.3
-Africa,Fromager,Cote d'Ivoire,10.0,3.51,1,1,0.0,35.1
-Oceania,Gisborne,New Zealand,9.0,-10.668,1,1,0.0,-118.53
-EMEA,Bushehr,Iran,8.0,3.21,1,1,0.0,40.12
-Africa,Chaouia-Ouardigha,Morocco,7.0,2.76,1,1,0.0,39.43
-Oceania,National Capital,Papua New Guinea,7.0,-2.49,1,1,0.0,-35.57
-Africa,Osun,Nigeria,6.0,-3.969,1,1,0.0,-66.15
-EMEA,Andijan,Uzbekistan,6.0,2.37,1,1,0.0,39.5
-Caribbean,Martinique,Martinique,6.0,1.9,1,1,0.0,31.67
-EMEA,Aydin,Turkey,6.0,-5.0760000000000005,2,2,0.0,-84.6
-EMEA,Bingol,Turkey,5.0,-6.72,1,1,0.0,-134.4
-EMEA,Ashgabat,Turkmenistan,4.0,-3.309,1,1,0.0,-82.72
-EMEA,Khatlon,Tajikistan,4.0,-7.992,1,1,0.0,-199.8
+North,England,United Kingdom,485166,99907.731,699,505,3.84,20.59
+West,California,United States,457731,76381.38709999999,1021,577,3.62,16.69
+Central,Ile-de-France,France,317818,44055.924,468,383,2.51,13.86
+East,New York,United States,310914,74038.5486,562,415,2.46,23.81
+Oceania,New South Wales,Australia,270509,45273.514,388,321,2.14,16.74
+Oceania,Queensland,Australia,238311,21608.754,374,296,1.88,9.07
+Central,North Rhine-Westphalia,Germany,216458,42347.871,336,293,1.71,19.56
+Central,Texas,United States,170187,-25729.3563,487,370,1.35,-15.12
+Central,San Salvador,El Salvador,153648,35883.377,307,257,1.22,23.35
+Oceania,Victoria,Australia,151788,14929.08,252,212,1.2,9.84
+Southeast Asia,National Capital,Philippines,149257,-12647.4795,272,232,1.18,-8.47
+West,Washington,United States,138656,33402.6517,256,224,1.1,24.09
+North,Distrito Federal,Mexico,128428,20081.63188,248,210,1.02,15.64
+East,Pennsylvania,United States,116522,-15559.9603,288,257,0.92,-13.35
+Central,Provence-Alpes-Côte d'Azur,France,114368,16858.0515,200,186,0.9,14.74
+Oceania,Western Australia,Australia,111084,14249.778,149,129,0.88,12.83
+Central,Guatemala,Guatemala,103650,21130.49868,193,166,0.82,20.39
+Central Asia,Maharashtra,India,101325,16105.755,147,137,0.8,15.9
+South,São Paulo,Brazil,98418,21878.02388,207,178,0.78,22.23
+North Asia,Guangdong,China,96096,19668.96,127,120,0.76,20.47
+Southeast Asia,Jakarta,Indonesia,94318,3826.9842,164,144,0.75,4.06
+Southeast Asia,Jawa Barat,Indonesia,91970,3515.5642,151,140,0.73,3.82
+South,Florida,United States,89479,-3399.3017,200,181,0.71,-3.8
+Central,Managua,Nicaragua,88974,19534.06644,193,168,0.7,21.95
+Central,Illinois,United States,80162,-12607.887,276,237,0.63,-15.73
+Caribbean,Santo Domingo,Dominican Republic,78710,-3569.59656,238,200,0.62,-4.54
+East,Ohio,United States,78253,-16971.3766,236,202,0.62,-21.69
+Central,Rhône-Alpes,France,76548,14245.704,113,103,0.61,18.61
+Central Asia,Uttar Pradesh,India,76298,17041.29,104,95,0.6,22.34
+Central,Michigan,United States,76281,24463.1876,117,106,0.6,32.07
+Southeast Asia,Bangkok,Thailand,76045,-7124.8977,132,122,0.6,-9.37
+Oceania,South Australia,Australia,75552,11351.802,98,94,0.6,15.03
+South,Virginia,United States,70641,18597.9504,115,107,0.56,26.33
+South,Madrid,Spain,64381,14687.172,114,115,0.51,22.81
+Central,Berlin,Germany,61918,6872.1285,105,92,0.49,11.1
+Central,Bavaria,Germany,58872,10869.0675,99,90,0.47,18.46
+North Asia,Shandong,China,57395,13956.981,61,60,0.45,24.32
+Central,Lower Saxony,Germany,56149,-2226.519,71,69,0.44,-3.97
+South,North Carolina,United States,55604,-7490.912200000001,136,122,0.44,-13.47
+North Asia,Jiangsu,China,55335,11243.454,61,61,0.44,20.32
+Central,Nord-Pas-de-Calais,France,54994,6348.5145,91,86,0.43,11.54
+Central,Vienna,Austria,53630,13318.65,103,98,0.42,24.83
+Central,Indiana,United States,53549,18382.9363,73,70,0.42,34.33
+Central Asia,Tamil Nadu,India,51915,9992.4,65,63,0.41,19.25
+Africa,Gauteng,South Africa,51608,11200.92,112,109,0.41,21.7
+South,Lazio,Italy,50409,2075.43,91,84,0.4,4.12
+Southeast Asia,Jawa Timur,Indonesia,50365,1637.7053999999998,87,79,0.4,3.25
+South,Catalonia,Spain,49177,5699.598,72,71,0.39,11.59
+South,Georgia,United States,49103,16250.043300000001,91,83,0.39,33.09
+Central Asia,Dhaka,Bangladesh,48402,12286.81,55,54,0.38,25.38
+Central,Francisco Morazán,Honduras,48061,-15007.41608,178,160,0.38,-31.23
+Central,Baden-Württemberg,Germany,46982,9743.0505,83,82,0.37,20.74
+Central Asia,Punjab,Pakistan,46067,-17700.6,90,85,0.36,-38.42
+Oceania,Auckland,New Zealand,43729,-10929.642,119,111,0.35,-24.99
+North,Jalisco,Mexico,43299,6188.32556,119,109,0.34,14.29
+Southeast Asia,Ho Chí Minh City,Vietnam,43263,-5.757600000000144,78,74,0.34,-0.01
+Africa,Kinshasa,Democratic Republic of the Congo,42533,9976.26,96,94,0.34,23.46
+North Asia,Heilongjiang,China,42028,8833.053,49,48,0.33,21.02
+Central,Panama,Panama,41504,-14978.49936,172,159,0.33,-36.09
+North Asia,Liaoning,China,41387,8514.228,55,53,0.33,20.57
+Central,Aquitaine,France,41133,6147.7755,74,67,0.33,14.95
+North,Nuevo León,Mexico,41069,4675.639999999999,67,64,0.32,11.38
+Central,Hamburg,Germany,40431,10379.373,53,52,0.32,25.67
+Southeast Asia,Singapore,Singapore,40285,8853.06,72,65,0.32,21.98
+Southeast Asia,Sumatera Utara,Indonesia,39576,299.49389999999994,63,62,0.31,0.76
+Africa,Al Qahirah,Egypt,38436,8528.1,126,115,0.3,22.19
+North,Guanajuato,Mexico,36896,6170.77428,78,73,0.29,16.72
+Oceania,Wellington,New Zealand,36690,9796.17,53,49,0.29,26.7
+South,Kentucky,United States,36598,11199.6966,61,58,0.29,30.6
+North Asia,Sichuan,China,36530,7982.64,42,40,0.29,21.85
+East,New Jersey,United States,35763,9772.9138,61,61,0.28,27.33
+Canada,Ontario,Canada,35451,9079.5,103,95,0.28,25.61
+South,Andalusía,Spain,35336,7112.187,53,54,0.28,20.13
+West,Arizona,United States,35283,-3427.9246,108,100,0.28,-9.72
+South,Lombardy,Italy,35024,-41.321999999999804,79,79,0.28,-0.12
+North,Puebla,Mexico,35022,5553.3344,64,61,0.28,15.86
+North,México,Mexico,34592,6357.80236,83,80,0.27,18.38
+Central,Pays de la Loire,France,34357,956.184,66,67,0.27,2.78
+Southeast Asia,Yangon,Myanmar (Burma),34144,-2109.2583,58,56,0.27,-6.18
+Central,Midi-Pyrénées,France,34142,-6465.723,63,58,0.27,-18.94
+North Asia,Anhui,China,34108,8742.33,34,33,0.27,25.63
+North,Chihuahua,Mexico,33287,6227.24784,68,66,0.26,18.71
+Oceania,Australian Capital Territory,Australia,33160,-5755.95,80,77,0.26,-17.36
+EMEA,Ar Riyad,Saudi Arabia,33031,8689.14,73,70,0.26,26.31
+South,Minas Gerais,Brazil,32653,-2369.11816,66,63,0.26,-7.26
+North,Scotland,United Kingdom,32535,8570.601,63,62,0.26,26.34
+Caribbean,Santiago de Cuba,Cuba,32456,7301.86776,71,68,0.26,22.5
+North Asia,Beijing,China,32308,4296.974999999999,30,30,0.26,13.3
+Central,Wisconsin,United States,32125,8401.8004,53,52,0.25,26.15
+West,Colorado,United States,32110,-6527.8579,79,75,0.25,-20.33
+Central Asia,Karnataka,India,31805,9290.34,57,56,0.25,29.21
+Central,Hesse,Germany,31314,6579.3060000000005,54,52,0.25,21.01
+North Asia,Shanghai,China,31276,8533.632,42,41,0.25,27.28
+EMEA,Istanbul,Turkey,31041,-29033.7,202,178,0.25,-93.53
+Central Asia,Delhi,India,31025,5568.72,30,30,0.25,17.95
+Central Asia,Rajasthan,India,30994,7041.03,49,45,0.25,22.72
+South,Valenciana,Spain,30725,6228.507,58,57,0.24,20.27
+Africa,Grand Casablanca,Morocco,30698,7118.13,64,62,0.24,23.19
+South,Tennessee,United States,30662,-5341.6936,91,84,0.24,-17.42
+South,Tuscany,Italy,30573,4563.834,42,40,0.24,14.93
+Oceania,Tasmania,Australia,30385,452.4150000000001,59,58,0.24,1.49
+Central,Minnesota,United States,29865,10823.187399999999,44,42,0.24,36.24
+Central,Alsace,France,29845,4476.195,43,43,0.24,15.0
+Central Asia,Gujarat,India,29293,8090.76,40,40,0.23,27.62
+EMEA,Baghdad,Iraq,28875,7363.92,85,79,0.23,25.5
+East,Massachusetts,United States,28639,6785.5016,62,62,0.23,23.69
+Central Asia,Bihar,India,28614,6139.08,21,21,0.23,21.45
+South,Buenos Aires,Argentina,28577,-8567.88556,85,80,0.23,-29.98
+South,Emilia-Romagna,Italy,27780,1698.3539999999998,64,62,0.22,6.11
+Central,Brittany,France,27633,5837.466,43,44,0.22,21.12
+East,Delaware,United States,27453,9977.3748,44,43,0.22,36.34
+Central Asia,Madhya Pradesh,India,27072,6268.02,37,37,0.21,23.15
+North,Baja California,Mexico,27014,4584.78396,63,62,0.21,16.97
+North Asia,Zhejiang,China,26956,5334.096,36,34,0.21,19.79
+North Asia,Hubei,China,26641,309.45000000000005,59,59,0.21,1.16
+Central,Cortés,Honduras,26201,-8830.166079999999,112,100,0.21,-33.7
+South,Castile and León,Spain,25885,2906.5950000000003,35,32,0.2,11.23
+EMEA,Makkah,Saudi Arabia,25632,5767.71,51,51,0.2,22.5
+Central,Rhineland-Palatinate,Germany,25554,6340.497,32,32,0.2,24.81
+South,Campania,Italy,25533,507.80099999999993,51,51,0.2,1.99
+South,Apulia,Italy,25413,1506.8520000000003,51,45,0.2,5.93
+Southeast Asia,Jawa Tengah,Indonesia,25359,784.2353999999999,50,48,0.2,3.09
+Africa,Katanga,Democratic Republic of the Congo,25335,7037.55,34,34,0.2,27.78
+South,Piedmont,Italy,24950,1623.075,30,30,0.2,6.51
+North,Michoacán,Mexico,24678,4842.85996,46,45,0.2,19.62
+Central Asia,Haryana,India,24654,6565.32,22,20,0.2,26.63
+South,Sicily,Italy,24434,2075.154,55,55,0.19,8.49
+South,Basque Country,Spain,24222,6190.902,32,30,0.19,25.56
+North,Veracruz,Mexico,24040,4686.4872,50,49,0.19,19.49
+Africa,Western Cape,South Africa,23808,5742.54,49,49,0.19,24.12
+North,Coahuila,Mexico,23709,2710.3622,55,55,0.19,11.43
+East,Maryland,United States,23707,7031.1788,46,45,0.19,29.66
+South,Parana,Brazil,23440,6439.53276,39,39,0.19,27.47
+North,Tamaulipas,Mexico,23057,3907.95788,56,54,0.18,16.95
+Central Asia,Chhattisgarh,India,22797,6408.87,23,23,0.18,28.11
+East,Rhode Island,United States,22629,7285.6293,25,25,0.18,32.2
+North,Sinaloa,Mexico,22477,5261.94212,44,44,0.18,23.41
+Central,Upper Normandy,France,22402,3451.8195,35,35,0.18,15.41
+Africa,Dakar,Senegal,22274,5630.85,46,46,0.18,25.28
+Central,Missouri,United States,22207,6436.2105,30,28,0.18,28.98
+North,Stockholm,Sweden,21587,-13806.441,74,72,0.17,-63.96
+North Asia,Henan,China,21231,3241.101,35,33,0.17,15.27
+South,Bogota,Colombia,21112,5187.36976,49,48,0.17,24.57
+South,Rio Grande do Sul,Brazil,20846,4995.4338,38,37,0.16,23.96
+Southeast Asia,Yogyakarta,Indonesia,20843,570.7314,34,33,0.16,2.74
+Central Asia,Kerala,India,20697,4773.96,14,14,0.16,23.07
+Oceania,Waikato,New Zealand,20617,4459.56,16,16,0.16,21.63
+North Asia,Fujian,China,20525,5079.57,22,21,0.16,24.75
+South,Santa Catarina,Brazil,20525,-1847.7686,41,37,0.16,-9.0
+North Asia,Hunan,China,20404,5724.42,36,36,0.16,28.06
+Africa,Al Iskandariyah,Egypt,19900,4591.17,51,50,0.16,23.07
+Central,Languedoc-Roussillon,France,19742,2647.1265,42,41,0.16,13.41
+Central,Oklahoma,United States,19686,4853.956,34,34,0.16,24.66
+Central,Bremen,Germany,19597,4334.031,27,27,0.16,22.12
+South,Alabama,United States,19511,5786.8253,34,34,0.15,29.66
+Africa,Rabat-Salé-Zemmour-Zaer,Morocco,19401,5659.53,58,57,0.15,29.17
+South,Santiago,Chile,19346,4446.4169999999995,50,49,0.15,22.98
+Central Asia,Andhra Pradesh,India,19185,4586.73,28,27,0.15,23.91
+Central,Saxony,Germany,19111,1438.629,42,38,0.15,7.53
+North Asia,Jilin,China,19040,5715.24,28,28,0.15,30.02
+North Asia,Tianjin,China,18699,4400.265,21,21,0.15,23.53
+South,Pernambuco,Brazil,18229,-170.88988000000012,44,44,0.14,-0.94
+North,Uusimaa,Finland,17993,3432.66,26,25,0.14,19.08
+EMEA,Chelyabinsk,Russia,17884,4678.05,28,28,0.14,26.16
+Oceania,Canterbury,New Zealand,17808,3739.02,33,31,0.14,21.0
+South,Bahia,Brazil,17593,-8085.64444,67,66,0.14,-45.96
+Central,Poitou-Charentes,France,17549,2786.6295,20,20,0.14,15.88
+South,Veneto,Italy,17540,2699.1,29,29,0.14,15.39
+Southeast Asia,Phnom Penh,Cambodia,17476,4476.54,21,21,0.14,25.62
+North Asia,Tokyo,Japan,17472,4279.5,25,25,0.14,24.49
+West,Oregon,United States,17431,-1190.4705000000001,56,51,0.14,-6.83
+South,Rio de Janeiro,Brazil,17333,2648.32204,36,36,0.14,15.28
+Africa,Lagos,Nigeria,17188,-25922.511,150,138,0.14,-150.82
+Southeast Asia,Kuala Lumpur,Malaysia,17176,4542.93,21,21,0.14,26.45
+Central,León,Nicaragua,17110,3826.55264,30,29,0.14,22.36
+Caribbean,Granma,Cuba,16997,3970.81732,31,31,0.13,23.36
+Central Asia,Kabul,Afghanistan,16951,4410.6900000000005,20,19,0.13,26.02
+South,Maranhão,Brazil,16873,-778.41204,35,34,0.13,-4.61
+West,Nevada,United States,16729,3316.7659000000003,23,23,0.13,19.83
+EMEA,Razavi Khorasan,Iran,16469,4899.99,51,51,0.13,29.75
+Southeast Asia,Calabarzon,Philippines,16390,-2406.975,25,25,0.13,-14.69
+Central,Matagalpa,Nicaragua,16356,3756.6544400000002,20,20,0.13,22.97
+Central Asia,West Bengal,India,16235,2751.72,31,30,0.13,16.95
+Africa,Lagunes,Cote d'Ivoire,16189,4696.8,32,32,0.13,29.01
+Caribbean,Camagüey,Cuba,16108,4944.76268,33,33,0.13,30.7
+Southeast Asia,Kalimantan Timur,Indonesia,16008,471.60479999999995,27,27,0.13,2.95
+Central Asia,Telangana,India,15921,3512.61,33,31,0.13,22.06
+South,Antioquia,Colombia,15671,4308.19732,20,20,0.12,27.49
+Africa,Greater Accra,Ghana,15555,3530.19,37,37,0.12,22.69
+Central,North Brabant,Netherlands,15253,-10552.212,32,30,0.12,-69.18
+Central,North Holland,Netherlands,15220,-7607.3640000000005,44,44,0.12,-49.98
+South,Galicia,Spain,15174,3649.245,15,15,0.12,24.05
+EMEA,Izmir,Turkey,15165,-15729.804,59,59,0.12,-103.72
+North,Yucatán,Mexico,15083,2518.72592,30,30,0.12,16.7
+North Asia,Shanxi,China,14954,2921.346,22,21,0.12,19.54
+Southeast Asia,Sabah,Malaysia,14892,3052.32,18,18,0.12,20.5
+Central,Antwerp,Belgium,14793,3310.7400000000002,21,21,0.12,22.38
+Africa,Luanda,Angola,14679,4157.91,38,38,0.12,28.33
+North Asia,Shizuoka,Japan,14593,5557.71,5,5,0.12,38.08
+Oceania,Northern Territory,Australia,14468,3375.57,20,19,0.11,23.33
+North Asia,Seoul,South Korea,14304,-5368.959,39,37,0.11,-37.53
+North Asia,Gansu,China,14272,4134.456,16,16,0.11,28.97
+Central,South Holland,Netherlands,14184,-6746.43,50,48,0.11,-47.56
+Central Asia,Punjab,India,14008,3035.55,19,18,0.11,21.67
+North,Sonora,Mexico,13998,3013.53744,42,40,0.11,21.53
+EMEA,Dnipropetrovs'k,Ukraine,13904,3858.69,41,40,0.11,27.75
+EMEA,Silesia,Poland,13842,3735.24,32,32,0.11,26.98
+North Asia,Hebei,China,13675,3261.276,22,22,0.11,23.85
+North,Durango,Mexico,13667,1740.81816,25,25,0.11,12.74
+East,Connecticut,United States,13386,3511.4918,45,43,0.11,26.23
+EMEA,Al Basrah,Iraq,13260,3722.52,38,38,0.1,28.07
+Caribbean,Holguín,Cuba,13220,2797.84676,32,30,0.1,21.16
+EMEA,Ankara,Turkey,13188,-12788.55,76,73,0.1,-96.97
+Caribbean,Villa Clara,Cuba,13131,4350.65764,24,24,0.1,33.13
+North Asia,Inner Mongolia,China,13106,3189.69,19,19,0.1,24.34
+Caribbean,Pinar del Río,Cuba,13066,2841.55728,33,30,0.1,21.75
+Caribbean,Santiago,Dominican Republic,12875,-1489.81692,47,47,0.1,-11.57
+Africa,Lusaka,Zambia,12764,4272.06,16,16,0.1,33.47
+South,Federal District,Brazil,12673,2214.77868,18,18,0.1,17.48
+Central,East Flanders,Belgium,12401,2821.4700000000003,16,16,0.1,22.75
+Central,Mecklenburg-Vorpommern,Germany,12318,1482.366,19,19,0.1,12.03
+North,Querétaro,Mexico,12190,2303.6276,22,21,0.1,18.9
+Africa,Centre,Cameroon,12154,3719.55,21,21,0.1,30.6
+Central Asia,Chittagong,Bangladesh,12145,2528.4,15,15,0.1,20.82
+Central Asia,Jharkhand,India,12131,4025.16,14,13,0.1,33.18
+EMEA,Fars,Iran,12004,3721.65,26,25,0.09,31.0
+Southeast Asia,Sumatera Selatan,Indonesia,11984,95.68230000000001,20,20,0.09,0.8
+North,San Luis Potosí,Mexico,11969,2229.30084,30,30,0.09,18.63
+Central,Thuringia,Germany,11923,2904.51,21,20,0.09,24.36
+Central,Chinandega,Nicaragua,11882,2455.2144,23,23,0.09,20.66
+Africa,Dar Es Salaam,Tanzania,11843,3029.616,34,34,0.09,25.58
+Central,Zürich,Switzerland,11706,3393.48,17,17,0.09,28.99
+South,Arkansas,United States,11678,4008.6871,27,27,0.09,34.33
+Africa,Copperbelt,Zambia,11611,2308.02,21,21,0.09,19.88
+EMEA,Kharkiv,Ukraine,11567,2748.33,25,25,0.09,23.76
+Central,Lorraine,France,11476,1838.5245,33,33,0.09,16.02
+Central Asia,Khulna,Bangladesh,11406,2782.17,6,6,0.09,24.39
+Africa,Eastern Cape,South Africa,11231,2999.52,29,30,0.09,26.71
+West,Utah,United States,11223,2546.5335,26,26,0.09,22.69
+North Asia,Yunnan,China,11113,2373.9,13,13,0.09,21.36
+Oceania,Bay of Plenty,New Zealand,11101,3592.83,20,19,0.09,32.36
+North,Dublin,Ireland,11071,-4672.701,36,35,0.09,-42.21
+Southeast Asia,Th? Dô Hà N?i,Vietnam,11052,-1991.5758,27,27,0.09,-18.02
+South,Lima (city),Peru,11009,-3295.64736,40,38,0.09,-29.94
+Caribbean,Guantánamo,Cuba,10944,2131.02356,25,25,0.09,19.47
+Canada,Quebec,Canada,10928,2961.42,31,31,0.09,27.1
+North,Wales,United Kingdom,10869,3421.8179999999998,18,17,0.09,31.48
+Central,Centre,France,10773,2133.0585,25,25,0.09,19.8
+South,Mississippi,United States,10772,3172.9762,26,25,0.09,29.46
+South,Murcia,Spain,10666,1711.548,24,23,0.08,16.05
+South,Lisboa,Portugal,10661,-6334.68,21,20,0.08,-59.42
+Central,Brandenburg,Germany,10541,2895.7019999999998,18,18,0.08,27.47
+North Asia,Guangxi,China,10538,2687.04,16,16,0.08,25.5
+Oceania,Northland,New Zealand,10458,2303.37,13,12,0.08,22.02
+Central,Carinthia,Austria,10381,2832.21,4,4,0.08,27.28
+Central,Utrecht,Netherlands,10222,-5704.113,21,21,0.08,-55.8
+Central,Picardy,France,10186,1541.8605,23,23,0.08,15.14
+North Asia,Chongqing,China,10167,1815.96,26,25,0.08,17.86
+South,Ceará,Brazil,10106,-2286.95316,31,30,0.08,-22.63
+Central,Santa Ana,El Salvador,10085,2582.67564,31,31,0.08,25.61
+Southeast Asia,Sulawesi Tenggara,Indonesia,9815,775.398,9,9,0.08,7.9
+EMEA,Bashkortostan,Russia,9728,2152.8,31,29,0.08,22.13
+Caribbean,Ouest,Haiti,9609,-3801.00436,36,34,0.08,-39.56
+Africa,Analamanga,Madagascar,9604,2505.99,17,17,0.08,26.09
+Canada,British Columbia,Canada,9546,2695.47,24,24,0.08,28.24
+EMEA,Dagestan,Russia,9523,3041.55,25,23,0.08,31.94
+Oceania,Hawke's Bay,New Zealand,9465,2004.51,13,13,0.07,21.18
+North,Quintana Roo,Mexico,9371,2400.1793199999997,18,18,0.07,25.61
+EMEA,Lorestan,Iran,9294,1442.4299999999998,14,14,0.07,15.52
+Southeast Asia,Perak,Malaysia,9282,3312.18,12,12,0.07,35.68
+Africa,Alger,Algeria,9268,2633.28,27,27,0.07,28.41
+EMEA,Arbil,Iraq,9230,1580.7,20,18,0.07,17.13
+South,Louisiana,United States,9219,2196.1023,21,21,0.07,23.82
+Africa,Khartoum,Sudan,9204,1953.33,15,15,0.07,21.22
+South,Paraíba,Brazil,8934,2137.6528,8,8,0.07,23.93
+East,Vermont,United States,8929,2244.9782999999998,6,5,0.07,25.14
+Caribbean,Las Tunas,Cuba,8921,2052.75732,34,34,0.07,23.01
+Central,Saxony-Anhalt,Germany,8851,1503.138,20,20,0.07,16.98
+South,Castile-La Mancha,Spain,8770,1932.09,15,15,0.07,22.03
+South,Pará,Brazil,8726,2439.3392,16,16,0.07,27.95
+Central,Limburg,Belgium,8536,2434.95,9,9,0.07,28.53
+North Asia,Shaanxi,China,8493,1910.949,14,14,0.07,22.5
+Central,Atlántida,Honduras,8491,-3023.03092,26,26,0.07,-35.6
+South,South Carolina,United States,8483,1769.0566,20,19,0.07,20.85
+Central,Estelí,Nicaragua,8455,2135.39532,19,19,0.07,25.26
+South,Goiás,Brazil,8454,1871.33316,23,23,0.07,22.14
+EMEA,Vienna,Austria,8396,2342.19,23,23,0.07,27.9
+EMEA,Donetsk,Ukraine,8376,1809.06,24,23,0.07,21.6
+Africa,Cidade De Maputo,Mozambique,8221,1999.92,11,11,0.07,24.33
+Central,Escuintla,Guatemala,8181,2068.11112,19,19,0.06,25.28
+EMEA,Poltava,Ukraine,8153,2678.34,9,9,0.06,32.85
+EMEA,Sofiya-Grad,Bulgaria,8108,1937.9099999999999,20,18,0.06,23.9
+North,Nayarit,Mexico,8047,1382.44968,11,11,0.06,17.18
+Caribbean,San Pedro de Macorís,Dominican Republic,8016,-1781.01064,19,19,0.06,-22.22
+Central Asia,Jammu and Kashmir,India,7971,2844.24,11,11,0.06,35.68
+Africa,Kano,Nigeria,7950,-10916.211,51,49,0.06,-137.31
+North,Tabasco,Mexico,7898,1008.284,15,15,0.06,12.77
+Central,Quezaltenango,Guatemala,7858,2196.82968,27,26,0.06,27.96
+North,Oslo,Norway,7805,2152.65,17,17,0.06,27.58
+EMEA,Khuzestan,Iran,7755,1698.39,25,25,0.06,21.9
+Africa,Meknès-Tafilalet,Morocco,7755,3147.63,12,12,0.06,40.59
+Central Asia,Uttarakhand,India,7753,1515.33,9,9,0.06,19.55
+North Asia,Taipei City,Taiwan,7648,1818.6,5,5,0.06,23.78
+Caribbean,La Romana,Dominican Republic,7604,-61.20383999999999,26,25,0.06,-0.8
+South,Atlántico,Colombia,7582,1328.20496,16,16,0.06,17.52
+North Asia,Osaka,Japan,7578,2267.085,11,11,0.06,29.92
+North Asia,Oita,Japan,7528,1242.42,8,8,0.06,16.5
+North,Morelos,Mexico,7518,1543.0675999999999,17,17,0.06,20.52
+EMEA,Budapest,Hungary,7471,1943.46,24,23,0.06,26.01
+Africa,Marrakech-Tensift-El Haouz,Morocco,7467,1539.72,14,14,0.06,20.62
+Central,Nebraska,United States,7464,2037.0942,23,23,0.06,27.29
+North Asia,Gyeonggi,South Korea,7443,-1551.957,13,13,0.06,-20.85
+Africa,Nairobi,Kenya,7433,1961.25,27,28,0.06,26.39
+Caribbean,Cienfuegos,Cuba,7426,1584.3328,17,17,0.06,21.33
+Central,Auvergne,France,7407,839.4225,19,19,0.06,11.33
+Africa,Oran,Algeria,7337,2413.8,15,15,0.06,32.9
+East,New Hampshire,United States,7294,1706.5028,17,17,0.06,23.4
+EMEA,Hamadan,Iran,7182,1641.12,16,16,0.06,22.85
+Caribbean,Saint Michael,Barbados,7175,2199.79392,13,13,0.06,30.66
+EMEA,Amman,Jordan,7167,1797.99,16,16,0.06,25.09
+Central,Chiriquí,Panama,7076,-2543.78112,20,20,0.06,-35.95
+Caribbean,Mayabeque,Cuba,7073,1633.7531999999999,8,8,0.06,23.1
+Africa,Fès-Boulemane,Morocco,7028,1958.31,13,13,0.06,27.86
+South,Pichincha,Ecuador,7023,1386.17788,11,11,0.06,19.74
+South,Rio Grande do Norte,Brazil,6966,-3470.32128,14,14,0.06,-49.82
+Central,Limousin,France,6965,900.141,10,10,0.06,12.92
+North,Hordaland,Norway,6852,1301.67,5,5,0.05,19.0
+Southeast Asia,Bali,Indonesia,6841,249.77309999999994,16,16,0.05,3.65
+South,Liguria,Italy,6837,686.7719999999999,16,16,0.05,10.04
+EMEA,Tel Aviv,Israel,6809,972.15,19,19,0.05,14.28
+Caribbean,Saint Catherine,Jamaica,6762,1392.22584,15,15,0.05,20.59
+EMEA,Ulaanbaatar,Mongolia,6749,1523.43,12,12,0.05,22.57
+Africa,Bamako,Mali,6741,1638.6599999999999,16,16,0.05,24.31
+South,Abruzzi,Italy,6726,977.76,10,10,0.05,14.54
+Africa,Maseru,Lesotho,6712,1398.21,3,3,0.05,20.83
+Central,La Libertad,El Salvador,6681,1541.07208,14,14,0.05,23.07
+North Asia,Yamaguchi,Japan,6654,1194.33,4,4,0.05,17.95
+South,Alagoas,Brazil,6610,-1449.6258,27,26,0.05,-21.93
+Central,Huehuetenango,Guatemala,6596,1674.3990800000001,17,17,0.05,25.39
+EMEA,Pomerania,Poland,6559,1200.51,15,15,0.05,18.3
+Canada,Alberta,Canada,6548,1963.5900000000001,23,23,0.05,29.99
+South,Balearic Islands,Spain,6530,1339.185,9,9,0.05,20.51
+EMEA,Tehran,Iran,6423,1582.35,16,16,0.05,24.64
+Central,Groningen,Netherlands,6405,-2796.18,7,7,0.05,-43.66
+Caribbean,Ciego de Ávila,Cuba,6386,1799.61872,16,15,0.05,28.18
+Africa,Tanger-Tétouan,Morocco,6335,1077.3600000000001,16,16,0.05,17.01
+Southeast Asia,Negeri Sembilan,Malaysia,6334,2100.69,7,7,0.05,33.17
+Africa,Ashanti,Ghana,6325,1854.42,16,16,0.05,29.32
+Central,Schleswig-Holstein,Germany,6279,1484.328,14,14,0.05,23.64
+North Asia,Kanagawa,Japan,6253,2030.49,10,10,0.05,32.47
+Southeast Asia,Central Luzon,Philippines,6238,531.087,8,8,0.05,8.51
+Central,Tyrol,Austria,6221,2065.41,6,6,0.05,33.2
+North,Colima,Mexico,6182,1013.16876,15,15,0.05,16.39
+North Asia,Hong Kong,Hong Kong,6148,1558.11,9,9,0.05,25.34
+EMEA,Qom,Iran,6131,1480.26,18,18,0.05,24.14
+South,Amazonas,Brazil,6114,1671.95192,16,16,0.05,27.35
+EMEA,Mazandaran,Iran,6091,1294.74,14,14,0.05,21.26
+Africa,Al Gharbiyah,Egypt,6085,1900.08,12,12,0.05,31.23
+Africa,Benguela,Angola,6083,1042.8000000000002,7,7,0.05,17.14
+Africa,Kasai-Occidental,Democratic Republic of the Congo,6079,1880.3999999999999,14,14,0.05,30.93
+Central,Champagne-Ardenne,France,6051,-3090.5595000000003,19,19,0.05,-51.08
+EMEA,Ad Dawhah,Qatar,6050,1502.8799999999999,6,6,0.05,24.84
+Central,Burgundy,France,6016,1595.565,16,16,0.05,26.52
+Southeast Asia,Riau,Indonesia,5983,-719.3078999999999,14,13,0.05,-12.02
+Central Asia,Sindh,Pakistan,5975,-1894.197,15,15,0.05,-31.7
+Caribbean,Martinique,Martinique,5968,1114.21104,11,11,0.05,18.67
+EMEA,Prague,Czech Republic,5943,1396.4099999999999,22,22,0.05,23.5
+EMEA,Lublin,Poland,5934,1701.9,7,7,0.05,28.68
+Southeast Asia,Pahang,Malaysia,5894,1156.56,9,9,0.05,19.62
+EMEA,Yaroslavl',Russia,5865,1779.8999999999999,11,11,0.05,30.35
+EMEA,Astrakhan',Russia,5847,1210.0800000000002,8,8,0.05,20.7
+Africa,Kaduna,Nigeria,5810,-8613.438,28,27,0.05,-148.25
+EMEA,Gilan,Iran,5794,917.58,16,16,0.05,15.84
+EMEA,Hrodna,Belarus,5793,2168.31,16,16,0.05,37.43
+EMEA,Masovia,Poland,5779,1468.95,30,29,0.05,25.42
+Southeast Asia,Cordillera,Philippines,5741,-1302.249,7,7,0.05,-22.68
+Central,Sonsonate,El Salvador,5718,1604.6184799999999,12,12,0.05,28.06
+South,Santa Fe,Argentina,5697,-1581.76,25,24,0.05,-27.76
+North Asia,Qinghai,China,5691,1367.0100000000002,2,2,0.05,24.02
+South,Amapá,Brazil,5691,1248.62516,5,5,0.05,21.94
+EMEA,Vinnytsya,Ukraine,5656,1202.25,7,7,0.04,21.26
+South,Distrito Capital,Venezuela,5648,-2930.8602,14,13,0.04,-51.89
+EMEA,Baki,Azerbaijan,5630,1831.05,20,20,0.04,32.52
+South,Montevideo,Uruguay,5607,655.9440000000001,12,12,0.04,11.7
+Caribbean,Duarte,Dominican Republic,5594,-707.57732,16,16,0.04,-12.65
+West,Montana,United States,5589,1833.3285,8,8,0.04,32.8
+South,Santander,Colombia,5573,1450.5664,10,10,0.04,26.03
+North,Chiapas,Mexico,5563,956.39952,26,26,0.04,17.19
+North Asia,Xinjiang Uygur,China,5559,1445.7,7,7,0.04,26.01
+Southeast Asia,Sumatera Barat,Indonesia,5514,323.40930000000003,13,13,0.04,5.87
+Central,Choluteca,Honduras,5511,-2036.04088,17,17,0.04,-36.95
+North Asia,Guizhou,China,5493,1944.78,8,8,0.04,35.4
+EMEA,Adana,Turkey,5463,-3941.7,26,25,0.04,-72.15
+Central Asia,Manipur,India,5430,354.41999999999996,2,2,0.04,6.53
+North Asia,Chiba,Japan,5421,1177.92,8,8,0.04,21.73
+EMEA,Jizan,Saudi Arabia,5385,1325.43,3,3,0.04,24.61
+EMEA,Volyn,Ukraine,5361,1330.98,7,7,0.04,24.83
+South,Asturias,Spain,5353,1046.58,6,6,0.04,19.55
+EMEA,Southern,Israel,5344,1074.69,7,7,0.04,20.11
+Central,Chimaltenango,Guatemala,5324,874.8482,10,10,0.04,16.43
+Central,Lower Normandy,France,5303,856.3875,19,18,0.04,16.15
+Central Asia,Odisha,India,5279,1395.96,10,10,0.04,26.44
+Africa,Kwazulu-natal,South Africa,5273,928.5,19,19,0.04,17.61
+North,Hovedstaden,Denmark,5223,-2843.763,18,18,0.04,-54.45
+North Asia,Saitama,Japan,5210,1669.2,5,5,0.04,32.04
+Central Asia,Assam,India,5187,887.1,9,8,0.04,17.1
+Oceania,Taranaki,New Zealand,5142,1287.09,8,8,0.04,25.03
+Central,Upper Austria,Austria,5138,1488.54,11,11,0.04,28.97
+South,Norte de Santander,Colombia,5098,1270.78232,8,8,0.04,24.93
+EMEA,Esfahan,Iran,5072,1553.34,14,14,0.04,30.63
+EMEA,Tabuk,Saudi Arabia,5047,1518.3600000000001,7,7,0.04,30.08
+Central,Namur,Belgium,5012,791.7,5,5,0.04,15.8
+Southeast Asia,Nusa Tenggara Barat,Indonesia,5011,-45.02190000000001,4,4,0.04,-0.9
+North,Cork,Ireland,4993,-2458.02,10,10,0.04,-49.23
+Central Asia,Rajshahi,Bangladesh,4987,1708.92,2,2,0.04,34.27
+EMEA,Kermanshah,Iran,4985,1313.31,13,13,0.04,26.35
+Caribbean,San Fernando,Trinidad and Tobago,4916,1791.5354399999999,7,7,0.04,36.44
+EMEA,Ninawa,Iraq,4916,1201.29,28,28,0.04,24.44
+Africa,Kasai-Oriental,Democratic Republic of the Congo,4860,887.37,13,13,0.04,18.26
+EMEA,Irkutsk,Russia,4847,1309.62,17,17,0.04,27.02
+Africa,Kigoma,Tanzania,4827,1024.98,4,4,0.04,21.23
+EMEA,Gyor,Hungary,4826,658.95,2,2,0.04,13.65
+Africa,Niamey,Niger,4800,1173.45,11,11,0.04,24.45
+West,New Mexico,United States,4779,1157.1161,22,22,0.04,24.21
+Central,Gelderland,Netherlands,4771,-2312.325,14,13,0.04,-48.47
+EMEA,L'viv,Ukraine,4769,1239.33,16,16,0.04,25.99
+North,Guerrero,Mexico,4760,131.33864,8,8,0.04,2.76
+Africa,Kigali,Rwanda,4756,1238.85,15,15,0.04,26.05
+EMEA,Zaporizhzhya,Ukraine,4749,955.38,12,12,0.04,20.12
+Caribbean,Matanzas,Cuba,4720,1003.18512,19,18,0.04,21.25
+Africa,Suhaj,Egypt,4633,1463.91,5,5,0.04,31.6
+Central,Limburg,Netherlands,4630,-2384.952,16,16,0.04,-51.51
+EMEA,Al Madinah,Saudi Arabia,4619,707.4300000000001,18,18,0.04,15.32
+South,Navarra,Spain,4607,1169.016,3,3,0.04,25.37
+EMEA,Ardabil,Iran,4603,776.97,14,14,0.04,16.88
+EMEA,Voronezh,Russia,4579,1321.5,9,9,0.04,28.86
+Central,Iowa,United States,4577,1183.8119,17,17,0.04,25.86
+EMEA,Zhytomyr,Ukraine,4564,1058.52,5,5,0.04,23.19
+Central,Masaya,Nicaragua,4552,1197.2842,16,16,0.04,26.3
+Central,Lucerne,Switzerland,4538,1290.3,2,2,0.04,28.43
+EMEA,Chisinau,Moldova,4511,996.4499999999999,12,12,0.04,22.09
+Southeast Asia,Kiên Giang,Vietnam,4456,724.2456,5,5,0.04,16.25
+Central,Styria,Austria,4441,1277.1899999999998,8,8,0.04,28.76
+EMEA,Brest,Belarus,4402,1319.3700000000001,10,10,0.03,29.97
+West,Idaho,United States,4380,826.7231,11,11,0.03,18.87
+Africa,Woqooyi Galbeed,Somalia,4330,392.96999999999997,8,8,0.03,9.08
+Central,Overijssel,Netherlands,4298,-2117.0280000000002,14,14,0.03,-49.26
+South,Espírito Santo,Brazil,4252,527.48,6,6,0.03,12.41
+Africa,Coast,Kenya,4234,794.28,15,15,0.03,18.76
+EMEA,Greater Poland,Poland,4224,745.29,9,9,0.03,17.64
+South,Zulia,Venezuela,4212,-994.1430399999999,18,18,0.03,-23.6
+Southeast Asia,Nusa Tenggara Timur,Indonesia,4207,714.2631,6,6,0.03,16.98
+Southeast Asia,Sulawesi Tengah,Indonesia,4203,1596.8385,4,4,0.03,37.99
+EMEA,Bishkek,Kyrgyzstan,4186,1438.8,15,15,0.03,34.37
+Oceania,Manawatu-Wanganui,New Zealand,4183,993.66,11,11,0.03,23.75
+EMEA,Al Qadisiyah,Iraq,4183,1152.48,8,8,0.03,27.55
+South,Trentino-Alto Adige,Italy,4170,825.834,6,6,0.03,19.8
+North Asia,Nagasaki,Japan,4125,304.62,3,3,0.03,7.38
+Caribbean,Barahona,Dominican Republic,4119,513.51,5,5,0.03,12.47
+EMEA,Harjumaa,Estonia,4095,976.62,5,5,0.03,23.85
+South,Sardinia,Italy,4092,-376.45799999999997,13,12,0.03,-9.2
+Caribbean,San Juan,Dominican Republic,4082,-79.81908000000008,10,9,0.03,-1.96
+North Asia,Hainan,China,4079,1260.093,4,4,0.03,30.89
+Africa,Maputo,Mozambique,4075,1287.87,9,9,0.03,31.6
+Africa,Nouakchott,Mauritania,4020,1675.9499999999998,8,8,0.03,41.69
+EMEA,Podgorica,Montenegro,4004,1286.76,2,2,0.03,32.14
+South,O'Higgins,Chile,4002,680.92,4,4,0.03,17.01
+North,Campeche,Mexico,3959,387.4184,14,14,0.03,9.79
+Africa,Misratah,Libya,3915,1356.42,4,4,0.03,34.65
+South,Tocantins,Brazil,3896,430.14,5,5,0.03,11.04
+Southeast Asia,Selangor,Malaysia,3855,1055.07,5,5,0.03,27.37
+Africa,Saint-Louis,Senegal,3854,1329.72,3,3,0.03,34.5
+EMEA,Timis,Romania,3851,864.99,7,7,0.03,22.46
+EMEA,Kordestan,Iran,3842,1075.17,12,12,0.03,27.98
+EMEA,Kerman,Iran,3837,393.57,13,13,0.03,10.26
+Africa,Banghazi,Libya,3826,673.83,12,12,0.03,17.61
+Africa,Rivers,Nigeria,3824,-5443.041,15,14,0.03,-142.34
+Southeast Asia,Dà Nang,Vietnam,3814,-140.1831,4,4,0.03,-3.68
+Central,Basel-Stadt,Switzerland,3780,1201.5,7,7,0.03,31.79
+South,Cundinamarca,Colombia,3770,633.08,7,7,0.03,16.79
+South,Chaco,Argentina,3756,-1305.4816,8,8,0.03,-34.76
+South,Carabobo,Venezuela,3752,-2045.68388,9,9,0.03,-54.52
+South,Guayas,Ecuador,3741,903.5200000000001,9,9,0.03,24.15
+North,Västra Götaland,Sweden,3692,-1396.92,14,14,0.03,-37.84
+Southeast Asia,Sulawesi Utara,Indonesia,3668,548.9727,8,8,0.03,14.97
+Africa,Guelma,Algeria,3666,482.34000000000003,5,4,0.03,13.16
+Central,Hainaut,Belgium,3664,1108.47,10,10,0.03,30.25
+South,Provincia de Buenos Aires,Argentina,3657,-1666.08116,19,19,0.03,-45.56
+EMEA,Amur,Russia,3637,1677.8700000000001,5,5,0.03,46.13
+EMEA,Hims,Syria,3635,545.6940000000001,9,9,0.03,15.01
+South,Mato Grosso do Sul,Brazil,3617,888.08016,7,7,0.03,24.55
+North Asia,Hyogo,Japan,3597,874.62,7,7,0.03,24.32
+EMEA,Maysan,Iraq,3579,1268.1899999999998,3,3,0.03,35.43
+EMEA,Jerusalem,Israel,3577,702.75,14,14,0.03,19.65
+South,Mato Grosso,Brazil,3569,-86.57768000000009,13,13,0.03,-2.43
+North Asia,Gunma,Japan,3566,-950.4449999999999,4,4,0.03,-26.65
+EMEA,Sistan Va Baluchestan,Iran,3562,844.08,10,10,0.03,23.7
+Africa,Saida,Algeria,3525,1034.04,3,3,0.03,29.33
+EMEA,Ash Sharqiyah,Saudi Arabia,3523,672.03,6,6,0.03,19.08
+Central Asia,Central,Nepal,3522,877.4399999999999,6,6,0.03,24.91
+EMEA,Gaziantep,Turkey,3515,-3900.2760000000003,16,16,0.03,-110.96
+Africa,Montserrado,Liberia,3512,1033.05,6,6,0.03,29.41
+Southeast Asia,Jambi,Indonesia,3504,740.6739000000001,7,7,0.03,21.14
+Africa,Banaadir,Somalia,3502,495.87,19,19,0.03,14.16
+South,Paysandú,Uruguay,3473,868.12,1,1,0.03,25.0
+Southeast Asia,Western Visayas,Philippines,3466,-451.96799999999996,9,9,0.03,-13.04
+Caribbean,Sancti Spíritus,Cuba,3437,909.3738,10,10,0.03,26.46
+South,Los Lagos,Chile,3432,257.34000000000003,4,4,0.03,7.5
+EMEA,Zanjan,Iran,3423,518.16,8,8,0.03,15.14
+Africa,Aswan,Egypt,3399,984.42,3,3,0.03,28.96
+EMEA,Bursa,Turkey,3386,-2865.336,36,36,0.03,-84.62
+EMEA,Galati,Romania,3377,754.14,6,6,0.03,22.33
+South,Cantabria,Spain,3373,220.88100000000003,5,5,0.03,6.55
+North Asia,Jiangxi,China,3362,783.87,16,16,0.03,23.32
+Africa,Sofala,Mozambique,3357,965.97,8,7,0.03,28.77
+EMEA,Karbala',Iraq,3325,1070.34,4,4,0.03,32.19
+EMEA,Vilnius,Lithuania,3275,-4600.077,10,10,0.03,-140.46
+Africa,Red Sea,Sudan,3270,960.24,10,10,0.03,29.37
+EMEA,Lodz,Poland,3265,808.4399999999999,15,15,0.03,24.76
+EMEA,Tbilisi,Georgia,3265,810.42,12,12,0.03,24.82
+Africa,Vallee Du Bandama,Cote d'Ivoire,3260,967.86,7,7,0.03,29.69
+North Asia,Daejeon,South Korea,3260,-2748.66,8,8,0.03,-84.31
+EMEA,Kaliningrad,Russia,3256,882.42,8,8,0.03,27.1
+Africa,Maritime,Togo,3254,573.6,15,15,0.03,17.63
+South,Córdoba,Argentina,3212,-1471.4288,11,11,0.03,-45.81
+Africa,Ouest,Cameroon,3186,494.01,7,7,0.03,15.51
+EMEA,Al Jawf,Saudi Arabia,3165,348.84,2,2,0.03,11.02
+North,South Denmark,Denmark,3143,-1163.739,11,11,0.02,-37.03
+South,Magdalena,Colombia,3110,-32.963840000000005,4,4,0.02,-1.06
+Africa,Rift Valley,Kenya,3110,568.8000000000001,6,6,0.02,18.29
+EMEA,Grad Zagreb,Croatia,3087,814.77,14,14,0.02,26.39
+North Asia,Ishikawa,Japan,3081,1089.75,2,2,0.02,35.37
+EMEA,Kirovohrad,Ukraine,3072,384.24,7,7,0.02,12.51
+Africa,Huambo,Angola,3051,945.42,10,10,0.02,30.99
+EMEA,Luhans'k,Ukraine,3039,687.69,9,9,0.02,22.63
+EMEA,Haifa,Israel,3028,740.34,6,6,0.02,24.45
+Oceania,Southland,New Zealand,3009,1070.22,6,6,0.02,35.57
+North Asia,Mie,Japan,2999,1084.5,2,2,0.02,36.16
+Central,Colón,Panama,2976,-201.172,7,7,0.02,-6.76
+Africa,Al Minya,Egypt,2968,643.98,8,8,0.02,21.7
+EMEA,Bacau,Romania,2949,998.85,5,5,0.02,33.87
+Central,Franche-Comté,France,2946,635.889,8,8,0.02,21.58
+Central Asia,Puducherry,India,2936,455.94000000000005,4,4,0.02,15.53
+Oceania,National Capital,Papua New Guinea,2928,-418.605,9,9,0.02,-14.3
+Africa,Annaba,Algeria,2922,445.35,6,6,0.02,15.24
+Central Asia,F.C.T.,Pakistan,2921,-1537.761,6,6,0.02,-52.65
+Central,Kansas,United States,2916,836.4435,14,14,0.02,28.68
+North,Rogaland,Norway,2905,652.38,10,10,0.02,22.46
+Africa,Khomas,Namibia,2899,736.95,5,5,0.02,25.42
+EMEA,Neamt,Romania,2875,492.65999999999997,3,3,0.02,17.14
+East,District of Columbia,United States,2866,1059.5892999999999,4,4,0.02,36.97
+Oceania,Nelson,New Zealand,2860,-862.71,5,5,0.02,-30.16
+Oceania,Marlborough,New Zealand,2849,1038.8400000000001,5,5,0.02,36.46
+Africa,Oyo,Nigeria,2844,-4829.718,33,31,0.02,-169.82
+South,Bolívar,Colombia,2821,246.80792000000002,6,6,0.02,8.75
+EMEA,Arkhangel'sk,Russia,2800,948.33,14,14,0.02,33.87
+South,San Luis,Argentina,2797,-1056.056,3,3,0.02,-37.76
+EMEA,Chernihiv,Ukraine,2794,576.6,8,8,0.02,20.64
+EMEA,Vladimir,Russia,2788,1231.41,1,1,0.02,44.17
+EMEA,Brasov,Romania,2768,256.59,6,6,0.02,9.27
+Southeast Asia,Papua,Indonesia,2757,-84.9567,3,3,0.02,-3.08
+Africa,Niari,Republic of the Congo,2714,280.74,2,2,0.02,10.34
+EMEA,Mersin,Turkey,2694,-2584.998,21,21,0.02,-95.95
+Caribbean,La Vega,Dominican Republic,2689,-139.06856,12,12,0.02,-5.17
+Oceania,Otago,New Zealand,2676,-411.594,9,9,0.02,-15.38
+South,Biobio,Chile,2664,936.6534,4,4,0.02,35.16
+North Asia,Hiroshima,Japan,2662,690.84,2,2,0.02,25.95
+EMEA,Kaluga,Russia,2632,676.56,5,5,0.02,25.71
+Caribbean,Isla de la Juventud,Cuba,2604,730.92,9,8,0.02,28.07
+EMEA,Federation of Bosnia and Herzegovina,Bosnia and Herzegovina,2600,660.1800000000001,8,8,0.02,25.39
+South,Ceuta,Spain,2589,484.506,5,5,0.02,18.71
+Africa,Al Bahr Al Ahmar,Egypt,2586,387.03,8,8,0.02,14.97
+Central,Saarland,Germany,2559,375.342,4,4,0.02,14.67
+EMEA,Markazi,Iran,2555,653.7,12,12,0.02,25.59
+Africa,Mwanza,Tanzania,2529,81.46799999999999,8,8,0.02,3.22
+Africa,Tadla-Azilal,Morocco,2525,817.47,5,5,0.02,32.38
+EMEA,Kutahya,Turkey,2516,-1722.9479999999999,3,3,0.02,-68.48
+North Asia,Gyeongsangnam,South Korea,2481,-752.937,4,4,0.02,-30.35
+North,Finland Proper,Finland,2475,463.35,6,6,0.02,18.72
+EMEA,Buzau,Romania,2470,280.29,5,5,0.02,11.35
+North Asia,Busan,South Korea,2436,-1581.261,5,5,0.02,-64.91
+North Asia,Kagawa,Japan,2432,341.77200000000005,3,3,0.02,14.05
+Africa,Gezira,Sudan,2422,317.94,8,8,0.02,13.13
+Africa,Djibouti,Djibouti,2394,804.09,5,5,0.02,33.59
+EMEA,Varna,Bulgaria,2392,578.13,4,4,0.02,24.17
+Africa,Bangui,Central African Republic,2376,468.53999999999996,4,4,0.02,19.72
+Caribbean,Artemisa,Cuba,2372,836.74152,7,7,0.02,35.28
+EMEA,Bryansk,Russia,2366,424.32,5,5,0.02,17.93
+EMEA,Surxondaryo,Uzbekistan,2366,768.06,3,3,0.02,32.46
+Central,Granada,Nicaragua,2365,496.27711999999997,14,14,0.02,20.98
+Africa,North-West,South Africa,2353,745.02,9,9,0.02,31.66
+Southeast Asia,Northern Mindanao,Philippines,2341,149.3595,5,5,0.02,6.38
+Africa,Nampula,Mozambique,2313,846.8399999999999,4,4,0.02,36.61
+South,Quindío,Colombia,2293,1011.0,3,3,0.02,44.09
+Africa,Doukkala-Abda,Morocco,2272,618.09,6,6,0.02,27.2
+EMEA,Botosani,Romania,2260,628.83,2,2,0.02,27.82
+South,Miranda,Venezuela,2252,-1057.0606,10,10,0.02,-46.94
+EMEA,Stavropol',Russia,2244,375.6,2,2,0.02,16.74
+South,Caldas,Colombia,2244,404.57516,4,4,0.02,18.03
+South,Santa Cruz,Bolivia,2241,525.74,6,6,0.02,23.46
+Africa,Equateur,Democratic Republic of the Congo,2240,659.7,5,5,0.02,29.45
+North,Skåne,Sweden,2237,-1021.08,5,5,0.02,-45.65
+EMEA,Antalya,Turkey,2228,-2022.81,18,18,0.02,-90.79
+South,Mendoza,Argentina,2222,-346.898,8,8,0.02,-15.61
+EMEA,Homyel',Belarus,2215,761.5500000000001,12,12,0.02,34.38
+Africa,Haut-Sassandra,Cote d'Ivoire,2196,76.29,2,2,0.02,3.47
+North,Hidalgo,Mexico,2178,496.04,2,2,0.02,22.78
+South,Tolima,Colombia,2168,636.18,8,8,0.02,29.34
+EMEA,Imereti,Georgia,2163,475.26,7,7,0.02,21.97
+Africa,Ouémé,Benin,2130,347.82,4,4,0.02,16.33
+Africa,Thies,Senegal,2104,418.23,5,5,0.02,19.88
+South,San Juan,Argentina,2094,-768.30288,5,5,0.02,-36.69
+South,Central,Paraguay,2088,272.40752000000003,5,5,0.02,13.05
+Africa,Bulawayo,Zimbabwe,2083,-2706.627,16,16,0.02,-129.94
+EMEA,Prahova,Romania,2068,197.16,5,5,0.02,9.53
+EMEA,Balikesir,Turkey,2066,-1642.8000000000002,11,11,0.02,-79.52
+Africa,Bissau,Guinea-Bissau,2065,411.39,4,4,0.02,19.92
+South,Valparaíso,Chile,2057,551.16,8,8,0.02,26.79
+Southeast Asia,Sarawak,Malaysia,2045,480.39,6,6,0.02,23.49
+Africa,Boeny,Madagascar,2044,553.02,3,3,0.02,27.06
+EMEA,Ta'izz,Yemen,2030,-2938.227,7,7,0.02,-144.74
+Africa,Shinyanga,Tanzania,2029,411.639,4,4,0.02,20.29
+Africa,Edo,Nigeria,2021,-3530.286,14,14,0.02,-174.68
+Canada,Manitoba,Canada,2017,662.4599999999999,11,10,0.02,32.84
+Central Asia,Khyber Pakhtunkhwa,Pakistan,2010,-181.95000000000005,7,7,0.02,-9.05
+EMEA,Babil,Iraq,2010,528.99,6,6,0.02,26.32
+EMEA,Khmel'nyts'kyy,Ukraine,2005,365.13,6,6,0.02,18.21
+Southeast Asia,T?nh C?n Th?,Vietnam,1983,-4.410299999999992,6,6,0.02,-0.22
+South,Umbria,Italy,1982,142.33800000000002,6,6,0.02,7.18
+Africa,Orientale,Democratic Republic of the Congo,1974,392.04,10,10,0.02,19.86
+Africa,Batna,Algeria,1972,406.89,6,6,0.02,20.63
+Caribbean,Chaguanas,Trinidad and Tobago,1964,508.94903999999997,6,6,0.02,25.91
+Canada,Saskatchewan,Canada,1957,404.91,8,8,0.02,20.69
+Africa,Nord,Cameroon,1934,481.11,10,10,0.02,24.88
+South,Marche,Italy,1926,418.428,6,6,0.02,21.73
+EMEA,Sumy,Ukraine,1925,288.84,3,3,0.02,15.0
+Africa,Enugu,Nigeria,1910,-2320.647,11,11,0.02,-121.5
+South,Risaralda,Colombia,1900,478.98,4,4,0.02,25.21
+Central Asia,Baluchistan,Pakistan,1900,-1132.1399999999999,5,5,0.02,-59.59
+South,Coimbra,Portugal,1896,-806.85,2,2,0.01,-42.56
+EMEA,Namangan,Uzbekistan,1895,286.71,7,7,0.01,15.13
+Southeast Asia,Trengganu,Malaysia,1885,629.82,4,4,0.01,33.41
+Central,Yoro,Honduras,1873,-585.71744,16,15,0.01,-31.27
+Central Asia,Kandahar,Afghanistan,1868,577.53,3,3,0.01,30.92
+Central,Geneva,Switzerland,1865,608.79,5,5,0.01,32.64
+Africa,Littoral,Benin,1858,505.53,9,9,0.01,27.21
+South,Tarija,Bolivia,1858,-7.015999999999998,1,1,0.01,-0.38
+South,Aragua,Venezuela,1851,-498.00784,7,7,0.01,-26.9
+EMEA,Mures,Romania,1851,199.35,1,1,0.01,10.77
+EMEA,Constanta,Romania,1839,453.87,5,5,0.01,24.68
+Central,Drenthe,Netherlands,1838,-473.55,9,9,0.01,-25.76
+EMEA,Iasi,Romania,1822,244.77,6,6,0.01,13.43
+Africa,Benue,Nigeria,1790,-1761.957,4,4,0.01,-98.43
+EMEA,Ivanovo,Russia,1788,148.41,8,8,0.01,8.3
+Central,Vaud,Switzerland,1787,422.49,3,3,0.01,23.64
+North,Vest-Agder,Norway,1786,571.23,1,1,0.01,31.98
+North Asia,Daegu,South Korea,1775,-271.146,6,6,0.01,-15.28
+Africa,Tunis,Tunisia,1762,602.0999999999999,9,9,0.01,34.17
+EMEA,Kaunas,Lithuania,1757,-2154.753,7,7,0.01,-122.64
+EMEA,Kayseri,Turkey,1754,-1194.138,12,12,0.01,-68.08
+Africa,Estuaire,Gabon,1752,479.67,5,5,0.01,27.38
+Africa,Zambezia,Mozambique,1750,385.11,6,6,0.01,22.01
+Central Asia,Hirat,Afghanistan,1696,324.72,2,2,0.01,19.15
+South,Oruro,Bolivia,1695,216.38,3,3,0.01,12.77
+Africa,Bani Suwayf,Egypt,1680,280.44,3,3,0.01,16.69
+EMEA,Opole,Poland,1671,509.01,3,3,0.01,30.46
+EMEA,Mardin,Turkey,1653,-1397.94,5,5,0.01,-84.57
+Central,West Flanders,Belgium,1650,369.69,4,4,0.01,22.41
+Africa,Maradi,Niger,1648,497.28000000000003,3,3,0.01,30.17
+Africa,Lacs,Cote d'Ivoire,1647,240.6,2,2,0.01,14.61
+Central,Flemish Brabant,Belgium,1643,395.37,3,3,0.01,24.06
+EMEA,Elbasan,Albania,1619,258.9,1,1,0.01,15.99
+Africa,Bandundu,Democratic Republic of the Congo,1612,341.76,9,9,0.01,21.2
+EMEA,Asir,Saudi Arabia,1604,310.65,5,5,0.01,19.37
+West,Wyoming,United States,1603,100.196,1,1,0.01,6.25
+North Asia,Aichi,Japan,1598,360.81,9,9,0.01,22.58
+EMEA,Beirut,Lebanon,1596,480.17999999999995,5,5,0.01,30.09
+North Asia,Ibaraki,Japan,1594,-143.535,3,3,0.01,-9.0
+Africa,South Kivu,Democratic Republic of the Congo,1586,372.71999999999997,6,6,0.01,23.5
+Africa,Souss-Massa-Draâ,Morocco,1582,346.74,10,10,0.01,21.92
+EMEA,Mykolayiv,Ukraine,1576,328.62,10,10,0.01,20.85
+South,Sergipe,Brazil,1575,348.36,5,5,0.01,22.12
+EMEA,Dayr Az Zawr,Syria,1573,118.23599999999999,6,6,0.01,7.52
+Africa,Constantine,Algeria,1573,339.6,10,10,0.01,21.59
+EMEA,Sevastopol',Ukraine,1569,622.56,3,3,0.01,39.68
+Africa,Harare,Zimbabwe,1565,-2529.0,23,21,0.01,-161.6
+South,Porto,Portugal,1565,-777.75,10,10,0.01,-49.7
+South,Anzoátegui,Venezuela,1563,-971.8639999999999,8,8,0.01,-62.18
+South,Potosí,Bolivia,1558,411.76,2,2,0.01,26.43
+South,Arauca,Colombia,1537,358.03012,1,1,0.01,23.29
+Africa,Djelfa,Algeria,1518,319.29,5,5,0.01,21.03
+EMEA,Panevezys,Lithuania,1473,-1881.6570000000002,4,4,0.01,-127.74
+South,Chuquisaca,Bolivia,1471,423.32,4,4,0.01,28.78
+EMEA,Ljubljana,Slovenia,1469,590.04,2,2,0.01,40.17
+North,Zacatecas,Mexico,1467,176.43200000000002,8,8,0.01,12.03
+North Asia,Fukuoka,Japan,1464,355.23,6,6,0.01,24.26
+Caribbean,Guadeloupe,Guadeloupe,1462,476.2,4,4,0.01,32.57
+South,Lara,Venezuela,1443,-1072.664,5,5,0.01,-74.34
+Oceania,Gisborne,New Zealand,1435,-1481.04,4,4,0.01,-103.21
+Central,Cuscatlán,El Salvador,1433,411.5,11,11,0.01,28.72
+South,Ucayali,Peru,1432,-628.42412,2,2,0.01,-43.88
+South,Bolivar,Venezuela,1430,-186.204,7,7,0.01,-13.02
+EMEA,Bekes,Hungary,1429,579.3000000000001,1,1,0.01,40.54
+South,Valle del Cauca,Colombia,1428,-73.42000000000002,5,5,0.01,-5.14
+Caribbean,Artibonite,Haiti,1427,-386.30664,6,6,0.01,-27.07
+Africa,Arusha,Tanzania,1426,330.948,6,6,0.01,23.21
+EMEA,Valcea,Romania,1401,457.92,1,1,0.01,32.69
+Southeast Asia,Kalimantan Barat,Indonesia,1398,244.2831,5,5,0.01,17.47
+South,Magallanes y Antártica Chilena,Chile,1388,266.14,3,3,0.01,19.17
+South,Roraima,Brazil,1385,241.23736,3,3,0.01,17.42
+South,Piauí,Brazil,1359,358.57076,7,7,0.01,26.38
+Central,Salzburg,Austria,1357,460.26,6,6,0.01,33.92
+EMEA,Lesser Poland,Poland,1355,400.40999999999997,1,1,0.01,29.55
+South,Boyacá,Colombia,1351,342.28599999999994,3,3,0.01,25.34
+Africa,Mbeya,Tanzania,1347,400.59,3,3,0.01,29.74
+Africa,Est,Cameroon,1345,265.74,5,5,0.01,19.76
+EMEA,Hradec Kralove,Czech Republic,1343,147.24,3,3,0.01,10.96
+North,Uppsala,Sweden,1341,-760.08,3,3,0.01,-56.68
+Africa,Fromager,Cote d'Ivoire,1341,218.28,2,2,0.01,16.28
+EMEA,Plzen,Czech Republic,1335,391.38,3,3,0.01,29.32
+Central,South Dakota,United States,1317,394.8283,5,5,0.01,29.98
+Africa,Mandoul,Chad,1317,90.0,1,1,0.01,6.83
+Central Asia,Sylhet,Bangladesh,1314,124.59,4,4,0.01,9.48
+EMEA,Trabzon,Turkey,1312,-852.42,5,5,0.01,-64.97
+South,Chubut,Argentina,1285,-492.95000000000005,2,2,0.01,-38.36
+Central,Corsica,France,1276,433.04699999999997,4,4,0.01,33.94
+EMEA,Cluj,Romania,1273,279.0,4,4,0.01,21.92
+EMEA,Shumen,Bulgaria,1273,279.96,1,1,0.01,21.99
+Africa,Eastern,Sierra Leone,1271,271.14,1,1,0.01,21.33
+East,Maine,United States,1270,454.4862,3,3,0.01,35.79
+Africa,Kwara,Nigeria,1240,-2056.293,11,11,0.01,-165.83
+Southeast Asia,Khánh Hòa,Vietnam,1234,-452.54939999999993,2,2,0.01,-36.67
+Africa,Nzérékoré,Guinea,1223,131.51999999999998,4,4,0.01,10.75
+Africa,Northern,Ghana,1222,154.98,5,5,0.01,12.68
+East,West Virginia,United States,1209,185.9216,2,2,0.01,15.38
+EMEA,North Lebanon,Lebanon,1201,428.22,3,3,0.01,35.66
+EMEA,Batman,Turkey,1190,-1323.4679999999998,4,4,0.01,-111.22
+South,Chocó,Colombia,1187,503.98591999999996,2,2,0.01,42.46
+South,Cochabamba,Bolivia,1184,401.24,2,2,0.01,33.89
+Africa,Delta,Nigeria,1181,-2165.439,13,13,0.01,-183.36
+Africa,Kankan,Guinea,1170,486.42,3,3,0.01,41.57
+EMEA,Belgorod,Russia,1165,228.9,9,9,0.01,19.65
+EMEA,Aydin,Turkey,1165,-850.164,7,7,0.01,-72.98
+EMEA,Kherson,Ukraine,1163,284.64,5,5,0.01,24.47
+Africa,Al Fayyum,Egypt,1163,364.47,8,8,0.01,31.34
+EMEA,Tekirdag,Turkey,1160,-1040.574,7,7,0.01,-89.7
+Central Asia,Nangarhar,Afghanistan,1159,147.36,1,1,0.01,12.71
+Africa,Kampala,Uganda,1152,-1753.557,15,15,0.01,-152.22
+EMEA,Manisa,Turkey,1148,-906.504,12,12,0.01,-78.96
+EMEA,Kirsehir,Turkey,1145,-1010.52,3,3,0.01,-88.26
+EMEA,Ashgabat,Turkmenistan,1138,-1859.454,10,10,0.01,-163.4
+North Asia,Saga,Japan,1137,499.43999999999994,1,1,0.01,43.93
+Central,Bern,Switzerland,1136,301.98,4,4,0.01,26.58
+EMEA,Qazvin,Iran,1129,95.67,5,5,0.01,8.47
+EMEA,Khorezm,Uzbekistan,1124,146.1,1,1,0.01,13.0
+EMEA,Satu Mare,Romania,1118,392.58000000000004,2,2,0.01,35.11
+Africa,Cross River,Nigeria,1118,-1911.381,8,8,0.01,-170.96
+Africa,Kindia,Guinea,1105,333.3,3,3,0.01,30.16
+EMEA,Denizli,Turkey,1103,-850.284,6,6,0.01,-77.09
+South,Calabria,Italy,1094,284.43,3,3,0.01,26.0
+Africa,Sikasso,Mali,1094,317.16,1,1,0.01,28.99
+EMEA,Sibiu,Romania,1090,123.96,2,2,0.01,11.37
+Africa,Nord-Ouest,Cameroon,1087,123.66000000000001,6,6,0.01,11.38
+South,Antofagasta,Chile,1083,361.10031999999995,2,2,0.01,33.34
+Africa,Southern,Sierra Leone,1078,192.72,4,4,0.01,17.88
+Africa,Chaouia-Ouardigha,Morocco,1072,225.54,8,8,0.01,21.04
+Africa,Abia,Nigeria,1063,-1475.556,9,9,0.01,-138.81
+South,Friuli-Venezia Giulia,Italy,1056,242.46,5,5,0.01,22.96
+EMEA,Upper Austria,Austria,1052,155.43,2,2,0.01,14.77
+EMEA,Hormozgan,Iran,1051,377.94,5,5,0.01,35.96
+Central,Brussels,Belgium,1050,272.01,3,3,0.01,25.91
+Africa,Central Equatoria,South Sudan,1045,186.36,2,2,0.01,17.83
+EMEA,Podlaskie,Poland,1043,218.19,4,4,0.01,20.92
+Caribbean,Espaillat,Dominican Republic,1038,-110.77692000000002,3,3,0.01,-10.67
+EMEA,Bihor,Romania,1032,322.59000000000003,3,3,0.01,31.26
+EMEA,Hatay,Turkey,1027,-909.282,7,6,0.01,-88.54
+EMEA,Pavlodar,Kazakhstan,1010,-1810.3110000000001,11,11,0.01,-179.24
+EMEA,Cherkasy,Ukraine,1009,212.55,6,6,0.01,21.07
+South,Ica,Peru,1006,-485.8288,1,1,0.01,-48.29
+Southeast Asia,Nakhon Ratchasima,Thailand,1003,-183.2973,6,6,0.01,-18.27
+EMEA,Golestan,Iran,1003,217.53,3,3,0.01,21.69
+EMEA,Vlorë,Albania,986,290.67,4,4,0.01,29.48
+Africa,Nyanza,Kenya,984,185.22,5,5,0.01,18.82
+EMEA,Vitsyebsk,Belarus,980,285.03,4,4,0.01,29.08
+EMEA,Igdir,Turkey,975,-708.6719999999999,3,3,0.01,-72.68
+South,Los Rios,Ecuador,973,36.93048,1,1,0.01,3.8
+Africa,Niassa,Mozambique,971,293.90999999999997,3,3,0.01,30.27
+Africa,Eastern,Kenya,968,193.44,1,1,0.01,19.98
+South,Corrientes,Argentina,946,-423.13112,3,3,0.01,-44.73
+EMEA,Konya,Turkey,944,-793.176,15,15,0.01,-84.02
+EMEA,Qaraghandy,Kazakhstan,938,-1398.129,10,10,0.01,-149.05
+EMEA,Bingol,Turkey,938,-591.9839999999999,3,3,0.01,-63.11
+EMEA,Eskisehir,Turkey,935,-889.224,9,9,0.01,-95.1
+Central,North Dakota,United States,920,230.1497,2,2,0.01,25.02
+South,Guárico,Venezuela,920,-497.3546,2,2,0.01,-54.06
+EMEA,Osh,Kyrgyzstan,917,296.52,3,3,0.01,32.34
+South,Portuguesa,Venezuela,914,-300.848,3,3,0.01,-32.92
+North,Buskerud,Norway,911,423.96000000000004,3,3,0.01,46.54
+South,Yaracuy,Venezuela,909,-424.29740000000004,1,1,0.01,-46.68
+Africa,Donga,Benin,906,154.77,2,2,0.01,17.08
+EMEA,Plovdiv,Bulgaria,900,335.67,5,5,0.01,37.3
+Africa,Bie,Angola,885,123.48,2,2,0.01,13.95
+South,Atacama,Chile,882,88.88,2,2,0.01,10.08
+South,Azuay,Ecuador,881,150.88,1,1,0.01,17.13
+South,La Paz,Bolivia,880,143.36,5,5,0.01,16.29
+EMEA,Qashqadaryo,Uzbekistan,874,239.82,5,5,0.01,27.44
+South,Junín,Peru,863,-138.48,3,3,0.01,-16.05
+Africa,Maniema,Democratic Republic of the Congo,859,249.81,2,2,0.01,29.08
+Central Asia,Western,Sri Lanka,852,86.37,4,4,0.01,10.14
+Africa,Dire Dawa,Ethiopia,850,290.16,4,4,0.01,34.14
+Africa,Littoral,Cameroon,847,204.3,7,7,0.01,24.12
+Africa,Central,Kenya,840,289.11,1,1,0.01,34.42
+North,Halland,Sweden,836,-262.79999999999995,1,1,0.01,-31.44
+EMEA,Kahramanmaras,Turkey,833,-655.362,6,6,0.01,-78.67
+EMEA,Zagrebacka,Croatia,825,338.34,1,1,0.01,41.01
+Africa,Laghouat,Algeria,799,275.31,2,2,0.01,34.46
+Africa,Kayes,Mali,791,275.82,2,2,0.01,34.87
+EMEA,Diyarbakir,Turkey,788,-633.6659999999999,10,10,0.01,-80.41
+Africa,White Nile,Sudan,784,195.3,5,5,0.01,24.91
+Africa,Plateau,Nigeria,779,-1282.53,8,8,0.01,-164.64
+Africa,Borno,Nigeria,778,-1332.489,10,10,0.01,-171.27
+Africa,Adamaoua,Cameroon,773,81.75,5,5,0.01,10.58
+EMEA,Bushehr,Iran,768,134.31,3,3,0.01,17.49
+Africa,Eastern,Zambia,765,232.68,3,3,0.01,30.42
+Africa,Ash Sharqiyah,Egypt,760,151.05,4,4,0.01,19.88
+EMEA,Nitra,Slovakia,743,77.64,2,2,0.01,10.45
+Africa,Dix-Huit Montagnes,Cote d'Ivoire,743,147.32999999999998,1,1,0.01,19.83
+North Asia,Ulsan,South Korea,743,-436.881,4,4,0.01,-58.8
+EMEA,Vratsa,Bulgaria,732,273.06,1,1,0.01,37.3
+South,Manabi,Ecuador,726,70.592,2,2,0.01,9.72
+EMEA,Kocaeli,Turkey,726,-448.90200000000004,8,8,0.01,-61.83
+EMEA,Carinthia,Austria,724,66.99,2,2,0.01,9.25
+EMEA,Van,Turkey,719,-590.49,8,8,0.01,-82.13
+Africa,Al Buhayrah,Egypt,711,83.61,2,2,0.01,11.76
+EMEA,Burgas,Bulgaria,709,113.31,2,2,0.01,15.98
+Caribbean,Peravia,Dominican Republic,706,-249.064,6,6,0.01,-35.28
+South,Beni,Bolivia,702,114.566,3,3,0.01,16.32
+South,Acre,Brazil,702,193.9,4,4,0.01,27.62
+Africa,Anambra,Nigeria,701,-945.834,8,8,0.01,-134.93
+South,Arequipa,Peru,693,-97.656,2,2,0.01,-14.09
+South,Cesar,Colombia,680,129.19464,4,4,0.01,19.0
+Africa,Tipaza,Algeria,679,109.95,2,2,0.01,16.19
+EMEA,Salah Ad Din,Iraq,678,260.58,2,2,0.01,38.43
+EMEA,Sivas,Turkey,675,-361.956,5,5,0.01,-53.62
+EMEA,Muharraq,Bahrain,669,12.84,1,1,0.01,1.92
+EMEA,Ivano-Frankivsk,Ukraine,661,107.82000000000001,6,6,0.01,16.31
+EMEA,Astana,Kazakhstan,657,-1051.698,6,6,0.01,-160.08
+Africa,Kassala,Sudan,656,192.69,2,2,0.01,29.37
+Africa,Huila,Angola,653,169.68,1,1,0.01,25.98
+EMEA,Qostanay,Kazakhstan,652,-819.903,5,5,0.01,-125.75
+Central Asia,Tripura,India,646,227.57999999999998,2,2,0.01,35.23
+EMEA,Lebap,Turkmenistan,646,-1161.162,2,2,0.01,-179.75
+EMEA,Tyrol,Austria,645,207.26999999999998,2,2,0.01,32.13
+South,Caquetá,Colombia,641,204.00268,1,1,0.01,31.83
+EMEA,Yambol,Bulgaria,639,229.98,1,1,0.01,35.99
+Africa,Skikda,Algeria,635,153.39000000000001,2,2,0.01,24.16
+Africa,Southern,Zambia,635,123.84,3,3,0.01,19.5
+South,Huila,Colombia,635,229.5704,3,3,0.01,36.15
+Africa,Bauchi,Nigeria,632,-980.2139999999999,3,3,0.0,-155.1
+Africa,Bejaia,Algeria,632,233.34,2,2,0.0,36.92
+EMEA,Moscow,Russia,631,170.73,1,1,0.0,27.06
+EMEA,Balti,Moldova,628,130.77,4,4,0.0,20.82
+North Asia,Jeju,South Korea,622,-22.32,1,1,0.0,-3.59
+North Asia,Fukui,Japan,620,91.77,1,1,0.0,14.8
+Africa,Ziguinchor,Senegal,618,132.36,2,2,0.0,21.42
+Africa,Imo,Nigeria,617,-675.567,3,3,0.0,-109.49
+EMEA,Durrës,Albania,612,25.56,2,2,0.0,4.18
+South,Ayacucho,Peru,609,-1.3160000000000003,3,3,0.0,-0.22
+North,Oaxaca,Mexico,608,234.44,2,2,0.0,38.56
+EMEA,Shkodër,Albania,594,127.56,2,2,0.0,21.47
+North,Baja California Sur,Mexico,594,33.72,3,3,0.0,5.68
+EMEA,Almaty City,Kazakhstan,592,-875.244,14,14,0.0,-147.85
+EMEA,Sanliurfa,Turkey,591,-583.404,8,8,0.0,-98.71
+Africa,Diana,Madagascar,589,137.13,2,2,0.0,23.28
+Africa,Plateaux,Togo,582,207.51,3,3,0.0,35.65
+South,Nariño,Colombia,579,158.24,2,2,0.0,27.33
+South,Canelones,Uruguay,575,148.68,1,1,0.0,25.86
+Africa,Atakora,Benin,573,248.49,2,2,0.0,43.37
+EMEA,Yazd,Iran,571,162.39000000000001,7,7,0.0,28.44
+EMEA,Gorj,Romania,570,60.269999999999996,2,2,0.0,10.57
+Africa,Sidi Bel Abbes,Algeria,569,98.67,1,1,0.0,17.34
+EMEA,Andijan,Uzbekistan,569,117.08999999999999,5,5,0.0,20.58
+South,Rondônia,Brazil,559,103.04831999999999,5,5,0.0,18.43
+North Asia,Hokkaido,Japan,558,104.37,3,3,0.0,18.7
+EMEA,Lubusz,Poland,555,195.18,2,2,0.0,35.17
+EMEA,Tambov,Russia,550,186.93,1,1,0.0,33.99
+Caribbean,San Cristóbal,Dominican Republic,544,133.74112,5,5,0.0,24.58
+Southeast Asia,Kalimantan Selatan,Indonesia,536,-59.6766,6,6,0.0,-11.13
+EMEA,Central,Israel,536,69.3,2,2,0.0,12.93
+South,Vargas,Venezuela,535,-62.964,2,2,0.0,-11.77
+Southeast Asia,Bengkulu,Indonesia,534,167.2065,2,2,0.0,31.31
+EMEA,Ra's Al Khaymah,United Arab Emirates,533,-704.148,3,3,0.0,-132.11
+EMEA,Malatya,Turkey,531,-403.48199999999997,4,4,0.0,-75.99
+EMEA,Dhi Qar,Iraq,531,90.48,4,4,0.0,17.04
+EMEA,Aqmola,Kazakhstan,530,-743.76,3,3,0.0,-140.33
+EMEA,Hajdu-Bihar,Hungary,528,20.22,1,1,0.0,3.83
+EMEA,Elazig,Turkey,523,-418.458,2,2,0.0,-80.01
+Africa,Tanga,Tanzania,518,243.42,1,1,0.0,46.99
+Africa,Yobe,Nigeria,516,-660.06,4,4,0.0,-127.92
+EMEA,Ternopil',Ukraine,515,65.37,4,4,0.0,12.69
+North,Värmland,Sweden,514,-136.02599999999998,2,2,0.0,-26.46
+Africa,Sud,Cameroon,513,185.39999999999998,1,1,0.0,36.14
+Africa,Bur Sa'id,Egypt,513,118.62,4,4,0.0,23.12
+South,Neuquén,Argentina,509,-26.144,2,2,0.0,-5.14
+South,Monagas,Venezuela,507,7.753120000000001,4,4,0.0,1.53
+South,Asunción,Paraguay,503,142.82,1,1,0.0,28.39
+EMEA,Adiyaman,Turkey,502,-346.86,3,3,0.0,-69.1
+EMEA,Jizzakh,Uzbekistan,502,90.36,1,1,0.0,18.0
+Africa,Kilimanjaro,Tanzania,496,84.12,3,3,0.0,16.96
+Africa,Gharb-Chrarda-Béni Hssen,Morocco,493,166.41,6,5,0.0,33.75
+Central Asia,Chandigarh,India,493,193.95,4,4,0.0,39.34
+EMEA,Bolu,Turkey,491,-451.83599999999996,3,3,0.0,-92.02
+Central,Friesland,Netherlands,491,-275.75100000000003,4,4,0.0,-56.16
+EMEA,Osmaniye,Turkey,488,-489.324,4,4,0.0,-100.27
+EMEA,Corum,Turkey,487,-450.924,3,3,0.0,-92.59
+EMEA,Sliven,Bulgaria,484,109.14,3,3,0.0,22.55
+South,Santiago del Estero,Argentina,484,-34.338,2,2,0.0,-7.09
+Central,Liège,Belgium,484,68.19,2,2,0.0,14.09
+EMEA,Maramures,Romania,478,105.96,4,4,0.0,22.17
+Africa,Qina,Egypt,466,65.85,3,3,0.0,14.13
+Africa,Iringa,Tanzania,462,-46.332,1,1,0.0,-10.03
+South,Braga,Portugal,461,-431.28,2,2,0.0,-93.55
+Africa,Limpopo,South Africa,452,129.33,2,2,0.0,28.61
+Africa,Niger,Nigeria,443,-809.1270000000001,6,6,0.0,-182.65
+Africa,Southern,Rwanda,441,97.59,2,2,0.0,22.13
+South,Loreto,Peru,439,-221.68,4,4,0.0,-50.5
+Africa,Mostaganem,Algeria,439,67.5,3,3,0.0,15.38
+Africa,Manica,Mozambique,431,128.1,5,5,0.0,29.72
+EMEA,Rivne,Ukraine,428,139.29000000000002,3,3,0.0,32.54
+EMEA,Braila,Romania,428,156.12,2,2,0.0,36.48
+Africa,Free State,South Africa,420,149.1,5,5,0.0,35.5
+EMEA,Mehedinti,Romania,418,36.03,4,4,0.0,8.62
+Africa,Taza-Al Hoceima-Taounate,Morocco,413,77.67,5,5,0.0,18.81
+EMEA,Novgorod,Russia,413,8.25,1,1,0.0,2.0
+South,Río Negro,Argentina,410,-245.936,1,1,0.0,-59.98
+South,Arica y Parinacota,Chile,406,93.9,2,2,0.0,23.13
+EMEA,Samsun,Turkey,399,-251.47199999999998,3,3,0.0,-63.03
+Africa,Sud-Ouest,Cameroon,389,73.59,2,2,0.0,18.92
+North Asia,Tochigi,Japan,384,164.34,1,1,0.0,42.8
+EMEA,Tartumaa,Estonia,384,133.56,2,2,0.0,34.78
+Canada,Nova Scotia,Canada,382,40.8,3,3,0.0,10.68
+EMEA,Primorsko-Goranska,Croatia,381,113.63999999999999,2,2,0.0,29.83
+South,Entre Ríos,Argentina,377,-76.6376,4,4,0.0,-20.33
+Africa,Ogun,Nigeria,374,-562.689,5,5,0.0,-150.45
+Africa,Gulu,Uganda,366,-511.07399999999996,1,1,0.0,-139.64
+Africa,Borgou,Benin,364,24.779999999999998,1,1,0.0,6.81
+Africa,Zinder,Niger,362,122.28,2,2,0.0,33.78
+EMEA,Ibb,Yemen,355,-590.976,1,1,0.0,-166.47
+South,La Rioja,Argentina,355,-201.42,1,1,0.0,-56.74
+Africa,Jubbada Hoose,Somalia,353,116.42999999999999,5,5,0.0,32.98
+South,Piura,Peru,353,-73.17999999999999,3,3,0.0,-20.73
+South,Puno,Peru,343,-162.36,3,3,0.0,-47.34
+EMEA,Erzurum,Turkey,342,-275.904,7,7,0.0,-80.67
+South,Aveiro,Portugal,341,-341.475,1,1,0.0,-100.14
+Southeast Asia,Aceh,Indonesia,338,-49.6743,3,3,0.0,-14.7
+Africa,Asyut,Egypt,337,83.25,3,3,0.0,24.7
+Africa,Bas-Congo,Democratic Republic of the Congo,337,62.970000000000006,3,3,0.0,18.69
+North,South Dublin,Ireland,335,-99.36,4,4,0.0,-29.66
+EMEA,Kars,Turkey,332,-204.0,1,1,0.0,-61.45
+EMEA,Canakkale,Turkey,331,-336.558,3,3,0.0,-101.68
+EMEA,Salzburg,Austria,328,46.620000000000005,3,3,0.0,14.21
+EMEA,Nevsehir,Turkey,321,-385.55400000000003,4,4,0.0,-120.11
+Africa,Mara,Tanzania,317,51.023999999999994,2,2,0.0,16.1
+South,Jujuy,Argentina,316,-97.552,2,2,0.0,-30.87
+Africa,Al Minufiyah,Egypt,311,40.44,1,1,0.0,13.0
+South,Misiones,Argentina,306,-128.14,2,2,0.0,-41.88
+EMEA,Moravian-Silesian,Czech Republic,304,43.98,2,2,0.0,14.47
+EMEA,Usti nad Labem,Czech Republic,290,74.75999999999999,2,2,0.0,25.78
+Africa,Mopti,Mali,289,59.91,3,3,0.0,20.73
+South,Moquegua,Peru,288,-259.08,1,1,0.0,-89.96
+Africa,Manzini,Swaziland,288,86.75999999999999,2,2,0.0,30.12
+North,Södermanland,Sweden,283,-136.02,1,1,0.0,-48.06
+Africa,Akwa Ibom,Nigeria,281,-473.157,2,2,0.0,-168.38
+Africa,Ondo,Nigeria,280,-427.095,7,7,0.0,-152.53
+Africa,Centrale,Togo,280,34.8,1,1,0.0,12.43
+Africa,Ruvuma,Tanzania,273,-12.204,1,1,0.0,-4.47
+South,Nueva Esparta,Venezuela,270,-87.38,1,1,0.0,-32.36
+North,Hedmark,Norway,270,65.88,1,1,0.0,24.4
+Africa,Alibori,Benin,269,33.839999999999996,2,2,0.0,12.58
+Africa,Bujumbura-Mairie,Burundi,268,103.08,2,2,0.0,38.46
+South,Ancash,Peru,268,-64.152,3,3,0.0,-23.94
+Africa,Pwani,Tanzania,257,40.74,2,2,0.0,15.85
+EMEA,Giurgiu,Romania,254,37.29,4,4,0.0,14.68
+EMEA,Amasya,Turkey,252,-267.912,2,2,0.0,-106.31
+Africa,Mtwara,Tanzania,251,43.83,1,1,0.0,17.46
+Africa,Osun,Nigeria,247,-466.809,5,5,0.0,-188.99
+EMEA,Bistrita-Nasaud,Romania,246,68.88,1,1,0.0,28.0
+EMEA,Mary,Turkmenistan,245,-282.093,4,4,0.0,-115.14
+EMEA,Yevrey,Russia,244,56.1,1,1,0.0,22.99
+North,Zealand,Denmark,243,-245.043,1,1,0.0,-100.84
+EMEA,Khatlon,Tajikistan,242,-262.866,2,2,0.0,-108.62
+North,Galway,Ireland,239,-162.3,1,1,0.0,-67.91
+Africa,Savanes,Cote d'Ivoire,239,83.46,1,1,0.0,34.92
+North,Kymenlaakso,Finland,234,9.72,2,2,0.0,4.15
+South,Salta,Argentina,234,-90.738,6,6,0.0,-38.78
+Africa,Katsina,Nigeria,232,-404.262,5,5,0.0,-174.25
+EMEA,Olomouc,Czech Republic,230,15.96,1,1,0.0,6.94
+EMEA,Styria,Austria,230,80.94,2,2,0.0,35.19
+South,La Pampa,Argentina,230,-85.556,1,1,0.0,-37.2
+South,Extremadura,Spain,229,-20.352,1,1,0.0,-8.89
+EMEA,Hunedoara,Romania,218,74.75999999999999,1,1,0.0,34.29
+EMEA,Nigde,Turkey,214,-227.79,1,1,0.0,-106.44
+EMEA,Ajman,United Arab Emirates,209,-332.712,3,3,0.0,-159.19
+Central,Zeeland,Netherlands,208,-100.17,1,1,0.0,-48.16
+Africa,Haute-Matsiatra,Madagascar,206,48.839999999999996,1,1,0.0,23.71
+EMEA,Siirt,Turkey,206,-184.962,1,1,0.0,-89.79
+EMEA,Almaty,Kazakhstan,201,-372.26099999999997,3,3,0.0,-185.2
+Africa,Tizi Ouzou,Algeria,199,42.0,1,1,0.0,21.11
+EMEA,Kumanovo,Macedonia,199,38.88,2,2,0.0,19.54
+EMEA,Pazardzhik,Bulgaria,193,22.32,1,1,0.0,11.56
+EMEA,Dolj,Romania,190,54.629999999999995,3,3,0.0,28.75
+South,Tarapacá,Chile,189,61.82,1,1,0.0,32.71
+Africa,Anseba,Eritrea,188,76.2,1,1,0.0,40.53
+Africa,Adamawa,Nigeria,186,-289.029,3,3,0.0,-155.39
+South,Setúbal,Portugal,182,-11.025,1,1,0.0,-6.06
+South,Basilicata,Italy,178,-81.08399999999999,2,2,0.0,-45.55
+South,Cajamarca,Peru,175,-21.912000000000003,1,1,0.0,-12.52
+South,Sucre,Venezuela,173,-58.612,1,1,0.0,-33.88
+EMEA,Arad,Romania,170,30.54,1,1,0.0,17.96
+South,Callao,Peru,163,-36.152,2,2,0.0,-22.18
+Africa,Morogoro,Tanzania,160,20.13,2,2,0.0,12.58
+Caribbean,Monseñor Nouel,Dominican Republic,160,-72.816,2,2,0.0,-45.51
+EMEA,Irbid,Jordan,158,25.71,1,1,0.0,16.27
+Africa,Northern,Zambia,157,59.19,1,1,0.0,37.7
+Africa,Mpumalanga,South Africa,156,41.7,2,2,0.0,26.73
+EMEA,Lori,Armenia,156,69.09,2,2,0.0,44.29
+EMEA,Tokat,Turkey,156,-113.412,1,1,0.0,-72.7
+Southeast Asia,Maluku,Indonesia,155,4.4955,2,2,0.0,2.9
+Africa,Bechar,Algeria,150,27.93,2,2,0.0,18.62
+Africa,Litoral,Equatorial Guinea,150,44.46,1,1,0.0,29.64
+North Asia,Okayama,Japan,146,11.64,1,1,0.0,7.97
+South,Melilla,Spain,145,32.46,1,1,0.0,22.39
+EMEA,Splitsko-Dalmatinska,Croatia,145,35.91,2,2,0.0,24.77
+EMEA,Diyala,Iraq,143,3.7199999999999998,2,2,0.0,2.6
+Africa,Malanje,Angola,137,37.769999999999996,1,1,0.0,27.57
+Africa,Zamfara,Nigeria,136,-191.028,1,1,0.0,-140.46
+EMEA,Liberec,Czech Republic,134,23.82,3,3,0.0,17.78
+North Asia,Ningxia,China,130,10.620000000000001,2,2,0.0,8.17
+Africa,Kafr Ash Shaykh,Egypt,129,5.609999999999999,2,2,0.0,4.35
+Africa,Extreme-Nord,Cameroon,127,35.64,2,2,0.0,28.06
+EMEA,Ordu,Turkey,125,-55.158,4,4,0.0,-44.13
+Africa,Medea,Algeria,123,9.72,1,1,0.0,7.9
+EMEA,Klaipeda,Lithuania,121,-164.892,2,2,0.0,-136.27
+EMEA,Arges,Romania,118,14.91,2,2,0.0,12.64
+EMEA,Kilis,Turkey,118,-135.126,1,1,0.0,-114.51
+South,Cojedes,Venezuela,114,-3.34,1,1,0.0,-2.93
+Africa,Diffa,Niger,113,26.76,1,1,0.0,23.68
+EMEA,Sirnak,Turkey,109,-73.746,2,2,0.0,-67.66
+EMEA,Aksaray,Turkey,109,-136.374,2,2,0.0,-125.11
+EMEA,Isparta,Turkey,104,-145.464,1,1,0.0,-139.87
+Africa,Mashonaland West,Zimbabwe,104,-173.976,1,1,0.0,-167.28
+Canada,Newfoundland,Canada,103,9.24,1,1,0.0,8.97
+Africa,Jinja,Uganda,103,-155.96699999999998,2,2,0.0,-151.42
+EMEA,Ar Raqqah,Syria,101,29.28,1,1,0.0,28.99
+Africa,Northern,Sierra Leone,100,7.890000000000001,1,1,0.0,7.89
+Africa,Central,Zambia,97,5.9399999999999995,2,2,0.0,6.12
+South,La Libertad,Peru,97,-14.624,3,3,0.0,-15.08
+EMEA,Šiauliai,Lithuania,97,-164.739,2,2,0.0,-169.83
+Africa,Atsinanana,Madagascar,97,15.239999999999998,3,3,0.0,15.71
+Africa,Central,Ghana,93,27.450000000000003,2,2,0.0,29.52
+EMEA,Ilam,Iran,91,29.220000000000002,1,1,0.0,32.11
+Africa,Cabo Delgado,Mozambique,88,7.32,1,1,0.0,8.32
+Africa,Sokoto,Nigeria,86,-137.337,2,2,0.0,-159.69
+Africa,Tlemcen,Algeria,84,14.1,1,1,0.0,16.79
+South,Meta,Colombia,83,21.52,1,1,0.0,25.93
+Africa,Tabora,Tanzania,81,24.0,1,1,0.0,29.63
+EMEA,Al Hudaydah,Yemen,79,-177.255,3,3,0.0,-224.37
+Africa,Atsimo-Andrefana,Madagascar,78,36.36,1,1,0.0,46.62
+EMEA,Korçë,Albania,77,6.63,1,1,0.0,8.61
+Africa,Eastern,Ghana,77,1.5,1,1,0.0,1.95
+EMEA,Kabardino-Balkariya,Russia,74,5.46,2,2,0.0,7.38
+Africa,Tete,Mozambique,73,16.35,2,2,0.0,22.4
+Africa,Atlantique,Benin,71,21.36,1,1,0.0,30.08
+Africa,Al Marqab,Libya,68,14.25,2,2,0.0,20.96
+EMEA,Düzce,Turkey,66,-75.504,1,1,0.0,-114.4
+EMEA,South Khorasan,Iran,66,17.700000000000003,2,2,0.0,26.82
+South,Lima,Peru,64,1.04,1,1,0.0,1.62
+EMEA,Banská Bystrica,Slovakia,63,18.78,1,1,0.0,29.81
+Africa,Namibe,Angola,63,17.91,1,1,0.0,28.43
+Central,St. Gallen,Switzerland,62,18.93,2,2,0.0,30.53
+EMEA,Suceava,Romania,62,21.09,1,1,0.0,34.02
+South,Mérida,Venezuela,61,-38.64,1,1,0.0,-63.34
+Africa,Matruh,Egypt,60,10.200000000000001,1,1,0.0,17.0
+South,Rivera,Uruguay,60,16.6,1,1,0.0,27.67
+EMEA,Žilina,Slovakia,60,18.84,1,1,0.0,31.4
+EMEA,Stara Zagora,Bulgaria,59,22.35,1,1,0.0,37.88
+North Asia,Aomori,Japan,59,11.07,1,1,0.0,18.76
+EMEA,Pleven,Bulgaria,56,14.1,1,1,0.0,25.18
+EMEA,Novosibirsk,Russia,54,21.66,1,1,0.0,40.11
+EMEA,Karaman,Turkey,51,-25.83,1,1,0.0,-50.65
+EMEA,Semnan,Iran,49,14.67,1,1,0.0,29.94
+Africa,Grand Gedeh,Liberia,49,11.85,1,1,0.0,24.18
+Africa,Gombe,Nigeria,48,-42.165,3,3,0.0,-87.84
+North Asia,South Chungcheong,South Korea,47,-42.12,1,1,0.0,-89.62
+EMEA,Usak,Turkey,47,-39.0,2,2,0.0,-82.98
+South,Catamarca,Argentina,46,-27.36,1,1,0.0,-59.48
+Africa,Mono,Benin,44,12.6,2,2,0.0,28.64
+EMEA,Afyonkarahisar,Turkey,42,-19.296,2,2,0.0,-45.94
+North Asia,Ulaanbaatar,Mongolia,40,-17.01,1,1,0.0,-42.52
+Africa,Guelmim-Es Semara,Morocco,38,8.82,1,1,0.0,23.21
+Africa,Abuja Capital Territory,Nigeria,38,-67.614,2,2,0.0,-177.93
+EMEA,Ardahan,Turkey,36,-10.776,1,1,0.0,-29.93
+EMEA,Yalova,Turkey,35,-42.75,2,2,0.0,-122.14
+Africa,Ebonyi,Nigeria,34,-57.233999999999995,1,1,0.0,-168.34
+Africa,Kara,Togo,34,0.96,1,1,0.0,2.82
+North,Central Jutland,Denmark,34,-29.502,1,1,0.0,-86.77
+EMEA,Vrancea,Romania,34,8.16,1,1,0.0,24.0
+South,Táchira,Venezuela,33,-0.54,2,2,0.0,-1.64
+South,Lambayeque,Peru,32,-8.424,1,1,0.0,-26.32
+North Asia,Nagano,Japan,31,5.34,2,2,0.0,17.23
+EMEA,Caras-Severin,Romania,29,10.08,1,1,0.0,34.76
+North Asia,Tottori,Japan,27,13.68,1,1,0.0,50.67
+EMEA,Kastamonu,Turkey,26,-18.084,1,1,0.0,-69.55
+EMEA,Osjecko-Baranjska,Croatia,25,1.26,1,1,0.0,5.04
+South,Casanare,Colombia,23,1.86,1,1,0.0,8.09
+Africa,Inhambane,Mozambique,23,4.41,1,1,0.0,19.17
+North Asia,Gangwon,South Korea,22,-16.59,1,1,0.0,-75.41
+EMEA,Zhambyl,Kazakhstan,22,-28.59,2,2,0.0,-129.95
+South,Córdoba,Colombia,22,0.0,1,1,0.0,0.0
+EMEA,Rize,Turkey,19,-15.762,1,1,0.0,-82.96
+EMEA,Edirne,Turkey,19,-20.862,1,1,0.0,-109.8
+EMEA,Pernik,Bulgaria,15,6.66,1,1,0.0,44.4
+Africa,Manicaland,Zimbabwe,12,-13.857,2,2,0.0,-115.48
+EMEA,Bitola,Macedonia,11,4.5,1,1,0.0,40.91
+Africa,Kabarole,Uganda,4,-5.487,1,1,0.0,-137.18
+Africa,Matabeleland North,Zimbabwe,3,-5.325,1,1,0.0,-177.5
