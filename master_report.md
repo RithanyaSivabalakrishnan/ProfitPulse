@@ -1,7 +1,7 @@
-# ProfitPlus — Pipeline Master Report
+# ProfitPulse — Pipeline Master Report
 
-**Generated:** 2026-03-25 21:38:53  
-**Total Runtime:** 600.7 seconds
+**Generated:** 2026-12-19 19:16:17  
+**Total Runtime:** 11.9 seconds
 
 ---
 
@@ -9,47 +9,48 @@
 | Metric | Value |
 |--------|-------|
 | Raw Rows | 51,290 |
-| Clean Rows | 11,365 |
-| Rows Removed | 39,925 |
-| Duplicates Found | 38 |
+| Clean Rows | 51,290 |
+| Rows Removed | 0 |
+| Exact Duplicates Removed | 0 |
+| Repeated Order Lines (kept) | 38 |
 
-### Outlier Summary (IQR × 3σ)
-- **sales**: 508 removed (bounds [-461.0, 687.0])
-- **profit**: 1411 removed (bounds [-97.92, 130.56])
+### Outliers flagged (3 × IQR rule — rows kept, not removed)
+- **sales**: 3,015 flagged outside [-629.0, 911.0] — 40.9% of total sales
+- **profit**: 5,920 flagged outside [-110.43, 147.24] — 52.0% of total profit
 
 ## 2. ARIMA Forecasting Results
 | Metric | Value |
 |--------|-------|
-| AIC | 959.98 |
-| BIC | 968.9 |
-| Validation RMSE | $8,464.06 |
-| RMSE % of mean | 113.0% |
-| Ljung-Box p-value | 0.3743 |
+| AIC | 1116.14 |
+| BIC | 1125.06 |
+| Validation RMSE | $68,727.37 |
+| RMSE % of mean | 13.9% |
+| Ljung-Box p-value | 0.983 |
 | White Noise Residuals | True |
 
 ## 3. Anomaly Detection Summary
 | Metric | Value |
 |--------|-------|
-| Total Anomalies | 10530 |
-| % of Orders | 92.65% |
-| Avg Revenue Impact | $113.53 |
+| Total Anomalies | 14313 |
+| % of Orders | 27.91% |
+| Avg Revenue Impact | $404.90 |
 
 ### Business Rule Violations
-- **Negative Profit**: 2637
-- **Impossible Ship Time**: 10255
-- **Zero/Negative Sales**: 0
-- **High Discount (>80%)**: 0
+- **Negative Profit**: 12543
+- **Impossible Ship Time**: 0
+- **Zero/Negative Sales**: 1
+- **High Discount (>80%)**: 2
 
 ## 4. Key Performance Indicators
 | KPI | Value |
 |-----|-------|
-| Total Sales | $1,281,169.00 |
-| Total Profit | $158,138.23 |
-| Total Orders | 6,215 |
-| AOV | $206.14 |
-| Profit Margin | 12.34% |
-| Win Rate | 76.40% |
-| Avg CLV | $1,611.53 |
+| Total Sales | $12,642,905.00 |
+| Total Profit | $1,469,034.82 |
+| Total Orders | 25,035 |
+| AOV | $505.01 |
+| Profit Margin | 11.62% |
+| Win Rate | 74.92% |
+| Avg CLV | $15,903.03 |
 
 ## 5. Output Files
 | File | Description |
@@ -69,4 +70,4 @@
 | `output/pareto_waterfall.png` | Waterfall revenue chart |
 
 ---
-*ProfitPlus — Superstore Sales Analytics Dashboard*
+*ProfitPulse — Superstore Sales Analytics Dashboard*

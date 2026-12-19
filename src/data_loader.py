@@ -48,7 +48,10 @@ def load_data(filepath: str) -> pd.DataFrame:
 
     for encoding in ("utf-8", "latin-1", "cp1252"):
         try:
-            df = pd.read_csv(filepath, encoding=encoding)
+            # thousands="," -> "1,648" is read as the number 1648.
+            # Without it, pandas reads the whole column as text, and any later
+            # to_numeric(errors="coerce") silently turns those values into NaN.
+            df = pd.read_csv(filepath, encoding=encoding, thousands=",")
             break
         except UnicodeDecodeError:
             logger.warning(f"Encoding {encoding} failed, trying next…")
@@ -63,9 +66,12 @@ def load_data(filepath: str) -> pd.DataFrame:
     logger.info("Columns: " + ", ".join(df.columns.tolist()))
 
     # Ensure numeric columns are properly typed (CSV sometimes reads them as str)
+    # Numeric columns must already be numeric. If one isn't, stop loudly
+    # instead of coercing bad values to NaN (which is how the old bug hid).
     for col in ["sales", "quantity", "discount", "profit", "shipping_cost"]:
-        if col in df.columns:
-            df[col] = __import__("pandas").to_numeric(df[col], errors="coerce")
+        if col in df.columns and not pd.api.types.is_numeric_dtype(df[col]):
+            bad = df.loc[pd.to_numeric(df[col], errors="coerce").isna(), col].head(5).tolist()
+            raise ValueError(f"Column '{col}' is not numeric. Example bad values: {bad}")
 
     if actual_cols != EXPECTED_COLS:
         logger.warning(f"Expected {EXPECTED_COLS} columns but got {actual_cols}.")

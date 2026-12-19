@@ -1,188 +1,142 @@
 """
 Module 2: Data Cleaning & Validation
-ProfitPlus — Superstore Sales Analytics Dashboard
-Columns are snake_case: order_id, order_date, ship_date, sales, profit, quantity, discount, etc.
+ProfitPulse — Superstore Sales Analytics
+
+Guiding rule: cleaning should FIX or FLAG data, never silently DELETE it.
+Every step logs what it did, and the pipeline stops loudly if something
+looks wrong, instead of quietly dropping rows.
 """
 
 import logging
+import os
+
 import numpy as np
 import pandas as pd
 
 logger = logging.getLogger(__name__)
 
+# The source file stores dates as day/month/year, e.g. "6/1/2011" = 6 January 2011.
+# We state the format explicitly instead of letting pandas guess.
+DATE_FORMAT = "%d/%m/%Y"
 
-def parse_dates(df):
+
+def parse_dates(df: pd.DataFrame) -> pd.DataFrame:
+    """Convert order_date / ship_date text into real dates.
+
+    Any value that doesn't match DATE_FORMAT is an error, not something to drop:
+    if many rows fail, the format is wrong, and dropping them hides that.
+    """
     for col in ["order_date", "ship_date"]:
-        if col in df.columns:
-            parsed = pd.to_datetime(df[col], format="%m/%d/%Y", errors="coerce")
-            if parsed.notna().mean() < 0.5:
-                parsed = pd.to_datetime(df[col], errors="coerce")
-            df[col] = parsed
-            nulls = int(df[col].isnull().sum())
-            if nulls:
-                logger.warning(col + ": " + str(nulls) + " unparseable dates, dropping.")
-                df = df.dropna(subset=[col])
-            mn = df[col].min().date()
-            mx = df[col].max().date()
-            logger.info(col + ": parsed OK => " + str(mn) + " to " + str(mx))
+        df[col] = pd.to_datetime(df[col], format=DATE_FORMAT, errors="coerce")
+        n_bad = int(df[col].isna().sum())
+        if n_bad:
+            raise ValueError(
+                f"{col}: {n_bad:,} values don't match {DATE_FORMAT}. "
+                "Check the date format before continuing."
+            )
+        logger.info(f"{col}: parsed {len(df):,} dates, {df[col].min().date()} to {df[col].max().date()}")
+
+    # Sanity check: an order can't ship before it was placed.
+    early = int((df["ship_date"] < df["order_date"]).sum())
+    if early:
+        raise ValueError(f"{early} rows ship before their order date — date parsing is wrong.")
     return df
 
 
-def remove_duplicates(df: pd.DataFrame) -> pd.DataFrame:
-    before = len(df)
-    # Deduplicate on order_id + product_id if both exist; else just order_id
-    subset = ["order_id", "product_id"] if "product_id" in df.columns else ["order_id"]
-    df = df.drop_duplicates(subset=subset, keep="first")
-    removed = before - len(df)
-    logger.info(f"Duplicates removed: {removed}  (remaining: {len(df):,})")
-    return df
+def remove_duplicates(df: pd.DataFrame) -> tuple:
+    """Remove rows that are identical in EVERY column.
+
+    The same product can legitimately appear twice in one order (two separate
+    order lines with different quantities), so order_id + product_id is not a
+    safe duplicate key. We report those repeats but keep them.
+    """
+    exact = int(df.duplicated().sum())
+    df = df.drop_duplicates()
+    repeated_lines = int(df.duplicated(subset=["order_id", "product_id"]).sum())
+    logger.info(f"Exact duplicate rows removed: {exact}")
+    logger.info(f"Same product repeated within an order (kept, real order lines): {repeated_lines}")
+    return df, exact, repeated_lines
 
 
-def handle_nulls(df: pd.DataFrame) -> pd.DataFrame:
-    numeric_cols = df.select_dtypes(include=[np.number]).columns.tolist()
-    categorical_cols = df.select_dtypes(include=["object", "category"]).columns.tolist()
-    datetime_cols = df.select_dtypes(include=["datetime64[ns]", "datetime"]).columns.tolist()
-
-    for col in numeric_cols:
-        n = df[col].isnull().sum()
-        if n:
-            val = df[col].median()
-            df[col] = df[col].fillna(val)
-            logger.info(f"  {col}: filled {n} nulls with median={val:.4f}")
-
-    for col in categorical_cols:
-        n = df[col].isnull().sum()
-        if n:
-            val = df[col].mode(dropna=True)[0]
-            df[col] = df[col].fillna(val)
-            logger.info(f"  {col}: filled {n} nulls with mode='{val}'")
-
-    # Datetime nulls: drop remaining (already handled in parse_dates)
-    for col in datetime_cols:
-        n = df[col].isnull().sum()
-        if n:
-            df = df.dropna(subset=[col])
-            logger.info(f"  {col}: dropped {n} rows with unparseable dates.")
-
-    remaining = df.isnull().sum().sum()
-    if remaining > 0:
-        logger.warning(f"  {remaining} nulls remain — dropping those rows.")
-        df = df.dropna()
-    logger.info("All nulls resolved.")
-    return df
+def check_nulls(df: pd.DataFrame) -> dict:
+    """Report missing values. We don't invent values (e.g. median-fill sales):
+    a made-up sales figure is worse than a visible gap."""
+    nulls = {c: int(n) for c, n in df.isna().sum().items() if n}
+    if nulls:
+        logger.warning(f"Missing values found: {nulls}")
+    else:
+        logger.info("No missing values.")
+    return nulls
 
 
-def remove_outliers_iqr(df: pd.DataFrame,
-                         columns: list = None,
-                         multiplier: float = 3.0) -> tuple:
-    if columns is None:
-        columns = ["sales", "profit"]
+def flag_outliers_iqr(df: pd.DataFrame, columns=("sales", "profit"), multiplier: float = 3.0) -> tuple:
+    """Mark extreme values with an is_outlier_<col> column, but keep the rows.
 
-    outlier_report = {}
-    before = len(df)
-
+    Big losses and big orders are exactly what a profit analysis needs to see.
+    The flag lets you filter them out of a chart if you choose to, without
+    removing them from totals.
+    """
+    report = {}
     for col in columns:
-        if col not in df.columns:
-            continue
-        # Coerce to numeric in case column was read as string
-        df[col] = __import__("pandas").to_numeric(df[col], errors="coerce")
-        df = df.dropna(subset=[col])
-        Q1 = df[col].quantile(0.25)
-        Q3 = df[col].quantile(0.75)
-        IQR = Q3 - Q1
-        lower = Q1 - multiplier * IQR
-        upper = Q3 + multiplier * IQR
-        mask = (df[col] < lower) | (df[col] > upper)
-        count = int(mask.sum())
-        outlier_report[col] = {
-            "Q1": round(Q1, 4), "Q3": round(Q3, 4), "IQR": round(IQR, 4),
-            "lower_bound": round(lower, 4), "upper_bound": round(upper, 4),
-            "outliers_removed": count,
+        q1, q3 = df[col].quantile([0.25, 0.75])
+        iqr = q3 - q1
+        lower, upper = q1 - multiplier * iqr, q3 + multiplier * iqr
+        flag = (df[col] < lower) | (df[col] > upper)
+        df[f"is_outlier_{col}"] = flag
+        report[col] = {
+            "lower_bound": round(lower, 2),
+            "upper_bound": round(upper, 2),
+            "outliers_flagged": int(flag.sum()),
+            "share_of_total_pct": round(df.loc[flag, col].sum() / df[col].sum() * 100, 1),
         }
-        df = df[~mask]
-        logger.info(f"  {col}: removed {count} outliers (bounds [{lower:.2f}, {upper:.2f}])")
-
-    logger.info(f"Outlier removal: {before - len(df)} rows removed, {len(df):,} remain.")
-    return df, outlier_report
+        logger.info(f"  {col}: flagged {flag.sum():,} outliers outside [{lower:,.2f}, {upper:,.2f}]")
+    return df, report
 
 
 def add_calculated_columns(df: pd.DataFrame) -> pd.DataFrame:
-    # Profit Ratio
-    df["profit_ratio"] = np.where(
-        df["sales"] != 0,
-        (df["profit"] / df["sales"]).round(4),
-        0.0
+    df["profit_ratio"] = np.where(df["sales"] != 0, (df["profit"] / df["sales"]).round(4), 0.0)
+    df["days_to_ship"] = (df["ship_date"] - df["order_date"]).dt.days
+    logger.info(
+        f"days_to_ship: mean {df['days_to_ship'].mean():.1f}, "
+        f"min {df['days_to_ship'].min()}, max {df['days_to_ship'].max()}"
     )
-    logger.info("Added 'profit_ratio' column.")
-
-    # Days to Ship
-    if "order_date" in df.columns and "ship_date" in df.columns:
-        df["days_to_ship"] = (df["ship_date"] - df["order_date"]).dt.days
-        neg = (df["days_to_ship"] < 0).sum()
-        if neg:
-            logger.warning(f"  {neg} rows have negative days_to_ship → setting NaN.")
-            df.loc[df["days_to_ship"] < 0, "days_to_ship"] = np.nan
-        logger.info(
-            f"Added 'days_to_ship'. Mean={df['days_to_ship'].mean():.1f}, "
-            f"Max={df['days_to_ship'].max():.0f}"
-        )
     return df
 
 
-def build_quality_report(df_raw, df_clean, outlier_report):
-    return {
-        "raw_rows": len(df_raw),
-        "clean_rows": len(df_clean),
-        "rows_removed": len(df_raw) - len(df_clean),
-        "columns_raw": len(df_raw.columns),
-        "columns_clean": len(df_clean.columns),
-        "missing_pct_before": {
-            col: round(df_raw[col].isnull().mean() * 100, 2)
-            for col in df_raw.columns if df_raw[col].isnull().any()
-        },
-        "duplicates_before": int(
-            df_raw.duplicated(
-                subset=["order_id", "product_id"] if "product_id" in df_raw.columns else ["order_id"]
-            ).sum()
-        ),
-        "outlier_report": outlier_report,
-        "new_columns": [c for c in df_clean.columns if c not in df_raw.columns],
-    }
+def validate(df_raw: pd.DataFrame, df: pd.DataFrame, exact_dupes: int) -> None:
+    """Final checks: cleaning must not lose rows or money unexpectedly."""
+    assert len(df) == len(df_raw) - exact_dupes, "Rows were lost during cleaning!"
+    assert np.isclose(df["sales"].sum(), df_raw["sales"].sum()), "Total sales changed during cleaning!"
+    assert df["days_to_ship"].between(0, 60).all(), "Shipping times look wrong — check date parsing."
+    logger.info("✓ Validation passed: no rows or sales lost, shipping times plausible.")
 
 
 def clean_data(df_raw: pd.DataFrame, output_path: str = "output/cleaned_superstore.csv") -> tuple:
     """Full cleaning pipeline. Returns (df_clean, quality_report)."""
-    import os
     logger.info("=" * 60)
     logger.info("Starting Data Cleaning Pipeline")
     logger.info("=" * 60)
 
     df = df_raw.copy()
-
-    logger.info("[Step 1] Parsing dates…")
     df = parse_dates(df)
-
-    logger.info("[Step 2] Removing duplicates…")
-    df = remove_duplicates(df)
-
-    logger.info("[Step 3] Handling nulls…")
-    df = handle_nulls(df)
-
-    logger.info("[Step 4] Removing outliers (IQR × 3σ)…")
-    df, outlier_report = remove_outliers_iqr(df, columns=["sales", "profit"], multiplier=3.0)
-
-    logger.info("[Step 5] Adding calculated columns…")
+    df, exact_dupes, repeated_lines = remove_duplicates(df)
+    nulls = check_nulls(df)
+    df, outlier_report = flag_outliers_iqr(df)
     df = add_calculated_columns(df)
+    validate(df_raw, df, exact_dupes)
 
-    logger.info("[Step 6] Building quality report…")
-    quality_report = build_quality_report(df_raw, df, outlier_report)
+    quality_report = {
+        "raw_rows": len(df_raw),
+        "clean_rows": len(df),
+        "rows_removed": len(df_raw) - len(df),
+        "duplicates_before": exact_dupes,
+        "repeated_order_lines_kept": repeated_lines,
+        "missing_values": nulls,
+        "outlier_report": outlier_report,
+        "new_columns": [c for c in df.columns if c not in df_raw.columns],
+    }
 
-    logger.info("[Step 7] Saving cleaned dataset…")
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
     df.to_csv(output_path, index=False)
-    logger.info(f"Saved: {output_path}  ({len(df):,} rows × {len(df.columns)} columns)")
-
-    logger.info("=" * 60)
-    logger.info("Data Cleaning Complete")
-    logger.info("=" * 60)
+    logger.info(f"Saved: {output_path} ({len(df):,} rows × {len(df.columns)} columns)")
     return df, quality_report

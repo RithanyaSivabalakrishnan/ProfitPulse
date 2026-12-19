@@ -169,13 +169,14 @@ def generate_master_report(results: dict, total_elapsed: float) -> str:
             f"| Raw Rows | {qr.get('raw_rows', 'N/A'):,} |",
             f"| Clean Rows | {qr.get('clean_rows', 'N/A'):,} |",
             f"| Rows Removed | {qr.get('rows_removed', 'N/A'):,} |",
-            f"| Duplicates Found | {qr.get('duplicates_before', 0)} |",
+            f"| Exact Duplicates Removed | {qr.get('duplicates_before', 0)} |",
+            f"| Repeated Order Lines (kept) | {qr.get('repeated_order_lines_kept', 0)} |",
             "",
         ]
         if qr.get("outlier_report"):
-            lines.append("### Outlier Summary (IQR × 3σ)")
+            lines.append("### Outliers flagged (3 × IQR rule — rows kept, not removed)")
             for col, stats in qr["outlier_report"].items():
-                lines.append(f"- **{col}**: {stats['outliers_removed']} removed (bounds [{stats['lower_bound']}, {stats['upper_bound']}])")
+                lines.append(f"- **{col}**: {stats['outliers_flagged']:,} flagged outside [{stats['lower_bound']:,}, {stats['upper_bound']:,}] — {stats['share_of_total_pct']}% of total {col}")
             lines.append("")
 
     # ARIMA
