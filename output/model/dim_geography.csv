@@ -1,0 +1,1127 @@
+geo_key,country,state,region,market
+1,Afghanistan,Hirat,Central Asia,APAC
+2,Afghanistan,Kabul,Central Asia,APAC
+3,Afghanistan,Kandahar,Central Asia,APAC
+4,Afghanistan,Nangarhar,Central Asia,APAC
+5,Albania,Durrës,EMEA,EMEA
+6,Albania,Elbasan,EMEA,EMEA
+7,Albania,Korçë,EMEA,EMEA
+8,Albania,Shkodër,EMEA,EMEA
+9,Albania,Vlorë,EMEA,EMEA
+10,Algeria,Alger,Africa,Africa
+11,Algeria,Annaba,Africa,Africa
+12,Algeria,Batna,Africa,Africa
+13,Algeria,Bechar,Africa,Africa
+14,Algeria,Bejaia,Africa,Africa
+15,Algeria,Constantine,Africa,Africa
+16,Algeria,Djelfa,Africa,Africa
+17,Algeria,Guelma,Africa,Africa
+18,Algeria,Laghouat,Africa,Africa
+19,Algeria,Medea,Africa,Africa
+20,Algeria,Mostaganem,Africa,Africa
+21,Algeria,Oran,Africa,Africa
+22,Algeria,Saida,Africa,Africa
+23,Algeria,Sidi Bel Abbes,Africa,Africa
+24,Algeria,Skikda,Africa,Africa
+25,Algeria,Tipaza,Africa,Africa
+26,Algeria,Tizi Ouzou,Africa,Africa
+27,Algeria,Tlemcen,Africa,Africa
+28,Angola,Benguela,Africa,Africa
+29,Angola,Bie,Africa,Africa
+30,Angola,Huambo,Africa,Africa
+31,Angola,Huila,Africa,Africa
+32,Angola,Luanda,Africa,Africa
+33,Angola,Malanje,Africa,Africa
+34,Angola,Namibe,Africa,Africa
+35,Argentina,Buenos Aires,South,LATAM
+36,Argentina,Catamarca,South,LATAM
+37,Argentina,Chaco,South,LATAM
+38,Argentina,Chubut,South,LATAM
+39,Argentina,Corrientes,South,LATAM
+40,Argentina,Córdoba,South,LATAM
+41,Argentina,Entre Ríos,South,LATAM
+42,Argentina,Jujuy,South,LATAM
+43,Argentina,La Pampa,South,LATAM
+44,Argentina,La Rioja,South,LATAM
+45,Argentina,Mendoza,South,LATAM
+46,Argentina,Misiones,South,LATAM
+47,Argentina,Neuquén,South,LATAM
+48,Argentina,Provincia de Buenos Aires,South,LATAM
+49,Argentina,Río Negro,South,LATAM
+50,Argentina,Salta,South,LATAM
+51,Argentina,San Juan,South,LATAM
+52,Argentina,San Luis,South,LATAM
+53,Argentina,Santa Fe,South,LATAM
+54,Argentina,Santiago del Estero,South,LATAM
+55,Armenia,Lori,EMEA,EMEA
+56,Australia,Australian Capital Territory,Oceania,APAC
+57,Australia,New South Wales,Oceania,APAC
+58,Australia,Northern Territory,Oceania,APAC
+59,Australia,Queensland,Oceania,APAC
+60,Australia,South Australia,Oceania,APAC
+61,Australia,Tasmania,Oceania,APAC
+62,Australia,Victoria,Oceania,APAC
+63,Australia,Western Australia,Oceania,APAC
+64,Austria,Carinthia,Central,EU
+65,Austria,Carinthia,EMEA,EMEA
+66,Austria,Salzburg,Central,EU
+67,Austria,Salzburg,EMEA,EMEA
+68,Austria,Styria,Central,EU
+69,Austria,Styria,EMEA,EMEA
+70,Austria,Tyrol,Central,EU
+71,Austria,Tyrol,EMEA,EMEA
+72,Austria,Upper Austria,Central,EU
+73,Austria,Upper Austria,EMEA,EMEA
+74,Austria,Vienna,Central,EU
+75,Austria,Vienna,EMEA,EMEA
+76,Azerbaijan,Baki,EMEA,EMEA
+77,Bahrain,Muharraq,EMEA,EMEA
+78,Bangladesh,Chittagong,Central Asia,APAC
+79,Bangladesh,Dhaka,Central Asia,APAC
+80,Bangladesh,Khulna,Central Asia,APAC
+81,Bangladesh,Rajshahi,Central Asia,APAC
+82,Bangladesh,Sylhet,Central Asia,APAC
+83,Barbados,Saint Michael,Caribbean,LATAM
+84,Belarus,Brest,EMEA,EMEA
+85,Belarus,Homyel',EMEA,EMEA
+86,Belarus,Hrodna,EMEA,EMEA
+87,Belarus,Vitsyebsk,EMEA,EMEA
+88,Belgium,Antwerp,Central,EU
+89,Belgium,Brussels,Central,EU
+90,Belgium,East Flanders,Central,EU
+91,Belgium,Flemish Brabant,Central,EU
+92,Belgium,Hainaut,Central,EU
+93,Belgium,Limburg,Central,EU
+94,Belgium,Liège,Central,EU
+95,Belgium,Namur,Central,EU
+96,Belgium,West Flanders,Central,EU
+97,Benin,Alibori,Africa,Africa
+98,Benin,Atakora,Africa,Africa
+99,Benin,Atlantique,Africa,Africa
+100,Benin,Borgou,Africa,Africa
+101,Benin,Donga,Africa,Africa
+102,Benin,Littoral,Africa,Africa
+103,Benin,Mono,Africa,Africa
+104,Benin,Ouémé,Africa,Africa
+105,Bolivia,Beni,South,LATAM
+106,Bolivia,Chuquisaca,South,LATAM
+107,Bolivia,Cochabamba,South,LATAM
+108,Bolivia,La Paz,South,LATAM
+109,Bolivia,Oruro,South,LATAM
+110,Bolivia,Potosí,South,LATAM
+111,Bolivia,Santa Cruz,South,LATAM
+112,Bolivia,Tarija,South,LATAM
+113,Bosnia and Herzegovina,Federation of Bosnia and Herzegovina,EMEA,EMEA
+114,Brazil,Acre,South,LATAM
+115,Brazil,Alagoas,South,LATAM
+116,Brazil,Amapá,South,LATAM
+117,Brazil,Amazonas,South,LATAM
+118,Brazil,Bahia,South,LATAM
+119,Brazil,Ceará,South,LATAM
+120,Brazil,Espírito Santo,South,LATAM
+121,Brazil,Federal District,South,LATAM
+122,Brazil,Goiás,South,LATAM
+123,Brazil,Maranhão,South,LATAM
+124,Brazil,Mato Grosso,South,LATAM
+125,Brazil,Mato Grosso do Sul,South,LATAM
+126,Brazil,Minas Gerais,South,LATAM
+127,Brazil,Parana,South,LATAM
+128,Brazil,Paraíba,South,LATAM
+129,Brazil,Pará,South,LATAM
+130,Brazil,Pernambuco,South,LATAM
+131,Brazil,Piauí,South,LATAM
+132,Brazil,Rio Grande do Norte,South,LATAM
+133,Brazil,Rio Grande do Sul,South,LATAM
+134,Brazil,Rio de Janeiro,South,LATAM
+135,Brazil,Rondônia,South,LATAM
+136,Brazil,Roraima,South,LATAM
+137,Brazil,Santa Catarina,South,LATAM
+138,Brazil,Sergipe,South,LATAM
+139,Brazil,São Paulo,South,LATAM
+140,Brazil,Tocantins,South,LATAM
+141,Bulgaria,Burgas,EMEA,EMEA
+142,Bulgaria,Pazardzhik,EMEA,EMEA
+143,Bulgaria,Pernik,EMEA,EMEA
+144,Bulgaria,Pleven,EMEA,EMEA
+145,Bulgaria,Plovdiv,EMEA,EMEA
+146,Bulgaria,Shumen,EMEA,EMEA
+147,Bulgaria,Sliven,EMEA,EMEA
+148,Bulgaria,Sofiya-Grad,EMEA,EMEA
+149,Bulgaria,Stara Zagora,EMEA,EMEA
+150,Bulgaria,Varna,EMEA,EMEA
+151,Bulgaria,Vratsa,EMEA,EMEA
+152,Bulgaria,Yambol,EMEA,EMEA
+153,Burundi,Bujumbura-Mairie,Africa,Africa
+154,Cambodia,Phnom Penh,Southeast Asia,APAC
+155,Cameroon,Adamaoua,Africa,Africa
+156,Cameroon,Centre,Africa,Africa
+157,Cameroon,Est,Africa,Africa
+158,Cameroon,Extreme-Nord,Africa,Africa
+159,Cameroon,Littoral,Africa,Africa
+160,Cameroon,Nord,Africa,Africa
+161,Cameroon,Nord-Ouest,Africa,Africa
+162,Cameroon,Ouest,Africa,Africa
+163,Cameroon,Sud,Africa,Africa
+164,Cameroon,Sud-Ouest,Africa,Africa
+165,Canada,Alberta,Canada,Canada
+166,Canada,British Columbia,Canada,Canada
+167,Canada,Manitoba,Canada,Canada
+168,Canada,Newfoundland,Canada,Canada
+169,Canada,Nova Scotia,Canada,Canada
+170,Canada,Ontario,Canada,Canada
+171,Canada,Quebec,Canada,Canada
+172,Canada,Saskatchewan,Canada,Canada
+173,Central African Republic,Bangui,Africa,Africa
+174,Chad,Mandoul,Africa,Africa
+175,Chile,Antofagasta,South,LATAM
+176,Chile,Arica y Parinacota,South,LATAM
+177,Chile,Atacama,South,LATAM
+178,Chile,Biobio,South,LATAM
+179,Chile,Los Lagos,South,LATAM
+180,Chile,Magallanes y Antártica Chilena,South,LATAM
+181,Chile,O'Higgins,South,LATAM
+182,Chile,Santiago,South,LATAM
+183,Chile,Tarapacá,South,LATAM
+184,Chile,Valparaíso,South,LATAM
+185,China,Anhui,North Asia,APAC
+186,China,Beijing,North Asia,APAC
+187,China,Chongqing,North Asia,APAC
+188,China,Fujian,North Asia,APAC
+189,China,Gansu,North Asia,APAC
+190,China,Guangdong,North Asia,APAC
+191,China,Guangxi,North Asia,APAC
+192,China,Guizhou,North Asia,APAC
+193,China,Hainan,North Asia,APAC
+194,China,Hebei,North Asia,APAC
+195,China,Heilongjiang,North Asia,APAC
+196,China,Henan,North Asia,APAC
+197,China,Hubei,North Asia,APAC
+198,China,Hunan,North Asia,APAC
+199,China,Inner Mongolia,North Asia,APAC
+200,China,Jiangsu,North Asia,APAC
+201,China,Jiangxi,North Asia,APAC
+202,China,Jilin,North Asia,APAC
+203,China,Liaoning,North Asia,APAC
+204,China,Ningxia,North Asia,APAC
+205,China,Qinghai,North Asia,APAC
+206,China,Shaanxi,North Asia,APAC
+207,China,Shandong,North Asia,APAC
+208,China,Shanghai,North Asia,APAC
+209,China,Shanxi,North Asia,APAC
+210,China,Sichuan,North Asia,APAC
+211,China,Tianjin,North Asia,APAC
+212,China,Xinjiang Uygur,North Asia,APAC
+213,China,Yunnan,North Asia,APAC
+214,China,Zhejiang,North Asia,APAC
+215,Colombia,Antioquia,South,LATAM
+216,Colombia,Arauca,South,LATAM
+217,Colombia,Atlántico,South,LATAM
+218,Colombia,Bogota,South,LATAM
+219,Colombia,Bolívar,South,LATAM
+220,Colombia,Boyacá,South,LATAM
+221,Colombia,Caldas,South,LATAM
+222,Colombia,Caquetá,South,LATAM
+223,Colombia,Casanare,South,LATAM
+224,Colombia,Cesar,South,LATAM
+225,Colombia,Chocó,South,LATAM
+226,Colombia,Cundinamarca,South,LATAM
+227,Colombia,Córdoba,South,LATAM
+228,Colombia,Huila,South,LATAM
+229,Colombia,Magdalena,South,LATAM
+230,Colombia,Meta,South,LATAM
+231,Colombia,Nariño,South,LATAM
+232,Colombia,Norte de Santander,South,LATAM
+233,Colombia,Quindío,South,LATAM
+234,Colombia,Risaralda,South,LATAM
+235,Colombia,Santander,South,LATAM
+236,Colombia,Tolima,South,LATAM
+237,Colombia,Valle del Cauca,South,LATAM
+238,Cote d'Ivoire,Dix-Huit Montagnes,Africa,Africa
+239,Cote d'Ivoire,Fromager,Africa,Africa
+240,Cote d'Ivoire,Haut-Sassandra,Africa,Africa
+241,Cote d'Ivoire,Lacs,Africa,Africa
+242,Cote d'Ivoire,Lagunes,Africa,Africa
+243,Cote d'Ivoire,Savanes,Africa,Africa
+244,Cote d'Ivoire,Vallee Du Bandama,Africa,Africa
+245,Croatia,Grad Zagreb,EMEA,EMEA
+246,Croatia,Osjecko-Baranjska,EMEA,EMEA
+247,Croatia,Primorsko-Goranska,EMEA,EMEA
+248,Croatia,Splitsko-Dalmatinska,EMEA,EMEA
+249,Croatia,Zagrebacka,EMEA,EMEA
+250,Cuba,Artemisa,Caribbean,LATAM
+251,Cuba,Camagüey,Caribbean,LATAM
+252,Cuba,Ciego de Ávila,Caribbean,LATAM
+253,Cuba,Cienfuegos,Caribbean,LATAM
+254,Cuba,Granma,Caribbean,LATAM
+255,Cuba,Guantánamo,Caribbean,LATAM
+256,Cuba,Holguín,Caribbean,LATAM
+257,Cuba,Isla de la Juventud,Caribbean,LATAM
+258,Cuba,Las Tunas,Caribbean,LATAM
+259,Cuba,Matanzas,Caribbean,LATAM
+260,Cuba,Mayabeque,Caribbean,LATAM
+261,Cuba,Pinar del Río,Caribbean,LATAM
+262,Cuba,Sancti Spíritus,Caribbean,LATAM
+263,Cuba,Santiago de Cuba,Caribbean,LATAM
+264,Cuba,Villa Clara,Caribbean,LATAM
+265,Czech Republic,Hradec Kralove,EMEA,EMEA
+266,Czech Republic,Liberec,EMEA,EMEA
+267,Czech Republic,Moravian-Silesian,EMEA,EMEA
+268,Czech Republic,Olomouc,EMEA,EMEA
+269,Czech Republic,Plzen,EMEA,EMEA
+270,Czech Republic,Prague,EMEA,EMEA
+271,Czech Republic,Usti nad Labem,EMEA,EMEA
+272,Democratic Republic of the Congo,Bandundu,Africa,Africa
+273,Democratic Republic of the Congo,Bas-Congo,Africa,Africa
+274,Democratic Republic of the Congo,Equateur,Africa,Africa
+275,Democratic Republic of the Congo,Kasai-Occidental,Africa,Africa
+276,Democratic Republic of the Congo,Kasai-Oriental,Africa,Africa
+277,Democratic Republic of the Congo,Katanga,Africa,Africa
+278,Democratic Republic of the Congo,Kinshasa,Africa,Africa
+279,Democratic Republic of the Congo,Maniema,Africa,Africa
+280,Democratic Republic of the Congo,Orientale,Africa,Africa
+281,Democratic Republic of the Congo,South Kivu,Africa,Africa
+282,Denmark,Central Jutland,North,EU
+283,Denmark,Hovedstaden,North,EU
+284,Denmark,South Denmark,North,EU
+285,Denmark,Zealand,North,EU
+286,Djibouti,Djibouti,Africa,Africa
+287,Dominican Republic,Barahona,Caribbean,LATAM
+288,Dominican Republic,Duarte,Caribbean,LATAM
+289,Dominican Republic,Espaillat,Caribbean,LATAM
+290,Dominican Republic,La Romana,Caribbean,LATAM
+291,Dominican Republic,La Vega,Caribbean,LATAM
+292,Dominican Republic,Monseñor Nouel,Caribbean,LATAM
+293,Dominican Republic,Peravia,Caribbean,LATAM
+294,Dominican Republic,San Cristóbal,Caribbean,LATAM
+295,Dominican Republic,San Juan,Caribbean,LATAM
+296,Dominican Republic,San Pedro de Macorís,Caribbean,LATAM
+297,Dominican Republic,Santiago,Caribbean,LATAM
+298,Dominican Republic,Santo Domingo,Caribbean,LATAM
+299,Ecuador,Azuay,South,LATAM
+300,Ecuador,Guayas,South,LATAM
+301,Ecuador,Los Rios,South,LATAM
+302,Ecuador,Manabi,South,LATAM
+303,Ecuador,Pichincha,South,LATAM
+304,Egypt,Al Bahr Al Ahmar,Africa,Africa
+305,Egypt,Al Buhayrah,Africa,Africa
+306,Egypt,Al Fayyum,Africa,Africa
+307,Egypt,Al Gharbiyah,Africa,Africa
+308,Egypt,Al Iskandariyah,Africa,Africa
+309,Egypt,Al Minufiyah,Africa,Africa
+310,Egypt,Al Minya,Africa,Africa
+311,Egypt,Al Qahirah,Africa,Africa
+312,Egypt,Ash Sharqiyah,Africa,Africa
+313,Egypt,Aswan,Africa,Africa
+314,Egypt,Asyut,Africa,Africa
+315,Egypt,Bani Suwayf,Africa,Africa
+316,Egypt,Bur Sa'id,Africa,Africa
+317,Egypt,Kafr Ash Shaykh,Africa,Africa
+318,Egypt,Matruh,Africa,Africa
+319,Egypt,Qina,Africa,Africa
+320,Egypt,Suhaj,Africa,Africa
+321,El Salvador,Cuscatlán,Central,LATAM
+322,El Salvador,La Libertad,Central,LATAM
+323,El Salvador,San Salvador,Central,LATAM
+324,El Salvador,Santa Ana,Central,LATAM
+325,El Salvador,Sonsonate,Central,LATAM
+326,Equatorial Guinea,Litoral,Africa,Africa
+327,Eritrea,Anseba,Africa,Africa
+328,Estonia,Harjumaa,EMEA,EMEA
+329,Estonia,Tartumaa,EMEA,EMEA
+330,Ethiopia,Dire Dawa,Africa,Africa
+331,Finland,Finland Proper,North,EU
+332,Finland,Kymenlaakso,North,EU
+333,Finland,Uusimaa,North,EU
+334,France,Alsace,Central,EU
+335,France,Aquitaine,Central,EU
+336,France,Auvergne,Central,EU
+337,France,Brittany,Central,EU
+338,France,Burgundy,Central,EU
+339,France,Centre,Central,EU
+340,France,Champagne-Ardenne,Central,EU
+341,France,Corsica,Central,EU
+342,France,Franche-Comté,Central,EU
+343,France,Ile-de-France,Central,EU
+344,France,Languedoc-Roussillon,Central,EU
+345,France,Limousin,Central,EU
+346,France,Lorraine,Central,EU
+347,France,Lower Normandy,Central,EU
+348,France,Midi-Pyrénées,Central,EU
+349,France,Nord-Pas-de-Calais,Central,EU
+350,France,Pays de la Loire,Central,EU
+351,France,Picardy,Central,EU
+352,France,Poitou-Charentes,Central,EU
+353,France,Provence-Alpes-Côte d'Azur,Central,EU
+354,France,Rhône-Alpes,Central,EU
+355,France,Upper Normandy,Central,EU
+356,Gabon,Estuaire,Africa,Africa
+357,Georgia,Imereti,EMEA,EMEA
+358,Georgia,Tbilisi,EMEA,EMEA
+359,Germany,Baden-Württemberg,Central,EU
+360,Germany,Bavaria,Central,EU
+361,Germany,Berlin,Central,EU
+362,Germany,Brandenburg,Central,EU
+363,Germany,Bremen,Central,EU
+364,Germany,Hamburg,Central,EU
+365,Germany,Hesse,Central,EU
+366,Germany,Lower Saxony,Central,EU
+367,Germany,Mecklenburg-Vorpommern,Central,EU
+368,Germany,North Rhine-Westphalia,Central,EU
+369,Germany,Rhineland-Palatinate,Central,EU
+370,Germany,Saarland,Central,EU
+371,Germany,Saxony,Central,EU
+372,Germany,Saxony-Anhalt,Central,EU
+373,Germany,Schleswig-Holstein,Central,EU
+374,Germany,Thuringia,Central,EU
+375,Ghana,Ashanti,Africa,Africa
+376,Ghana,Central,Africa,Africa
+377,Ghana,Eastern,Africa,Africa
+378,Ghana,Greater Accra,Africa,Africa
+379,Ghana,Northern,Africa,Africa
+380,Guadeloupe,Guadeloupe,Caribbean,LATAM
+381,Guatemala,Chimaltenango,Central,LATAM
+382,Guatemala,Escuintla,Central,LATAM
+383,Guatemala,Guatemala,Central,LATAM
+384,Guatemala,Huehuetenango,Central,LATAM
+385,Guatemala,Quezaltenango,Central,LATAM
+386,Guinea,Kankan,Africa,Africa
+387,Guinea,Kindia,Africa,Africa
+388,Guinea,Nzérékoré,Africa,Africa
+389,Guinea-Bissau,Bissau,Africa,Africa
+390,Haiti,Artibonite,Caribbean,LATAM
+391,Haiti,Ouest,Caribbean,LATAM
+392,Honduras,Atlántida,Central,LATAM
+393,Honduras,Choluteca,Central,LATAM
+394,Honduras,Cortés,Central,LATAM
+395,Honduras,Francisco Morazán,Central,LATAM
+396,Honduras,Yoro,Central,LATAM
+397,Hong Kong,Hong Kong,North Asia,APAC
+398,Hungary,Bekes,EMEA,EMEA
+399,Hungary,Budapest,EMEA,EMEA
+400,Hungary,Gyor,EMEA,EMEA
+401,Hungary,Hajdu-Bihar,EMEA,EMEA
+402,India,Andhra Pradesh,Central Asia,APAC
+403,India,Assam,Central Asia,APAC
+404,India,Bihar,Central Asia,APAC
+405,India,Chandigarh,Central Asia,APAC
+406,India,Chhattisgarh,Central Asia,APAC
+407,India,Delhi,Central Asia,APAC
+408,India,Gujarat,Central Asia,APAC
+409,India,Haryana,Central Asia,APAC
+410,India,Jammu and Kashmir,Central Asia,APAC
+411,India,Jharkhand,Central Asia,APAC
+412,India,Karnataka,Central Asia,APAC
+413,India,Kerala,Central Asia,APAC
+414,India,Madhya Pradesh,Central Asia,APAC
+415,India,Maharashtra,Central Asia,APAC
+416,India,Manipur,Central Asia,APAC
+417,India,Odisha,Central Asia,APAC
+418,India,Puducherry,Central Asia,APAC
+419,India,Punjab,Central Asia,APAC
+420,India,Rajasthan,Central Asia,APAC
+421,India,Tamil Nadu,Central Asia,APAC
+422,India,Telangana,Central Asia,APAC
+423,India,Tripura,Central Asia,APAC
+424,India,Uttar Pradesh,Central Asia,APAC
+425,India,Uttarakhand,Central Asia,APAC
+426,India,West Bengal,Central Asia,APAC
+427,Indonesia,Aceh,Southeast Asia,APAC
+428,Indonesia,Bali,Southeast Asia,APAC
+429,Indonesia,Bengkulu,Southeast Asia,APAC
+430,Indonesia,Jakarta,Southeast Asia,APAC
+431,Indonesia,Jambi,Southeast Asia,APAC
+432,Indonesia,Jawa Barat,Southeast Asia,APAC
+433,Indonesia,Jawa Tengah,Southeast Asia,APAC
+434,Indonesia,Jawa Timur,Southeast Asia,APAC
+435,Indonesia,Kalimantan Barat,Southeast Asia,APAC
+436,Indonesia,Kalimantan Selatan,Southeast Asia,APAC
+437,Indonesia,Kalimantan Timur,Southeast Asia,APAC
+438,Indonesia,Maluku,Southeast Asia,APAC
+439,Indonesia,Nusa Tenggara Barat,Southeast Asia,APAC
+440,Indonesia,Nusa Tenggara Timur,Southeast Asia,APAC
+441,Indonesia,Papua,Southeast Asia,APAC
+442,Indonesia,Riau,Southeast Asia,APAC
+443,Indonesia,Sulawesi Tengah,Southeast Asia,APAC
+444,Indonesia,Sulawesi Tenggara,Southeast Asia,APAC
+445,Indonesia,Sulawesi Utara,Southeast Asia,APAC
+446,Indonesia,Sumatera Barat,Southeast Asia,APAC
+447,Indonesia,Sumatera Selatan,Southeast Asia,APAC
+448,Indonesia,Sumatera Utara,Southeast Asia,APAC
+449,Indonesia,Yogyakarta,Southeast Asia,APAC
+450,Iran,Ardabil,EMEA,EMEA
+451,Iran,Bushehr,EMEA,EMEA
+452,Iran,Esfahan,EMEA,EMEA
+453,Iran,Fars,EMEA,EMEA
+454,Iran,Gilan,EMEA,EMEA
+455,Iran,Golestan,EMEA,EMEA
+456,Iran,Hamadan,EMEA,EMEA
+457,Iran,Hormozgan,EMEA,EMEA
+458,Iran,Ilam,EMEA,EMEA
+459,Iran,Kerman,EMEA,EMEA
+460,Iran,Kermanshah,EMEA,EMEA
+461,Iran,Khuzestan,EMEA,EMEA
+462,Iran,Kordestan,EMEA,EMEA
+463,Iran,Lorestan,EMEA,EMEA
+464,Iran,Markazi,EMEA,EMEA
+465,Iran,Mazandaran,EMEA,EMEA
+466,Iran,Qazvin,EMEA,EMEA
+467,Iran,Qom,EMEA,EMEA
+468,Iran,Razavi Khorasan,EMEA,EMEA
+469,Iran,Semnan,EMEA,EMEA
+470,Iran,Sistan Va Baluchestan,EMEA,EMEA
+471,Iran,South Khorasan,EMEA,EMEA
+472,Iran,Tehran,EMEA,EMEA
+473,Iran,Yazd,EMEA,EMEA
+474,Iran,Zanjan,EMEA,EMEA
+475,Iraq,Al Basrah,EMEA,EMEA
+476,Iraq,Al Qadisiyah,EMEA,EMEA
+477,Iraq,Arbil,EMEA,EMEA
+478,Iraq,Babil,EMEA,EMEA
+479,Iraq,Baghdad,EMEA,EMEA
+480,Iraq,Dhi Qar,EMEA,EMEA
+481,Iraq,Diyala,EMEA,EMEA
+482,Iraq,Karbala',EMEA,EMEA
+483,Iraq,Maysan,EMEA,EMEA
+484,Iraq,Ninawa,EMEA,EMEA
+485,Iraq,Salah Ad Din,EMEA,EMEA
+486,Ireland,Cork,North,EU
+487,Ireland,Dublin,North,EU
+488,Ireland,Galway,North,EU
+489,Ireland,South Dublin,North,EU
+490,Israel,Central,EMEA,EMEA
+491,Israel,Haifa,EMEA,EMEA
+492,Israel,Jerusalem,EMEA,EMEA
+493,Israel,Southern,EMEA,EMEA
+494,Israel,Tel Aviv,EMEA,EMEA
+495,Italy,Abruzzi,South,EU
+496,Italy,Apulia,South,EU
+497,Italy,Basilicata,South,EU
+498,Italy,Calabria,South,EU
+499,Italy,Campania,South,EU
+500,Italy,Emilia-Romagna,South,EU
+501,Italy,Friuli-Venezia Giulia,South,EU
+502,Italy,Lazio,South,EU
+503,Italy,Liguria,South,EU
+504,Italy,Lombardy,South,EU
+505,Italy,Marche,South,EU
+506,Italy,Piedmont,South,EU
+507,Italy,Sardinia,South,EU
+508,Italy,Sicily,South,EU
+509,Italy,Trentino-Alto Adige,South,EU
+510,Italy,Tuscany,South,EU
+511,Italy,Umbria,South,EU
+512,Italy,Veneto,South,EU
+513,Jamaica,Saint Catherine,Caribbean,LATAM
+514,Japan,Aichi,North Asia,APAC
+515,Japan,Aomori,North Asia,APAC
+516,Japan,Chiba,North Asia,APAC
+517,Japan,Fukui,North Asia,APAC
+518,Japan,Fukuoka,North Asia,APAC
+519,Japan,Gunma,North Asia,APAC
+520,Japan,Hiroshima,North Asia,APAC
+521,Japan,Hokkaido,North Asia,APAC
+522,Japan,Hyogo,North Asia,APAC
+523,Japan,Ibaraki,North Asia,APAC
+524,Japan,Ishikawa,North Asia,APAC
+525,Japan,Kagawa,North Asia,APAC
+526,Japan,Kanagawa,North Asia,APAC
+527,Japan,Mie,North Asia,APAC
+528,Japan,Nagano,North Asia,APAC
+529,Japan,Nagasaki,North Asia,APAC
+530,Japan,Oita,North Asia,APAC
+531,Japan,Okayama,North Asia,APAC
+532,Japan,Osaka,North Asia,APAC
+533,Japan,Saga,North Asia,APAC
+534,Japan,Saitama,North Asia,APAC
+535,Japan,Shizuoka,North Asia,APAC
+536,Japan,Tochigi,North Asia,APAC
+537,Japan,Tokyo,North Asia,APAC
+538,Japan,Tottori,North Asia,APAC
+539,Japan,Yamaguchi,North Asia,APAC
+540,Jordan,Amman,EMEA,EMEA
+541,Jordan,Irbid,EMEA,EMEA
+542,Kazakhstan,Almaty,EMEA,EMEA
+543,Kazakhstan,Almaty City,EMEA,EMEA
+544,Kazakhstan,Aqmola,EMEA,EMEA
+545,Kazakhstan,Astana,EMEA,EMEA
+546,Kazakhstan,Pavlodar,EMEA,EMEA
+547,Kazakhstan,Qaraghandy,EMEA,EMEA
+548,Kazakhstan,Qostanay,EMEA,EMEA
+549,Kazakhstan,Zhambyl,EMEA,EMEA
+550,Kenya,Central,Africa,Africa
+551,Kenya,Coast,Africa,Africa
+552,Kenya,Eastern,Africa,Africa
+553,Kenya,Nairobi,Africa,Africa
+554,Kenya,Nyanza,Africa,Africa
+555,Kenya,Rift Valley,Africa,Africa
+556,Kyrgyzstan,Bishkek,EMEA,EMEA
+557,Kyrgyzstan,Osh,EMEA,EMEA
+558,Lebanon,Beirut,EMEA,EMEA
+559,Lebanon,North Lebanon,EMEA,EMEA
+560,Lesotho,Maseru,Africa,Africa
+561,Liberia,Grand Gedeh,Africa,Africa
+562,Liberia,Montserrado,Africa,Africa
+563,Libya,Al Marqab,Africa,Africa
+564,Libya,Banghazi,Africa,Africa
+565,Libya,Misratah,Africa,Africa
+566,Lithuania,Kaunas,EMEA,EMEA
+567,Lithuania,Klaipeda,EMEA,EMEA
+568,Lithuania,Panevezys,EMEA,EMEA
+569,Lithuania,Vilnius,EMEA,EMEA
+570,Lithuania,Šiauliai,EMEA,EMEA
+571,Macedonia,Bitola,EMEA,EMEA
+572,Macedonia,Kumanovo,EMEA,EMEA
+573,Madagascar,Analamanga,Africa,Africa
+574,Madagascar,Atsimo-Andrefana,Africa,Africa
+575,Madagascar,Atsinanana,Africa,Africa
+576,Madagascar,Boeny,Africa,Africa
+577,Madagascar,Diana,Africa,Africa
+578,Madagascar,Haute-Matsiatra,Africa,Africa
+579,Malaysia,Kuala Lumpur,Southeast Asia,APAC
+580,Malaysia,Negeri Sembilan,Southeast Asia,APAC
+581,Malaysia,Pahang,Southeast Asia,APAC
+582,Malaysia,Perak,Southeast Asia,APAC
+583,Malaysia,Sabah,Southeast Asia,APAC
+584,Malaysia,Sarawak,Southeast Asia,APAC
+585,Malaysia,Selangor,Southeast Asia,APAC
+586,Malaysia,Trengganu,Southeast Asia,APAC
+587,Mali,Bamako,Africa,Africa
+588,Mali,Kayes,Africa,Africa
+589,Mali,Mopti,Africa,Africa
+590,Mali,Sikasso,Africa,Africa
+591,Martinique,Martinique,Caribbean,LATAM
+592,Mauritania,Nouakchott,Africa,Africa
+593,Mexico,Baja California,North,LATAM
+594,Mexico,Baja California Sur,North,LATAM
+595,Mexico,Campeche,North,LATAM
+596,Mexico,Chiapas,North,LATAM
+597,Mexico,Chihuahua,North,LATAM
+598,Mexico,Coahuila,North,LATAM
+599,Mexico,Colima,North,LATAM
+600,Mexico,Distrito Federal,North,LATAM
+601,Mexico,Durango,North,LATAM
+602,Mexico,Guanajuato,North,LATAM
+603,Mexico,Guerrero,North,LATAM
+604,Mexico,Hidalgo,North,LATAM
+605,Mexico,Jalisco,North,LATAM
+606,Mexico,Michoacán,North,LATAM
+607,Mexico,Morelos,North,LATAM
+608,Mexico,México,North,LATAM
+609,Mexico,Nayarit,North,LATAM
+610,Mexico,Nuevo León,North,LATAM
+611,Mexico,Oaxaca,North,LATAM
+612,Mexico,Puebla,North,LATAM
+613,Mexico,Querétaro,North,LATAM
+614,Mexico,Quintana Roo,North,LATAM
+615,Mexico,San Luis Potosí,North,LATAM
+616,Mexico,Sinaloa,North,LATAM
+617,Mexico,Sonora,North,LATAM
+618,Mexico,Tabasco,North,LATAM
+619,Mexico,Tamaulipas,North,LATAM
+620,Mexico,Veracruz,North,LATAM
+621,Mexico,Yucatán,North,LATAM
+622,Mexico,Zacatecas,North,LATAM
+623,Moldova,Balti,EMEA,EMEA
+624,Moldova,Chisinau,EMEA,EMEA
+625,Mongolia,Ulaanbaatar,EMEA,EMEA
+626,Mongolia,Ulaanbaatar,North Asia,APAC
+627,Montenegro,Podgorica,EMEA,EMEA
+628,Morocco,Chaouia-Ouardigha,Africa,Africa
+629,Morocco,Doukkala-Abda,Africa,Africa
+630,Morocco,Fès-Boulemane,Africa,Africa
+631,Morocco,Gharb-Chrarda-Béni Hssen,Africa,Africa
+632,Morocco,Grand Casablanca,Africa,Africa
+633,Morocco,Guelmim-Es Semara,Africa,Africa
+634,Morocco,Marrakech-Tensift-El Haouz,Africa,Africa
+635,Morocco,Meknès-Tafilalet,Africa,Africa
+636,Morocco,Rabat-Salé-Zemmour-Zaer,Africa,Africa
+637,Morocco,Souss-Massa-Draâ,Africa,Africa
+638,Morocco,Tadla-Azilal,Africa,Africa
+639,Morocco,Tanger-Tétouan,Africa,Africa
+640,Morocco,Taza-Al Hoceima-Taounate,Africa,Africa
+641,Mozambique,Cabo Delgado,Africa,Africa
+642,Mozambique,Cidade De Maputo,Africa,Africa
+643,Mozambique,Inhambane,Africa,Africa
+644,Mozambique,Manica,Africa,Africa
+645,Mozambique,Maputo,Africa,Africa
+646,Mozambique,Nampula,Africa,Africa
+647,Mozambique,Niassa,Africa,Africa
+648,Mozambique,Sofala,Africa,Africa
+649,Mozambique,Tete,Africa,Africa
+650,Mozambique,Zambezia,Africa,Africa
+651,Myanmar (Burma),Yangon,Southeast Asia,APAC
+652,Namibia,Khomas,Africa,Africa
+653,Nepal,Central,Central Asia,APAC
+654,Netherlands,Drenthe,Central,EU
+655,Netherlands,Friesland,Central,EU
+656,Netherlands,Gelderland,Central,EU
+657,Netherlands,Groningen,Central,EU
+658,Netherlands,Limburg,Central,EU
+659,Netherlands,North Brabant,Central,EU
+660,Netherlands,North Holland,Central,EU
+661,Netherlands,Overijssel,Central,EU
+662,Netherlands,South Holland,Central,EU
+663,Netherlands,Utrecht,Central,EU
+664,Netherlands,Zeeland,Central,EU
+665,New Zealand,Auckland,Oceania,APAC
+666,New Zealand,Bay of Plenty,Oceania,APAC
+667,New Zealand,Canterbury,Oceania,APAC
+668,New Zealand,Gisborne,Oceania,APAC
+669,New Zealand,Hawke's Bay,Oceania,APAC
+670,New Zealand,Manawatu-Wanganui,Oceania,APAC
+671,New Zealand,Marlborough,Oceania,APAC
+672,New Zealand,Nelson,Oceania,APAC
+673,New Zealand,Northland,Oceania,APAC
+674,New Zealand,Otago,Oceania,APAC
+675,New Zealand,Southland,Oceania,APAC
+676,New Zealand,Taranaki,Oceania,APAC
+677,New Zealand,Waikato,Oceania,APAC
+678,New Zealand,Wellington,Oceania,APAC
+679,Nicaragua,Chinandega,Central,LATAM
+680,Nicaragua,Estelí,Central,LATAM
+681,Nicaragua,Granada,Central,LATAM
+682,Nicaragua,León,Central,LATAM
+683,Nicaragua,Managua,Central,LATAM
+684,Nicaragua,Masaya,Central,LATAM
+685,Nicaragua,Matagalpa,Central,LATAM
+686,Niger,Diffa,Africa,Africa
+687,Niger,Maradi,Africa,Africa
+688,Niger,Niamey,Africa,Africa
+689,Niger,Zinder,Africa,Africa
+690,Nigeria,Abia,Africa,Africa
+691,Nigeria,Abuja Capital Territory,Africa,Africa
+692,Nigeria,Adamawa,Africa,Africa
+693,Nigeria,Akwa Ibom,Africa,Africa
+694,Nigeria,Anambra,Africa,Africa
+695,Nigeria,Bauchi,Africa,Africa
+696,Nigeria,Benue,Africa,Africa
+697,Nigeria,Borno,Africa,Africa
+698,Nigeria,Cross River,Africa,Africa
+699,Nigeria,Delta,Africa,Africa
+700,Nigeria,Ebonyi,Africa,Africa
+701,Nigeria,Edo,Africa,Africa
+702,Nigeria,Enugu,Africa,Africa
+703,Nigeria,Gombe,Africa,Africa
+704,Nigeria,Imo,Africa,Africa
+705,Nigeria,Kaduna,Africa,Africa
+706,Nigeria,Kano,Africa,Africa
+707,Nigeria,Katsina,Africa,Africa
+708,Nigeria,Kwara,Africa,Africa
+709,Nigeria,Lagos,Africa,Africa
+710,Nigeria,Niger,Africa,Africa
+711,Nigeria,Ogun,Africa,Africa
+712,Nigeria,Ondo,Africa,Africa
+713,Nigeria,Osun,Africa,Africa
+714,Nigeria,Oyo,Africa,Africa
+715,Nigeria,Plateau,Africa,Africa
+716,Nigeria,Rivers,Africa,Africa
+717,Nigeria,Sokoto,Africa,Africa
+718,Nigeria,Yobe,Africa,Africa
+719,Nigeria,Zamfara,Africa,Africa
+720,Norway,Buskerud,North,EU
+721,Norway,Hedmark,North,EU
+722,Norway,Hordaland,North,EU
+723,Norway,Oslo,North,EU
+724,Norway,Rogaland,North,EU
+725,Norway,Vest-Agder,North,EU
+726,Pakistan,Baluchistan,Central Asia,APAC
+727,Pakistan,F.C.T.,Central Asia,APAC
+728,Pakistan,Khyber Pakhtunkhwa,Central Asia,APAC
+729,Pakistan,Punjab,Central Asia,APAC
+730,Pakistan,Sindh,Central Asia,APAC
+731,Panama,Chiriquí,Central,LATAM
+732,Panama,Colón,Central,LATAM
+733,Panama,Panama,Central,LATAM
+734,Papua New Guinea,National Capital,Oceania,APAC
+735,Paraguay,Asunción,South,LATAM
+736,Paraguay,Central,South,LATAM
+737,Peru,Ancash,South,LATAM
+738,Peru,Arequipa,South,LATAM
+739,Peru,Ayacucho,South,LATAM
+740,Peru,Cajamarca,South,LATAM
+741,Peru,Callao,South,LATAM
+742,Peru,Ica,South,LATAM
+743,Peru,Junín,South,LATAM
+744,Peru,La Libertad,South,LATAM
+745,Peru,Lambayeque,South,LATAM
+746,Peru,Lima,South,LATAM
+747,Peru,Lima (city),South,LATAM
+748,Peru,Loreto,South,LATAM
+749,Peru,Moquegua,South,LATAM
+750,Peru,Piura,South,LATAM
+751,Peru,Puno,South,LATAM
+752,Peru,Ucayali,South,LATAM
+753,Philippines,Calabarzon,Southeast Asia,APAC
+754,Philippines,Central Luzon,Southeast Asia,APAC
+755,Philippines,Cordillera,Southeast Asia,APAC
+756,Philippines,National Capital,Southeast Asia,APAC
+757,Philippines,Northern Mindanao,Southeast Asia,APAC
+758,Philippines,Western Visayas,Southeast Asia,APAC
+759,Poland,Greater Poland,EMEA,EMEA
+760,Poland,Lesser Poland,EMEA,EMEA
+761,Poland,Lodz,EMEA,EMEA
+762,Poland,Lublin,EMEA,EMEA
+763,Poland,Lubusz,EMEA,EMEA
+764,Poland,Masovia,EMEA,EMEA
+765,Poland,Opole,EMEA,EMEA
+766,Poland,Podlaskie,EMEA,EMEA
+767,Poland,Pomerania,EMEA,EMEA
+768,Poland,Silesia,EMEA,EMEA
+769,Portugal,Aveiro,South,EU
+770,Portugal,Braga,South,EU
+771,Portugal,Coimbra,South,EU
+772,Portugal,Lisboa,South,EU
+773,Portugal,Porto,South,EU
+774,Portugal,Setúbal,South,EU
+775,Qatar,Ad Dawhah,EMEA,EMEA
+776,Republic of the Congo,Niari,Africa,Africa
+777,Romania,Arad,EMEA,EMEA
+778,Romania,Arges,EMEA,EMEA
+779,Romania,Bacau,EMEA,EMEA
+780,Romania,Bihor,EMEA,EMEA
+781,Romania,Bistrita-Nasaud,EMEA,EMEA
+782,Romania,Botosani,EMEA,EMEA
+783,Romania,Braila,EMEA,EMEA
+784,Romania,Brasov,EMEA,EMEA
+785,Romania,Buzau,EMEA,EMEA
+786,Romania,Caras-Severin,EMEA,EMEA
+787,Romania,Cluj,EMEA,EMEA
+788,Romania,Constanta,EMEA,EMEA
+789,Romania,Dolj,EMEA,EMEA
+790,Romania,Galati,EMEA,EMEA
+791,Romania,Giurgiu,EMEA,EMEA
+792,Romania,Gorj,EMEA,EMEA
+793,Romania,Hunedoara,EMEA,EMEA
+794,Romania,Iasi,EMEA,EMEA
+795,Romania,Maramures,EMEA,EMEA
+796,Romania,Mehedinti,EMEA,EMEA
+797,Romania,Mures,EMEA,EMEA
+798,Romania,Neamt,EMEA,EMEA
+799,Romania,Prahova,EMEA,EMEA
+800,Romania,Satu Mare,EMEA,EMEA
+801,Romania,Sibiu,EMEA,EMEA
+802,Romania,Suceava,EMEA,EMEA
+803,Romania,Timis,EMEA,EMEA
+804,Romania,Valcea,EMEA,EMEA
+805,Romania,Vrancea,EMEA,EMEA
+806,Russia,Amur,EMEA,EMEA
+807,Russia,Arkhangel'sk,EMEA,EMEA
+808,Russia,Astrakhan',EMEA,EMEA
+809,Russia,Bashkortostan,EMEA,EMEA
+810,Russia,Belgorod,EMEA,EMEA
+811,Russia,Bryansk,EMEA,EMEA
+812,Russia,Chelyabinsk,EMEA,EMEA
+813,Russia,Dagestan,EMEA,EMEA
+814,Russia,Irkutsk,EMEA,EMEA
+815,Russia,Ivanovo,EMEA,EMEA
+816,Russia,Kabardino-Balkariya,EMEA,EMEA
+817,Russia,Kaliningrad,EMEA,EMEA
+818,Russia,Kaluga,EMEA,EMEA
+819,Russia,Moscow,EMEA,EMEA
+820,Russia,Novgorod,EMEA,EMEA
+821,Russia,Novosibirsk,EMEA,EMEA
+822,Russia,Stavropol',EMEA,EMEA
+823,Russia,Tambov,EMEA,EMEA
+824,Russia,Vladimir,EMEA,EMEA
+825,Russia,Voronezh,EMEA,EMEA
+826,Russia,Yaroslavl',EMEA,EMEA
+827,Russia,Yevrey,EMEA,EMEA
+828,Rwanda,Kigali,Africa,Africa
+829,Rwanda,Southern,Africa,Africa
+830,Saudi Arabia,Al Jawf,EMEA,EMEA
+831,Saudi Arabia,Al Madinah,EMEA,EMEA
+832,Saudi Arabia,Ar Riyad,EMEA,EMEA
+833,Saudi Arabia,Ash Sharqiyah,EMEA,EMEA
+834,Saudi Arabia,Asir,EMEA,EMEA
+835,Saudi Arabia,Jizan,EMEA,EMEA
+836,Saudi Arabia,Makkah,EMEA,EMEA
+837,Saudi Arabia,Tabuk,EMEA,EMEA
+838,Senegal,Dakar,Africa,Africa
+839,Senegal,Saint-Louis,Africa,Africa
+840,Senegal,Thies,Africa,Africa
+841,Senegal,Ziguinchor,Africa,Africa
+842,Sierra Leone,Eastern,Africa,Africa
+843,Sierra Leone,Northern,Africa,Africa
+844,Sierra Leone,Southern,Africa,Africa
+845,Singapore,Singapore,Southeast Asia,APAC
+846,Slovakia,Banská Bystrica,EMEA,EMEA
+847,Slovakia,Nitra,EMEA,EMEA
+848,Slovakia,Žilina,EMEA,EMEA
+849,Slovenia,Ljubljana,EMEA,EMEA
+850,Somalia,Banaadir,Africa,Africa
+851,Somalia,Jubbada Hoose,Africa,Africa
+852,Somalia,Woqooyi Galbeed,Africa,Africa
+853,South Africa,Eastern Cape,Africa,Africa
+854,South Africa,Free State,Africa,Africa
+855,South Africa,Gauteng,Africa,Africa
+856,South Africa,Kwazulu-natal,Africa,Africa
+857,South Africa,Limpopo,Africa,Africa
+858,South Africa,Mpumalanga,Africa,Africa
+859,South Africa,North-West,Africa,Africa
+860,South Africa,Western Cape,Africa,Africa
+861,South Korea,Busan,North Asia,APAC
+862,South Korea,Daegu,North Asia,APAC
+863,South Korea,Daejeon,North Asia,APAC
+864,South Korea,Gangwon,North Asia,APAC
+865,South Korea,Gyeonggi,North Asia,APAC
+866,South Korea,Gyeongsangnam,North Asia,APAC
+867,South Korea,Jeju,North Asia,APAC
+868,South Korea,Seoul,North Asia,APAC
+869,South Korea,South Chungcheong,North Asia,APAC
+870,South Korea,Ulsan,North Asia,APAC
+871,South Sudan,Central Equatoria,Africa,Africa
+872,Spain,Andalusía,South,EU
+873,Spain,Asturias,South,EU
+874,Spain,Balearic Islands,South,EU
+875,Spain,Basque Country,South,EU
+876,Spain,Cantabria,South,EU
+877,Spain,Castile and León,South,EU
+878,Spain,Castile-La Mancha,South,EU
+879,Spain,Catalonia,South,EU
+880,Spain,Ceuta,South,EU
+881,Spain,Extremadura,South,EU
+882,Spain,Galicia,South,EU
+883,Spain,Madrid,South,EU
+884,Spain,Melilla,South,EU
+885,Spain,Murcia,South,EU
+886,Spain,Navarra,South,EU
+887,Spain,Valenciana,South,EU
+888,Sri Lanka,Western,Central Asia,APAC
+889,Sudan,Gezira,Africa,Africa
+890,Sudan,Kassala,Africa,Africa
+891,Sudan,Khartoum,Africa,Africa
+892,Sudan,Red Sea,Africa,Africa
+893,Sudan,White Nile,Africa,Africa
+894,Swaziland,Manzini,Africa,Africa
+895,Sweden,Halland,North,EU
+896,Sweden,Skåne,North,EU
+897,Sweden,Stockholm,North,EU
+898,Sweden,Södermanland,North,EU
+899,Sweden,Uppsala,North,EU
+900,Sweden,Värmland,North,EU
+901,Sweden,Västra Götaland,North,EU
+902,Switzerland,Basel-Stadt,Central,EU
+903,Switzerland,Bern,Central,EU
+904,Switzerland,Geneva,Central,EU
+905,Switzerland,Lucerne,Central,EU
+906,Switzerland,St. Gallen,Central,EU
+907,Switzerland,Vaud,Central,EU
+908,Switzerland,Zürich,Central,EU
+909,Syria,Ar Raqqah,EMEA,EMEA
+910,Syria,Dayr Az Zawr,EMEA,EMEA
+911,Syria,Hims,EMEA,EMEA
+912,Taiwan,Taipei City,North Asia,APAC
+913,Tajikistan,Khatlon,EMEA,EMEA
+914,Tanzania,Arusha,Africa,Africa
+915,Tanzania,Dar Es Salaam,Africa,Africa
+916,Tanzania,Iringa,Africa,Africa
+917,Tanzania,Kigoma,Africa,Africa
+918,Tanzania,Kilimanjaro,Africa,Africa
+919,Tanzania,Mara,Africa,Africa
+920,Tanzania,Mbeya,Africa,Africa
+921,Tanzania,Morogoro,Africa,Africa
+922,Tanzania,Mtwara,Africa,Africa
+923,Tanzania,Mwanza,Africa,Africa
+924,Tanzania,Pwani,Africa,Africa
+925,Tanzania,Ruvuma,Africa,Africa
+926,Tanzania,Shinyanga,Africa,Africa
+927,Tanzania,Tabora,Africa,Africa
+928,Tanzania,Tanga,Africa,Africa
+929,Thailand,Bangkok,Southeast Asia,APAC
+930,Thailand,Nakhon Ratchasima,Southeast Asia,APAC
+931,Togo,Centrale,Africa,Africa
+932,Togo,Kara,Africa,Africa
+933,Togo,Maritime,Africa,Africa
+934,Togo,Plateaux,Africa,Africa
+935,Trinidad and Tobago,Chaguanas,Caribbean,LATAM
+936,Trinidad and Tobago,San Fernando,Caribbean,LATAM
+937,Tunisia,Tunis,Africa,Africa
+938,Turkey,Adana,EMEA,EMEA
+939,Turkey,Adiyaman,EMEA,EMEA
+940,Turkey,Afyonkarahisar,EMEA,EMEA
+941,Turkey,Aksaray,EMEA,EMEA
+942,Turkey,Amasya,EMEA,EMEA
+943,Turkey,Ankara,EMEA,EMEA
+944,Turkey,Antalya,EMEA,EMEA
+945,Turkey,Ardahan,EMEA,EMEA
+946,Turkey,Aydin,EMEA,EMEA
+947,Turkey,Balikesir,EMEA,EMEA
+948,Turkey,Batman,EMEA,EMEA
+949,Turkey,Bingol,EMEA,EMEA
+950,Turkey,Bolu,EMEA,EMEA
+951,Turkey,Bursa,EMEA,EMEA
+952,Turkey,Canakkale,EMEA,EMEA
+953,Turkey,Corum,EMEA,EMEA
+954,Turkey,Denizli,EMEA,EMEA
+955,Turkey,Diyarbakir,EMEA,EMEA
+956,Turkey,Düzce,EMEA,EMEA
+957,Turkey,Edirne,EMEA,EMEA
+958,Turkey,Elazig,EMEA,EMEA
+959,Turkey,Erzurum,EMEA,EMEA
+960,Turkey,Eskisehir,EMEA,EMEA
+961,Turkey,Gaziantep,EMEA,EMEA
+962,Turkey,Hatay,EMEA,EMEA
+963,Turkey,Igdir,EMEA,EMEA
+964,Turkey,Isparta,EMEA,EMEA
+965,Turkey,Istanbul,EMEA,EMEA
+966,Turkey,Izmir,EMEA,EMEA
+967,Turkey,Kahramanmaras,EMEA,EMEA
+968,Turkey,Karaman,EMEA,EMEA
+969,Turkey,Kars,EMEA,EMEA
+970,Turkey,Kastamonu,EMEA,EMEA
+971,Turkey,Kayseri,EMEA,EMEA
+972,Turkey,Kilis,EMEA,EMEA
+973,Turkey,Kirsehir,EMEA,EMEA
+974,Turkey,Kocaeli,EMEA,EMEA
+975,Turkey,Konya,EMEA,EMEA
+976,Turkey,Kutahya,EMEA,EMEA
+977,Turkey,Malatya,EMEA,EMEA
+978,Turkey,Manisa,EMEA,EMEA
+979,Turkey,Mardin,EMEA,EMEA
+980,Turkey,Mersin,EMEA,EMEA
+981,Turkey,Nevsehir,EMEA,EMEA
+982,Turkey,Nigde,EMEA,EMEA
+983,Turkey,Ordu,EMEA,EMEA
+984,Turkey,Osmaniye,EMEA,EMEA
+985,Turkey,Rize,EMEA,EMEA
+986,Turkey,Samsun,EMEA,EMEA
+987,Turkey,Sanliurfa,EMEA,EMEA
+988,Turkey,Siirt,EMEA,EMEA
+989,Turkey,Sirnak,EMEA,EMEA
+990,Turkey,Sivas,EMEA,EMEA
+991,Turkey,Tekirdag,EMEA,EMEA
+992,Turkey,Tokat,EMEA,EMEA
+993,Turkey,Trabzon,EMEA,EMEA
+994,Turkey,Usak,EMEA,EMEA
+995,Turkey,Van,EMEA,EMEA
+996,Turkey,Yalova,EMEA,EMEA
+997,Turkmenistan,Ashgabat,EMEA,EMEA
+998,Turkmenistan,Lebap,EMEA,EMEA
+999,Turkmenistan,Mary,EMEA,EMEA
+1000,Uganda,Gulu,Africa,Africa
+1001,Uganda,Jinja,Africa,Africa
+1002,Uganda,Kabarole,Africa,Africa
+1003,Uganda,Kampala,Africa,Africa
+1004,Ukraine,Cherkasy,EMEA,EMEA
+1005,Ukraine,Chernihiv,EMEA,EMEA
+1006,Ukraine,Dnipropetrovs'k,EMEA,EMEA
+1007,Ukraine,Donetsk,EMEA,EMEA
+1008,Ukraine,Ivano-Frankivsk,EMEA,EMEA
+1009,Ukraine,Kharkiv,EMEA,EMEA
+1010,Ukraine,Kherson,EMEA,EMEA
+1011,Ukraine,Khmel'nyts'kyy,EMEA,EMEA
+1012,Ukraine,Kirovohrad,EMEA,EMEA
+1013,Ukraine,L'viv,EMEA,EMEA
+1014,Ukraine,Luhans'k,EMEA,EMEA
+1015,Ukraine,Mykolayiv,EMEA,EMEA
+1016,Ukraine,Poltava,EMEA,EMEA
+1017,Ukraine,Rivne,EMEA,EMEA
+1018,Ukraine,Sevastopol',EMEA,EMEA
+1019,Ukraine,Sumy,EMEA,EMEA
+1020,Ukraine,Ternopil',EMEA,EMEA
+1021,Ukraine,Vinnytsya,EMEA,EMEA
+1022,Ukraine,Volyn,EMEA,EMEA
+1023,Ukraine,Zaporizhzhya,EMEA,EMEA
+1024,Ukraine,Zhytomyr,EMEA,EMEA
+1025,United Arab Emirates,Ajman,EMEA,EMEA
+1026,United Arab Emirates,Ra's Al Khaymah,EMEA,EMEA
+1027,United Kingdom,England,North,EU
+1028,United Kingdom,Scotland,North,EU
+1029,United Kingdom,Wales,North,EU
+1030,United States,Alabama,South,US
+1031,United States,Arizona,West,US
+1032,United States,Arkansas,South,US
+1033,United States,California,West,US
+1034,United States,Colorado,West,US
+1035,United States,Connecticut,East,US
+1036,United States,Delaware,East,US
+1037,United States,District of Columbia,East,US
+1038,United States,Florida,South,US
+1039,United States,Georgia,South,US
+1040,United States,Idaho,West,US
+1041,United States,Illinois,Central,US
+1042,United States,Indiana,Central,US
+1043,United States,Iowa,Central,US
+1044,United States,Kansas,Central,US
+1045,United States,Kentucky,South,US
+1046,United States,Louisiana,South,US
+1047,United States,Maine,East,US
+1048,United States,Maryland,East,US
+1049,United States,Massachusetts,East,US
+1050,United States,Michigan,Central,US
+1051,United States,Minnesota,Central,US
+1052,United States,Mississippi,South,US
+1053,United States,Missouri,Central,US
+1054,United States,Montana,West,US
+1055,United States,Nebraska,Central,US
+1056,United States,Nevada,West,US
+1057,United States,New Hampshire,East,US
+1058,United States,New Jersey,East,US
+1059,United States,New Mexico,West,US
+1060,United States,New York,East,US
+1061,United States,North Carolina,South,US
+1062,United States,North Dakota,Central,US
+1063,United States,Ohio,East,US
+1064,United States,Oklahoma,Central,US
+1065,United States,Oregon,West,US
+1066,United States,Pennsylvania,East,US
+1067,United States,Rhode Island,East,US
+1068,United States,South Carolina,South,US
+1069,United States,South Dakota,Central,US
+1070,United States,Tennessee,South,US
+1071,United States,Texas,Central,US
+1072,United States,Utah,West,US
+1073,United States,Vermont,East,US
+1074,United States,Virginia,South,US
+1075,United States,Washington,West,US
+1076,United States,West Virginia,East,US
+1077,United States,Wisconsin,Central,US
+1078,United States,Wyoming,West,US
+1079,Uruguay,Canelones,South,LATAM
+1080,Uruguay,Montevideo,South,LATAM
+1081,Uruguay,Paysandú,South,LATAM
+1082,Uruguay,Rivera,South,LATAM
+1083,Uzbekistan,Andijan,EMEA,EMEA
+1084,Uzbekistan,Jizzakh,EMEA,EMEA
+1085,Uzbekistan,Khorezm,EMEA,EMEA
+1086,Uzbekistan,Namangan,EMEA,EMEA
+1087,Uzbekistan,Qashqadaryo,EMEA,EMEA
+1088,Uzbekistan,Surxondaryo,EMEA,EMEA
+1089,Venezuela,Anzoátegui,South,LATAM
+1090,Venezuela,Aragua,South,LATAM
+1091,Venezuela,Bolivar,South,LATAM
+1092,Venezuela,Carabobo,South,LATAM
+1093,Venezuela,Cojedes,South,LATAM
+1094,Venezuela,Distrito Capital,South,LATAM
+1095,Venezuela,Guárico,South,LATAM
+1096,Venezuela,Lara,South,LATAM
+1097,Venezuela,Miranda,South,LATAM
+1098,Venezuela,Monagas,South,LATAM
+1099,Venezuela,Mérida,South,LATAM
+1100,Venezuela,Nueva Esparta,South,LATAM
+1101,Venezuela,Portuguesa,South,LATAM
+1102,Venezuela,Sucre,South,LATAM
+1103,Venezuela,Táchira,South,LATAM
+1104,Venezuela,Vargas,South,LATAM
+1105,Venezuela,Yaracuy,South,LATAM
+1106,Venezuela,Zulia,South,LATAM
+1107,Vietnam,Dà Nang,Southeast Asia,APAC
+1108,Vietnam,Ho Chí Minh City,Southeast Asia,APAC
+1109,Vietnam,Khánh Hòa,Southeast Asia,APAC
+1110,Vietnam,Kiên Giang,Southeast Asia,APAC
+1111,Vietnam,T?nh C?n Th?,Southeast Asia,APAC
+1112,Vietnam,Th? Dô Hà N?i,Southeast Asia,APAC
+1113,Yemen,Al Hudaydah,EMEA,EMEA
+1114,Yemen,Ibb,EMEA,EMEA
+1115,Yemen,Ta'izz,EMEA,EMEA
+1116,Zambia,Central,Africa,Africa
+1117,Zambia,Copperbelt,Africa,Africa
+1118,Zambia,Eastern,Africa,Africa
+1119,Zambia,Lusaka,Africa,Africa
+1120,Zambia,Northern,Africa,Africa
+1121,Zambia,Southern,Africa,Africa
+1122,Zimbabwe,Bulawayo,Africa,Africa
+1123,Zimbabwe,Harare,Africa,Africa
+1124,Zimbabwe,Manicaland,Africa,Africa
+1125,Zimbabwe,Mashonaland West,Africa,Africa
+1126,Zimbabwe,Matabeleland North,Africa,Africa

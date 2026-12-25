@@ -146,6 +146,25 @@ def step_pareto(logger: logging.Logger) -> dict:
     return {**result, "elapsed": elapsed}
 
 
+def step_model(df_clean, logger: logging.Logger) -> dict:
+    from star_schema import export_star_schema
+
+    logger.info("━" * 60)
+    logger.info("STEP 6/6 — Star Schema Export for Power BI")
+    logger.info("━" * 60)
+    t0 = time.time()
+
+    tables = export_star_schema(
+        df_clean, output_dir=str(OUTPUT_DIR),
+        arima_path=str(OUTPUT_DIR / "monthly_sales_arima.csv"),
+    )
+
+    elapsed = time.time() - t0
+    logger.info(f"✓ Star schema exported to output/model/ in {elapsed:.1f}s")
+    return {"model_tables": {k: len(v) for k, v in tables.items()},
+            "true_orders": int(tables["fact_sales"]["order_key"].nunique())}
+
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Master report generator
 # ─────────────────────────────────────────────────────────────────────────────
@@ -281,6 +300,7 @@ Examples:
     parser.add_argument("--forecast", action="store_true", help="Run ARIMA forecast only")
     parser.add_argument("--anomaly", action="store_true", help="Run anomaly detection only")
     parser.add_argument("--pareto", action="store_true", help="Run Pareto analysis only")
+    parser.add_argument("--model", action="store_true", help="Export Power BI star schema only")
     return parser.parse_args()
 
 
@@ -298,7 +318,7 @@ def main():
     validation_errors = []
 
     # ── Mode selection ───────────────────────────────────────────────────────
-    run_full = args.full or not any([args.clean, args.forecast, args.anomaly, args.pareto])
+    run_full = args.full or not any([args.clean, args.forecast, args.anomaly, args.pareto, args.model])
 
     try:
         # Step 1 — Clean (required for almost everything)
@@ -338,6 +358,17 @@ def main():
         # Step 5 — Pareto
         if run_full or args.pareto:
             step_result = step_pareto(logger)
+            results.update(step_result)
+
+        # Step 6 — Star schema for Power BI (needs cleaned data + forecast)
+        if run_full or args.model:
+            df_clean = results.get("df_clean")
+            if df_clean is None:
+                # Running --model alone: reload the cleaned file from disk
+                import pandas as pd
+                df_clean = pd.read_csv(OUTPUT_DIR / "cleaned_superstore.csv",
+                                       parse_dates=["order_date", "ship_date"])
+            step_result = step_model(df_clean, logger)
             results.update(step_result)
 
     except FileNotFoundError as e:
