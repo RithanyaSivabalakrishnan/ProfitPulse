@@ -62,7 +62,10 @@ def add_discount_band(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def build_star_schema(df: pd.DataFrame) -> dict:
+    from anomaly_detection import flag_anomalies
+
     df = add_discount_band(df.copy())
+    df = flag_anomalies(df)
 
     dim_product = _make_dimension(
         df, ["product_id", "product_name"], ["category", "sub_category"], "product_key")
@@ -91,6 +94,8 @@ def build_star_schema(df: pd.DataFrame) -> dict:
         "sales", "quantity", "discount", "profit", "shipping_cost", "days_to_ship",
         "discount_band", "discount_band_order",
         "is_outlier_sales", "is_outlier_profit",
+        # New columns go at the END, so existing column positions don't move.
+        "is_anomaly", "anomaly_type", "anomaly_reason", "anomaly_score",
     ]]
 
     logger.info(
@@ -106,24 +111,25 @@ def build_star_schema(df: pd.DataFrame) -> dict:
     }
 
 
-def build_forecast_fact(arima_path: str) -> pd.DataFrame:
-    """Monthly forecast table that joins to the Date table on month_start."""
-    fc = pd.read_csv(arima_path)
+def build_forecast_fact(forecast_path: str) -> pd.DataFrame:
+    """Monthly forecast table that joins to the Date table on month_start.
+
+    For past months, Forecast is the model's 1-month-ahead backtest forecast
+    (blank for the first 24 months, which the model needs as history).
+    """
+    fc = pd.read_csv(forecast_path)
     fc = fc.rename(columns={"YearMonth": "month_start"})
     fc["month_start"] = pd.to_datetime(fc["month_start"])
-    # A differenced ARIMA (d=1) has no prediction for the first month: it
-    # needs a previous month to work from. The 0 there is a placeholder, not a forecast.
-    fc.loc[fc.index[0], "Forecast"] = np.nan
     return fc[["month_start", "Forecast", "Lower_CI", "Upper_CI", "Is_Forecast"]]
 
 
-def export_star_schema(df_clean: pd.DataFrame, output_dir: str = "output", arima_path: str = None) -> dict:
+def export_star_schema(df_clean: pd.DataFrame, output_dir: str = "output", forecast_path: str = None) -> dict:
     model_dir = os.path.join(output_dir, "model")
     os.makedirs(model_dir, exist_ok=True)
 
     tables = build_star_schema(df_clean)
-    if arima_path and os.path.exists(arima_path):
-        tables["fact_forecast"] = build_forecast_fact(arima_path)
+    if forecast_path and os.path.exists(forecast_path):
+        tables["fact_forecast"] = build_forecast_fact(forecast_path)
 
     # Reconciliation: the fact table must add up to the cleaned data.
     assert len(tables["fact_sales"]) == len(df_clean), "Order lines lost building the fact table!"

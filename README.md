@@ -2,7 +2,7 @@
 
 An end-to-end sales and profitability analysis of a global retailer: a Python pipeline that
 cleans and validates **51,290 order lines** ($12.6M in sales, 147 countries, 2011–2014), a
-star-schema Power BI model, and a six-page report that ends in a costed recommendation.
+star-schema Power BI model, and a seven-page report that ends in a costed recommendation.
 
 ![Insights page](docs/screenshots/06_insights.png)
 
@@ -46,6 +46,7 @@ order lines is lost. Test it in one market first and compare against the rest be
 | **Markets** | Where do we sell, and where are margins weak? |
 | **Customers** | Who buys, and are any customers unprofitable? |
 | **Discounts** | How much do deep discounts cost us, and what if we capped them? |
+| **Anomalies** | Which order lines look wrong, and why? |
 | **Insights** | What did we find, and what should the business do? |
 
 | | |
@@ -58,6 +59,42 @@ share of affected sales that would be kept at the higher price, and the report r
 profit line by line.
 
 ![Discounts page](docs/screenshots/05_discounts.png)
+
+---
+
+## Forecasting: testing models instead of assuming one
+
+Six models were compared with a **rolling backtest**: from each of 22 starting months, forecast
+the next 3 months using only earlier data, then compare with what actually happened.
+
+| Model | MAPE |
+|---|---|
+| **Seasonal naive + growth** (same month last year × yearly growth) | **11.4%** (chosen) |
+| ETS (Holt-Winters) | 12.1% |
+| SARIMA(0,1,1)(0,1,1,12) | 13.5% |
+| Seasonal naive (same month last year) | 20.0% |
+| ARIMA(2,1,2), the original model | 27.3% |
+| Naive (repeat last month) | 29.2% |
+
+The original non-seasonal ARIMA was barely better than repeating last month. With four years of
+strongly seasonal data, the simplest seasonal method tested best, so that's what the report uses.
+The 95% interval comes from the chosen model's own backtest errors. The pipeline re-runs this
+comparison every time, so the choice updates if new data favours a different model.
+
+## Anomalies: unusual compared with what?
+
+An order line is flagged when its **margin** is far from lines of the same sub-category at the same
+discount, when its **shipping cost** is far from lines with the same ship mode and priority, or when it
+holds an **impossible value**. "Far" uses a robust z-score (median and MAD) with the standard 3.5 cut-off.
+Each flag has a written reason, e.g. *"Margin −25% vs typical 34% for Binders at 20% discount."*
+
+- **549 lines (1.1%) flagged**, down from 27.9% in the first version, which treated every loss-making
+  line as an anomaly. Losses are a pattern here (the discount story), not an exception.
+- **LATAM has 20% of order lines but 47% of the anomalies**, so its pricing and cost data is the
+  first place to check.
+- Flagged lines are only 0.5% of sales, so the headline findings don't depend on them.
+
+![Anomalies page](docs/screenshots/07_anomalies.png)
 
 ---
 
@@ -89,11 +126,13 @@ Both are handled with **surrogate keys** in the star schema. Every pipeline run 
 flowchart LR
     A[Raw CSV<br/>51,290 order lines] --> B[Load & validate]
     B --> C[Clean & flag outliers]
-    C --> D[Forecast<br/>ARIMA]
+    C --> D[Forecast<br/>6-model backtest]
+    C --> H[Anomaly flags<br/>peer comparison]
     C --> E[Star schema export]
     D --> E
+    H --> E
     E --> F[Power BI model<br/>+ DAX measures]
-    F --> G[6-page report]
+    F --> G[7-page report]
 ```
 
 ### Data model
@@ -107,7 +146,7 @@ erDiagram
     Date ||--o{ fact_forecast : month_start
 ```
 
-- **fact_sales**: one row per order line (sales, profit, discount, discount band, outlier flags)
+- **fact_sales**: one row per order line (sales, profit, discount, discount band, outlier and anomaly flags)
 - **dim_product / dim_customer / dim_geography**: descriptive attributes, surrogate keys
 - **Date**: a DAX calendar table, marked as the model's date table
 - **fact_forecast**: monthly forecast with 95% interval
@@ -130,8 +169,9 @@ This writes the cleaned data, forecast and star-schema tables to `output/`, and 
 
 Then open `Sales_Dashboard.pbix` in Power BI Desktop. If you moved the folder, update the file
 paths in **Transform data → Data source settings**. To rebuild the model from scratch, follow
-[`powerbi/Model_Guide.md`](powerbi/Model_Guide.md), [`powerbi/Dashboard_Guide.md`](powerbi/Dashboard_Guide.md)
-and [`powerbi/Insights_Guide.md`](powerbi/Insights_Guide.md).
+[`powerbi/Model_Guide.md`](powerbi/Model_Guide.md), [`powerbi/Dashboard_Guide.md`](powerbi/Dashboard_Guide.md),
+[`powerbi/Insights_Guide.md`](powerbi/Insights_Guide.md) and
+[`powerbi/Forecast_Anomaly_Guide.md`](powerbi/Forecast_Anomaly_Guide.md).
 
 **Dataset:** Global Superstore orders, placed in `data/` as `SuperStoreOrders - SuperStoreOrders.csv`.
 Source: [Kaggle](https://www.kaggle.com/datasets/thuandao/superstore-sales-analytics).
@@ -149,15 +189,16 @@ ProfitPulse/
 │   ├── data_loader.py         # Load CSV, check numeric types
 │   ├── data_cleaning.py       # Parse dates, flag outliers, reconcile
 │   ├── feature_engineering.py # Monthly series and summary tables
-│   ├── arima_forecasting.py   # Monthly sales forecast
-│   ├── anomaly_detection.py   # Anomaly flags (being reworked, see roadmap)
+│   ├── forecasting.py         # Model comparison (backtest) + 3-month forecast
+│   ├── anomaly_detection.py   # Peer-comparison anomaly flags with reasons
 │   ├── pareto_analysis.py     # Concentration analysis and charts
 │   └── star_schema.py         # Fact and dimension tables for Power BI
 ├── powerbi/
 │   ├── DAX_Measures.md        # Every measure, with explanations
 │   ├── Model_Guide.md         # Building the data model
 │   ├── Dashboard_Guide.md     # Building pages 1–4
-│   └── Insights_Guide.md      # Discounts page, what-if and insights
+│   ├── Insights_Guide.md      # Discounts page, what-if and insights
+│   └── Forecast_Anomaly_Guide.md  # Forecast update and Anomalies page
 ├── data/                      # Source CSV
 ├── output/model/              # Star-schema tables loaded by Power BI
 └── docs/screenshots/          # Report screenshots used in this README
@@ -167,12 +208,6 @@ ProfitPulse/
 
 ## Roadmap
 
-- **Forecasting:** replace the non-seasonal ARIMA with a seasonal model (SARIMA or ETS) and
-  compare it against a naive "same month last year" baseline. Current model error (RMSE): 13.9%
-  of average monthly sales.
-- **Anomaly detection:** use discount, margin and shipping cost as inputs, and explain why each
-  flagged order is unusual. (The current version flags all loss-making lines, which is a pattern,
-  not an anomaly.)
 - **Code quality:** unit tests for cleaning and validation, a data dictionary, and logs excluded
   from version control.
 
@@ -183,7 +218,7 @@ ProfitPulse/
 | Layer | Tools |
 |---|---|
 | Data processing | Python, pandas, NumPy |
-| Forecasting | statsmodels, pmdarima |
-| Machine learning | scikit-learn (Isolation Forest) |
+| Forecasting | statsmodels (SARIMA, ETS), rolling-origin backtesting |
+| Anomaly detection | Robust (median/MAD) z-scores within peer groups |
 | Charts (pipeline) | Plotly |
 | BI | Power BI Desktop, Power Query, DAX |

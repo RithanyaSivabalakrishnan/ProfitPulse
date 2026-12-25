@@ -17,6 +17,11 @@ Ground rules used throughout:
   the measure: pick *Currency* (choose **$ English (United States)**, since the data is in
   US dollars), *Percentage* or *Whole number*, then set the decimal places. Formatting the
   measure once means every visual shows it the same way.
+- **Variable names start with `v`** in new measures (`vProducts`, `vHowMany`). DAX isn't
+  case-sensitive and has many reserved words (`FIRSTDATE`, `TOPCOUNT`, `VALUES`…), so a
+  plain name like `TopCount` can clash. Names may only use letters and digits (a double
+  underscore `__` prefix is also allowed, a single `_` is not), so a `v` prefix is the
+  simplest safe habit.
 - **Measures build on measures.** `AOV` uses `[Total Sales]` and `[Total Orders]`, so
   if a definition changes, it changes everywhere.
 
@@ -131,11 +136,14 @@ Sales PY = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
 **Format:** Currency, 0 decimals
 
 ```dax
--- Blank when there are no sales in the period (e.g. 2015, which only has
--- forecast). Otherwise it would show -100%, which looks like a collapse.
+-- Only shown when exactly one year is in context (a Year slicer, or a year /
+-- month row in a table or chart). Across several years "same period last year"
+-- covers almost the same data, so the result (about 0%) means nothing.
+-- Blank when the period has no sales (e.g. 2015, which only has forecast);
+-- otherwise it would show -100%, which looks like a collapse.
 Sales YoY % =
 IF (
-    NOT ISBLANK ( [Total Sales] ),
+    HASONEVALUE ( 'Date'[Year] ) && NOT ISBLANK ( [Total Sales] ),
     DIVIDE ( [Total Sales] - [Sales PY], [Sales PY] )
 )
 ```
@@ -147,9 +155,10 @@ Sales PM = CALCULATE ( [Total Sales], DATEADD ( 'Date'[Date], -1, MONTH ) )
 **Format:** Currency, 0 decimals
 
 ```dax
+-- Same idea as YoY: only meaningful for a single month.
 Sales MoM % =
 IF (
-    NOT ISBLANK ( [Total Sales] ),
+    HASONEVALUE ( 'Date'[Year Month] ) && NOT ISBLANK ( [Total Sales] ),
     DIVIDE ( [Total Sales] - [Sales PM], [Sales PM] )
 )
 ```
@@ -173,20 +182,201 @@ CALCULATE (
 
 ## 4. Forecast
 
+The forecast was made for **total company sales**. If someone filters to one
+category or market, actual sales drop but the forecast wouldn't, so the two lines
+would no longer be comparable. These measures therefore go blank whenever a
+product, geography or customer filter is active.
+
 ```dax
-Forecast Sales = SUM ( fact_forecast[Forecast] )
+Forecast Sales =
+IF (
+    NOT ISFILTERED ( dim_product )
+        && NOT ISFILTERED ( dim_geography )
+        && NOT ISFILTERED ( dim_customer ),
+    SUM ( fact_forecast[Forecast] )
+)
 ```
 **Format:** Currency, 0 decimals
 
 ```dax
-Forecast Lower 95% = SUM ( fact_forecast[Lower_CI] )
+Forecast Lower 95% =
+IF (
+    NOT ISFILTERED ( dim_product )
+        && NOT ISFILTERED ( dim_geography )
+        && NOT ISFILTERED ( dim_customer ),
+    SUM ( fact_forecast[Lower_CI] )
+)
 ```
 **Format:** Currency, 0 decimals
 
 ```dax
-Forecast Upper 95% = SUM ( fact_forecast[Upper_CI] )
+Forecast Upper 95% =
+IF (
+    NOT ISFILTERED ( dim_product )
+        && NOT ISFILTERED ( dim_geography )
+        && NOT ISFILTERED ( dim_customer ),
+    SUM ( fact_forecast[Upper_CI] )
+)
 ```
 **Format:** Currency, 0 decimals
+
+## 5. Pareto (Stage 3)
+
+```dax
+-- Running share of sales, from the biggest sub-category down.
+-- For each sub-category on the axis: add up the sales of every sub-category
+-- that sells at least as much as this one, divided by all sales.
+-- ALLSELECTED keeps slicer filters (e.g. Market) but ignores the axis itself.
+-- Use it only on a visual with dim_product[sub_category] on the axis.
+Cumulative Sales % =
+VAR CurrentSales = [Total Sales]
+VAR SubCats =
+    ADDCOLUMNS ( ALLSELECTED ( dim_product[sub_category] ), "@Sales", [Total Sales] )
+RETURN
+    DIVIDE (
+        SUMX ( FILTER ( SubCats, [@Sales] >= CurrentSales ), [@Sales] ),
+        SUMX ( SubCats, [@Sales] )
+    )
+```
+**Format:** Percentage, 1 decimal
+
+```dax
+-- The 80/20 check: what share of sales comes from the top 20% of products?
+-- Steps: list products with sales, take the top 20% by sales, divide their
+-- sales by the total. Responds to slicers (try it per market).
+Top 20% Products Sales Share =
+VAR vProducts =
+    FILTER (
+        ADDCOLUMNS ( VALUES ( dim_product[product_key] ), "@Sales", [Total Sales] ),
+        [@Sales] > 0
+    )
+VAR vHowMany = ROUNDUP ( COUNTROWS ( vProducts ) * 0.2, 0 )
+VAR vTopProducts = TOPN ( vHowMany, vProducts, [@Sales], DESC )
+RETURN
+    DIVIDE ( SUMX ( vTopProducts, [@Sales] ), SUMX ( vProducts, [@Sales] ) )
+```
+**Format:** Percentage, 1 decimal
+
+## 6. Discounts and what-if (Stage 4)
+
+"Deep discount" means **more than 20%**: the point where, in this data, order lines
+start losing money on average.
+
+```dax
+-- Total profit from order lines discounted more than 20%. (Negative: it's a loss.)
+Profit on Deep Discounts =
+CALCULATE ( [Total Profit], fact_sales[discount] > 0.2 )
+```
+**Format:** Currency, 0 decimals
+
+```dax
+-- Share of order lines discounted more than 20%.
+Deep Discount Lines % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( fact_sales ), fact_sales[discount] > 0.2 ),
+    COUNTROWS ( fact_sales )
+)
+```
+**Format:** Percentage, 1 decimal
+
+```dax
+Profit Without Deep Discounts =
+CALCULATE ( [Total Profit], fact_sales[discount] <= 0.2 )
+```
+**Format:** Currency, 0 decimals
+
+### What-if: "what if we capped discounts?"
+
+These use the two parameters created in `Insights_Guide.md`, step 3. Power BI creates
+the measures `[Max Discount Value]` and `[Volume Kept Value]` for you.
+
+How the simulation works, for every order line discounted more than the cap:
+
+1. **List price** = sales ÷ (1 − discount). A $60 sale at 40% off had a list price of $100.
+2. **Cost** = sales − profit. That doesn't change with the discount.
+3. **New sales** = list price × (1 − cap). At a 20% cap, that $100 item sells for $80.
+4. Some customers won't buy at the higher price, so new sales and cost are both multiplied
+   by **Volume Kept** (e.g. 80% = one in five of those order lines is lost).
+5. Lines at or below the cap don't change.
+
+```dax
+Simulated Sales =
+VAR vCap = ROUND ( [Max Discount Value], 2 )
+VAR vKeep = ROUND ( [Volume Kept Value], 2 )
+RETURN
+    SUMX (
+        fact_sales,
+        IF (
+            fact_sales[discount] <= vCap,
+            fact_sales[sales],
+            vKeep * fact_sales[sales] / ( 1 - fact_sales[discount] ) * ( 1 - vCap )
+        )
+    )
+```
+**Format:** Currency, 0 decimals
+
+```dax
+Simulated Profit =
+VAR vCap = ROUND ( [Max Discount Value], 2 )
+VAR vKeep = ROUND ( [Volume Kept Value], 2 )
+RETURN
+    SUMX (
+        fact_sales,
+        IF (
+            fact_sales[discount] <= vCap,
+            fact_sales[profit],
+            VAR vListPrice = fact_sales[sales] / ( 1 - fact_sales[discount] )
+            VAR vCost = fact_sales[sales] - fact_sales[profit]
+            RETURN
+                vKeep * ( vListPrice * ( 1 - vCap ) - vCost )
+        )
+    )
+```
+**Format:** Currency, 0 decimals
+
+*Why `ROUND(…, 2)`:* the parameter's values are generated in steps of 0.05, and
+computers store numbers like 0.2 as 0.20000000001 or 0.19999999999. Rounding makes
+sure a 20% discount is compared with exactly 0.20.
+
+*Why `SUMX`:* the simulation has to be worked out **line by line** (each line has its own
+discount and cost), then added up. `SUMX` goes through the table one row at a time,
+calculates the expression for that row, and sums the results.
+
+```dax
+Profit Change = [Simulated Profit] - [Total Profit]
+```
+**Format:** Currency, 0 decimals
+
+```dax
+Simulated Margin % = DIVIDE ( [Simulated Profit], [Simulated Sales] )
+```
+**Format:** Percentage, 1 decimal
+
+## 7. Anomalies (Stage 6)
+
+```dax
+-- Order lines flagged as anomalies (data errors, unusual margin, unusual shipping cost).
+Anomaly Lines =
+CALCULATE ( COUNTROWS ( fact_sales ), fact_sales[is_anomaly] = TRUE () )
+```
+**Format:** Whole number, thousands separator on
+
+```dax
+Anomaly Lines % = DIVIDE ( [Anomaly Lines], COUNTROWS ( fact_sales ) )
+```
+**Format:** Percentage, 1 decimal
+
+```dax
+Anomaly Sales =
+CALCULATE ( [Total Sales], fact_sales[is_anomaly] = TRUE () )
+```
+**Format:** Currency, 0 decimals
+
+```dax
+-- Share of sales on flagged lines: shows whether anomalies could change the headline numbers.
+Anomaly Sales % = DIVIDE ( [Anomaly Sales], [Total Sales] )
+```
+**Format:** Percentage, 1 decimal
 
 ---
 
@@ -209,6 +399,26 @@ With no filters applied and the formats above, your measures should show:
 | Avg Days to Ship | 4.0 |
 | Total Shipping Cost | $1,352,821 |
 | Shipping Cost % of Sales | 10.7% |
+| Top 20% Products Sales Share | 69.7% |
+| Profit on Deep Discounts | ($814,682) |
+| Deep Discount Lines % | 22.1% |
+| Profit Without Deep Discounts | $2,283,717 |
+| Anomaly Lines | 549 |
+| Anomaly Lines % | 1.1% |
+| Anomaly Sales | $64,844 |
+| Anomaly Sales % | 0.5% |
 
 Sales by year: 2011 = $2,259,511 · 2012 = $2,677,493 · 2013 = $3,405,860 · 2014 = $4,300,041.
-**Sales YoY %** for 2014 should be **26.3%**.
+**Sales YoY %** for 2014 should be **26.3%**. With no year selected it shows blank (that's intended).
+
+In a table with `dim_product[sub_category]` and `Cumulative Sales %`: Phones = 13.5%, Copiers = 25.4%, Tables = 78.0%, Labels = 100.0%.
+
+What-if checks (Insights page sliders):
+
+| Max Discount | Volume Kept | Simulated Profit | Profit Change | Simulated Margin % |
+|---|---|---|---|---|
+| 85% (no cap) | any | $1,469,035 | $0 | 11.6% |
+| 20% | 100% | $2,501,538 | $1,032,503 | 18.3% |
+| 20% | 80% | $2,457,974 | $988,939 | 18.8% |
+| 20% | 50% | $2,392,627 | $923,593 | 19.6% |
+| 30% | 80% | $2,166,695 | $697,660 | 16.8% |
