@@ -1,0 +1,7 @@
+model,MAPE_pct,RMSE,windows
+Seasonal naive + growth,11.4,46514.0,22
+ETS (Holt-Winters),12.1,47177.0,22
+"SARIMA(0,1,1)(0,1,1,12)",13.5,52937.0,22
+Seasonal naive (same month last year),20.0,78072.0,22
+"ARIMA(2,1,2)",27.3,94515.0,22
+Naive (last month),29.2,105718.0,22

@@ -1,2 +1,2 @@
-Total_Sales,Total_Profit,Total_Orders,Total_Quantity,AOV,Profit_Margin_Pct,Win_Rate_Pct
-12642905,1469034.82,25035,178312,505.01,11.62,74.24
+Total Sales,Total Profit,Total Orders,Customers,AOV,Profit Margin %,Profitable Orders %,Loss-Making Lines %,Sales per Customer,Profit on Deep Discounts,Deep Discount Lines %,Top 20% Products Sales Share %
+12642905.0,1469034.8213,25754,795,490.9103,11.6194,74.8544,24.4551,15903.0252,-814682.0867,22.0862,69.7187

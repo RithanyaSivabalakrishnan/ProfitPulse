@@ -25,6 +25,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from definitions import ORDER_KEY, PRODUCT_KEY
+
 logger = logging.getLogger(__name__)
 
 
@@ -68,21 +70,20 @@ def build_star_schema(df: pd.DataFrame) -> dict:
     df = flag_anomalies(df)
 
     dim_product = _make_dimension(
-        df, ["product_id", "product_name"], ["category", "sub_category"], "product_key")
+        df, PRODUCT_KEY, ["category", "sub_category"], "product_key")
     dim_customer = _make_dimension(
         df, ["customer_name"], ["segment"], "customer_key")
     dim_geography = _make_dimension(
         df, ["country", "state", "region", "market"], [], "geo_key")
 
     # Attach the surrogate keys to every order line.
-    df = (df.merge(dim_product[["product_key", "product_id", "product_name"]], on=["product_id", "product_name"])
+    df = (df.merge(dim_product[["product_key"] + PRODUCT_KEY], on=PRODUCT_KEY)
             .merge(dim_customer[["customer_key", "customer_name"]], on="customer_name")
             .merge(dim_geography[["geo_key", "country", "state", "region", "market"]],
                    on=["country", "state", "region", "market"]))
 
     # A real order = order_id + order_date + customer (order_id alone is reused).
-    order_cols = ["order_id", "order_date", "customer_name"]
-    df["order_key"] = df.groupby(order_cols, sort=True).ngroup() + 1
+    df["order_key"] = df.groupby(ORDER_KEY, sort=True).ngroup() + 1
 
     df = df.sort_values(["order_date", "order_key"]).reset_index(drop=True)
     df["line_id"] = np.arange(1, len(df) + 1)

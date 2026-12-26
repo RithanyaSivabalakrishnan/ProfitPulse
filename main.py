@@ -1,13 +1,14 @@
 """
 Module 7 / Main Orchestrator: main.py
-ProfitPulse — Superstore Sales Analytics Dashboard
+ProfitPulse — Superstore Sales Analytics
 
 Usage:
     python main.py --full        # Run full pipeline
     python main.py --clean       # Run only data cleaning
-    python main.py --forecast    # Run only ARIMA forecast
+    python main.py --forecast    # Run only the forecast
     python main.py --anomaly     # Run only anomaly detection
     python main.py --pareto      # Run only Pareto analysis
+    python main.py --model       # Export only the Power BI star schema
 """
 
 import argparse
@@ -50,7 +51,7 @@ def setup_logging() -> logging.Logger:
             logging.FileHandler(str(log_file), encoding="utf-8"),
         ],
     )
-    logger = logging.getLogger("ProfitPulse")
+    logger = logging.getLogger("pipeline")
     logger.info(f"Logging to: {log_file}")
     return logger
 
@@ -63,7 +64,7 @@ def step_clean(dataset_path: str, logger: logging.Logger) -> dict:
     from data_cleaning import clean_data
 
     logger.info("━" * 60)
-    logger.info("STEP 1/5 — Data Loading & Cleaning")
+    logger.info("STEP 1/6 — Data Loading & Cleaning")
     logger.info("━" * 60)
     t0 = time.time()
 
@@ -81,32 +82,33 @@ def step_features(df_clean, logger: logging.Logger) -> dict:
     from feature_engineering import engineer_features
 
     logger.info("━" * 60)
-    logger.info("STEP 2/5 — Feature Engineering")
+    logger.info("STEP 2/6 — Monthly Sales Series")
     logger.info("━" * 60)
     t0 = time.time()
 
     outputs = engineer_features(df_clean, output_dir=str(OUTPUT_DIR))
 
     elapsed = time.time() - t0
-    logger.info(f"✓ Feature engineering done in {elapsed:.1f}s")
+    logger.info(f"✓ Monthly series done in {elapsed:.1f}s")
     return {"feature_outputs": outputs, "elapsed": elapsed}
 
 
-def step_arima(logger: logging.Logger) -> dict:
-    from arima_forecasting import run_arima_forecast
+def step_forecast(logger: logging.Logger) -> dict:
+    from forecasting import run_forecast
 
     logger.info("━" * 60)
-    logger.info("STEP 3/5 — ARIMA Forecasting")
+    logger.info("STEP 3/6 — Forecasting (model comparison + 3-month forecast)")
     logger.info("━" * 60)
     t0 = time.time()
 
-    result = run_arima_forecast(
+    result = run_forecast(
         monthly_sales_path=str(OUTPUT_DIR / "monthly_sales.csv"),
         output_dir=str(OUTPUT_DIR),
     )
 
     elapsed = time.time() - t0
-    logger.info(f"✓ ARIMA done in {elapsed:.1f}s  RMSE=${result['diagnostics']['validation_rmse']:,.2f}")
+    logger.info(f"✓ Forecast done in {elapsed:.1f}s — best model: {result['best_model']} "
+                f"(MAPE {result['best_mape_pct']}%)")
     return {**result, "elapsed": elapsed}
 
 
@@ -114,7 +116,7 @@ def step_anomaly(logger: logging.Logger) -> dict:
     from anomaly_detection import run_anomaly_detection
 
     logger.info("━" * 60)
-    logger.info("STEP 4/5 — Anomaly Detection")
+    logger.info("STEP 4/6 — Anomaly Detection")
     logger.info("━" * 60)
     t0 = time.time()
 
@@ -132,7 +134,7 @@ def step_pareto(logger: logging.Logger) -> dict:
     from pareto_analysis import run_pareto_analysis
 
     logger.info("━" * 60)
-    logger.info("STEP 5/5 — Pareto Analysis & KPIs")
+    logger.info("STEP 5/6 — Pareto Analysis & KPIs")
     logger.info("━" * 60)
     t0 = time.time()
 
@@ -156,7 +158,7 @@ def step_model(df_clean, logger: logging.Logger) -> dict:
 
     tables = export_star_schema(
         df_clean, output_dir=str(OUTPUT_DIR),
-        arima_path=str(OUTPUT_DIR / "monthly_sales_arima.csv"),
+        forecast_path=str(OUTPUT_DIR / "monthly_forecast.csv"),
     )
 
     elapsed = time.time() - t0
@@ -198,76 +200,74 @@ def generate_master_report(results: dict, total_elapsed: float) -> str:
                 lines.append(f"- **{col}**: {stats['outliers_flagged']:,} flagged outside [{stats['lower_bound']:,}, {stats['upper_bound']:,}] — {stats['share_of_total_pct']}% of total {col}")
             lines.append("")
 
-    # ARIMA
-    if "diagnostics" in results:
-        diag = results["diagnostics"]
+    # Forecast
+    if "comparison" in results:
         lines += [
-            "## 2. ARIMA Forecasting Results",
-            f"| Metric | Value |",
-            f"|--------|-------|",
-            f"| AIC | {diag.get('aic', 'N/A')} |",
-            f"| BIC | {diag.get('bic', 'N/A')} |",
-            f"| Validation RMSE | ${diag.get('validation_rmse', 0):,.2f} |",
-            f"| RMSE % of mean | {diag.get('validation_rmse_pct', 0):.1f}% |",
-            f"| Ljung-Box p-value | {diag.get('ljung_box_p', 'N/A')} |",
-            f"| White Noise Residuals | {diag.get('residuals_white_noise', 'N/A')} |",
+            "## 2. Forecasting: model comparison",
+            f"Rolling backtest: 3-month-ahead forecasts from {results['windows']} starting months. "
+            f"Lower MAPE is better. Best model: **{results['best_model']}**.",
             "",
+            "| Model | MAPE | RMSE |",
+            "|---|---|---|",
         ]
+        for _, r in results["comparison"].iterrows():
+            lines.append(f"| {r['model']} | {r['MAPE_pct']}% | ${r['RMSE']:,.0f} |")
+        lines.append("")
 
     # Anomalies
     if "total_anomalies" in results:
         lines += [
-            "## 3. Anomaly Detection Summary",
-            f"| Metric | Value |",
-            f"|--------|-------|",
-            f"| Total Anomalies | {results.get('total_anomalies', 0)} |",
-            f"| % of Orders | {results.get('pct_anomalous', 0):.2f}% |",
-            f"| Avg Revenue Impact | ${results.get('avg_impact', 0):,.2f} |",
+            "## 3. Anomaly Detection",
+            f"Flagged **{results['total_anomalies']:,}** order lines "
+            f"({results['pct_anomalous']:.2f}%). Each flag has a written reason in `output/anomalies.csv`.",
             "",
+            "| Type | Lines |",
+            "|---|---|",
         ]
-        if results.get("business_rules"):
-            lines.append("### Business Rule Violations")
-            for rule, count in results["business_rules"].items():
-                lines.append(f"- **{rule}**: {count}")
-            lines.append("")
+        for kind, n in results.get("anomalies_by_type", {}).items():
+            lines.append(f"| {kind} | {n:,} |")
+        lines.append("")
 
     # KPI
     if "kpi" in results:
-        kpi = results["kpi"]
         lines += [
             "## 4. Key Performance Indicators",
-            f"| KPI | Value |",
-            f"|-----|-------|",
-            f"| Total Sales | ${kpi.get('Total_Sales', 0):,.2f} |",
-            f"| Total Profit | ${kpi.get('Total_Profit', 0):,.2f} |",
-            f"| Total Orders | {kpi.get('Total_Orders', 0):,} |",
-            f"| AOV | ${kpi.get('AOV', 0):,.2f} |",
-            f"| Profit Margin | {kpi.get('Profit_Margin_Pct', 0):.2f}% |",
-            f"| Win Rate | {kpi.get('Win_Rate_Pct', 0):.2f}% |",
-            f"| Avg CLV | ${kpi.get('Avg_CLV', 0):,.2f} |",
+            "Same definitions as the Power BI measures (see `src/definitions.py`).",
             "",
+            "| KPI | Value |",
+            "|-----|-------|",
         ]
+        for name, value in results["kpi"].items():
+            if "%" in name:
+                text = f"{value:.1f}%"
+            elif name in ("Total Orders", "Customers"):
+                text = f"{value:,}"
+            elif value < 0:
+                text = f"(${-value:,.0f})"
+            else:
+                text = f"${value:,.2f}" if name == "AOV" else f"${value:,.0f}"
+            lines.append(f"| {name} | {text} |")
+        lines.append("")
 
     lines += [
         "## 5. Output Files",
         "| File | Description |",
         "|------|-------------|",
         "| `output/cleaned_superstore.csv` | Cleaned dataset |",
-        "| `output/monthly_sales.csv` | Monthly aggregated + lag features |",
-        "| `output/cohort_matrix.csv` | Customer cohort retention table |",
-        "| `output/category_metrics.csv` | Category profitability ranking |",
-        "| `output/kpi_summary.csv` | Aggregate KPI metrics |",
-        "| `output/monthly_sales_arima.csv` | Historical + ARIMA forecast |",
-        "| `output/arima_forecast.png` | Forecast Plotly chart |",
-        "| `output/anomalies.csv` | Top-50 flagged anomalies |",
+        "| `output/monthly_sales.csv` | Monthly sales, profit, orders, quantity |",
+        "| `output/forecast_model_comparison.csv` | Backtest error for each forecast model |",
+        "| `output/monthly_forecast.csv` | Monthly sales, backtest and 3-month forecast |",
+        "| `output/forecast.png` | Forecast chart |",
+        "| `output/anomalies.csv` | Every flagged order line, with its reason |",
         "| `output/anomaly_scatter.png` | Anomaly scatter chart |",
-        "| `output/pareto_products.csv` | Pareto product ranking |",
-        "| `output/pareto_regions.csv` | Regional revenue breakdown |",
-        "| `output/kpi_metrics.csv` | Detailed KPI metrics |",
-        "| `output/pareto_waterfall.png` | Waterfall revenue chart |",
+        "| `output/pareto_products.csv` | Products ranked by sales, with cumulative share |",
+        "| `output/pareto_sub_categories.csv` | Sub-category Pareto table |",
+        "| `output/pareto_sub_categories.png` | Sub-category Pareto chart |",
+        "| `output/kpi_summary.csv` | Headline KPIs |",
+        "| `output/model/*.csv` | Star-schema tables loaded by Power BI |",
         "",
         "---",
-        "*ProfitPulse — Superstore Sales Analytics Dashboard*",
+        "*ProfitPulse — Superstore Sales Analytics*",
     ]
 
     report = "\n".join(lines)
@@ -287,17 +287,18 @@ def parse_args():
 Examples:
   python main.py --full                  # Run full pipeline
   python main.py --clean                 # Data cleaning only
-  python main.py --forecast              # ARIMA forecasting only
+  python main.py --forecast              # Forecasting only
   python main.py --anomaly               # Anomaly detection only
   python main.py --pareto                # Pareto analysis only
+  python main.py --model                 # Power BI star schema only
   python main.py --full --data myfile.csv
         """,
     )
     parser.add_argument("--data", default=DEFAULT_DATASET_PATH,
-                        help="Path to the raw Superstore CSV (default: data/superstore.csv)")
+                        help="Path to the raw Superstore CSV (default: data/SuperStoreOrders - SuperStoreOrders.csv)")
     parser.add_argument("--full", action="store_true", help="Run full pipeline")
     parser.add_argument("--clean", action="store_true", help="Run data cleaning step only")
-    parser.add_argument("--forecast", action="store_true", help="Run ARIMA forecast only")
+    parser.add_argument("--forecast", action="store_true", help="Run forecasting only")
     parser.add_argument("--anomaly", action="store_true", help="Run anomaly detection only")
     parser.add_argument("--pareto", action="store_true", help="Run Pareto analysis only")
     parser.add_argument("--model", action="store_true", help="Export Power BI star schema only")
@@ -310,7 +311,7 @@ def main():
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     logger.info("╔" + "═" * 58 + "╗")
-    logger.info("║  ProfitPulse — Superstore Sales Analytics Dashboard      ║")
+    logger.info("║  ProfitPulse — Superstore Sales Analytics               ║")
     logger.info("╚" + "═" * 58 + "╝")
 
     pipeline_start = time.time()
@@ -337,13 +338,13 @@ def main():
             step_result = step_features(results.get("df_clean"), logger)
             results.update(step_result)
 
-        # Step 3 — ARIMA
+        # Step 3 — Forecast
         if run_full or args.forecast:
             monthly_path = OUTPUT_DIR / "monthly_sales.csv"
             if not monthly_path.exists():
                 logger.error("monthly_sales.csv not found. Run --clean first to generate features.")
                 sys.exit(1)
-            step_result = step_arima(logger)
+            step_result = step_forecast(logger)
             results.update(step_result)
 
         # Step 4 — Anomaly

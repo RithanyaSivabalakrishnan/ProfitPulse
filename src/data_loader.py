@@ -1,6 +1,6 @@
 """
 Module 1: Data Loader
-ProfitPulse — Superstore Sales Analytics Dashboard
+ProfitPulse — Superstore Sales Analytics
 Actual dataset: SuperStoreOrders - SuperStoreOrders.csv (21 columns, snake_case headers)
 """
 
@@ -65,7 +65,6 @@ def load_data(filepath: str) -> pd.DataFrame:
     logger.info(f"Loaded: {actual_rows:,} rows × {actual_cols} columns")
     logger.info("Columns: " + ", ".join(df.columns.tolist()))
 
-    # Ensure numeric columns are properly typed (CSV sometimes reads them as str)
     # Numeric columns must already be numeric. If one isn't, stop loudly
     # instead of coercing bad values to NaN (which is how the old bug hid).
     for col in ["sales", "quantity", "discount", "profit", "shipping_cost"]:
