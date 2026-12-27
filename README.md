@@ -4,7 +4,7 @@ An end-to-end sales and profitability analysis of a global retailer: a Python pi
 cleans and validates **51,290 order lines** ($12.6M in sales, 147 countries, 2011–2014), a
 star-schema Power BI model, and a seven-page report that ends in a costed recommendation.
 
-![Insights page](docs/screenshots/06_insights.png)
+![Insights page](docs/screenshots/07_insights.png)
 
 ---
 
@@ -94,7 +94,7 @@ Each flag has a written reason, e.g. *"Margin −25% vs typical 34% for Binders 
   first place to check.
 - Flagged lines are only 0.5% of sales, so the headline findings don't depend on them.
 
-![Anomalies page](docs/screenshots/07_anomalies.png)
+![Anomalies page](docs/screenshots/06_anomalies.png)
 
 ---
 
